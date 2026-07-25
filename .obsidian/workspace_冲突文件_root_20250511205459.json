@@ -1,0 +1,307 @@
+{
+  "main": {
+    "id": "34174347c81458d4",
+    "type": "split",
+    "children": [
+      {
+        "id": "4ff1e80c240b8328",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f6ecc3bd86cc7cd5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "晓黎创意——AI赋能文创生态平台/A战略与总体规划/AI+文创生态链商业计划书.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "AI+文创生态链商业计划书"
+            }
+          },
+          {
+            "id": "1859a8018ab665d8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "奇绩产品组工作/品牌宣发相关/组织或社媒合作及跟踪维护方案.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "组织或社媒合作及跟踪维护方案"
+            }
+          },
+          {
+            "id": "4919e74dead011e0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "碎星知识库/AI知识库/基础概念/Latent Space和Sandbox.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Latent Space和Sandbox"
+            }
+          },
+          {
+            "id": "590b369993a56023",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "晓黎工作/跨境电商/TikTok外贸项目首次会议提纲.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "TikTok外贸项目首次会议提纲"
+            }
+          },
+          {
+            "id": "b05eb1068edaeef2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "专业课/宏观经济学(1).md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "宏观经济学(1)"
+            }
+          }
+        ],
+        "currentTab": 4
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "869f97585bde86b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea49b1888521ad4f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b33aa1754478bb4f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "16c8131130cc3558",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "cb3e2391db25c59e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 242.5
+  },
+  "right": {
+    "id": "aa9b0a70b40686fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "e35f597c09b73a6d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b49215805a0f881b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "审核",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "a9ffb703d627c34c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "73953d4ffd2d81ef",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "28a5c0b23c9a16a2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "专业课/宏观经济学(1).md",
+                "followCursor": false,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "宏观经济学(1) 的大纲"
+            }
+          },
+          {
+            "id": "c278e612fd59a97b",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "插件不再活动"
+            }
+          },
+          {
+            "id": "1fd0538db064caf1",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "插件不再活动"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 290.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "daily-notes:打开/创建今天的日记": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "workspaces:管理工作区布局": false,
+      "audio-recorder:开始/结束录音": false,
+      "random-note:开始漫游笔记": false,
+      "zk-prefixer:创建时间戳笔记": false,
+      "obsidian-advanced-slides:Show Slide Preview": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "markdown-table-editor:Open Markdown Table Editor": false,
+      "omnisearch:Omnisearch": false,
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "obsidian-regex-pipeline:Regex Rulesets": false
+    }
+  },
+  "active": "b05eb1068edaeef2",
+  "lastOpenFiles": [
+    "专业课/宏观经济学.md",
+    "专业课/管理学.md",
+    "晓黎工作/文链落地/基础知识/纸张种类详解.md",
+    "晓黎工作/文链落地/复刻方案/数据库设计.md",
+    "晓黎工作/文链落地/复刻方案/报价算法.md",
+    "晓黎工作/文链落地/复刻方案/报价系统实施路线图.md",
+    "晓黎工作/文链落地/基础知识/印刷行业多种选项全面解析-概述.md",
+    "晓黎工作/文链落地/基础知识/纸张尺寸规格详解.md",
+    "晓黎工作/文链落地/基础知识/五种印刷与包装相关工艺的详细解释.md",
+    "晓黎工作/文链落地/基础知识/文链&Fellou参考文档.md",
+    "晓黎工作/文链落地/复刻方案/系统架构.md",
+    "晓黎工作/文链落地/复刻方案/系统概述.md",
+    "碎星知识库/AI知识库/行业趋势/Fellou：AI 浏览器的潜力与发展.md",
+    "碎星知识库/AI知识库/行业趋势/Fellou vs Operator vs Manus vs Dia.md",
+    "碎星知识库/AI知识库/行业趋势/夸克浏览器 vs Fellou 浏览器.md",
+    "碎星知识库/外贸知识库/TikTok Shop 全面指南注册流程、运营技巧与成功案例.md",
+    "碎星知识库/外贸知识库/中国经济2025年一季度关键词：韧.md",
+    "碎星知识库/外贸知识库/TikTok Shop全面指南与市场分析.md",
+    "碎星知识库/AI知识库/行业趋势/Cursor 如何才能巩固或延伸其护城河？.md",
+    "碎星知识库/AI知识库/行业趋势/Sequoia AI Ascent 2025 现场要点整理.md",
+    "碎星知识库/实用基础技能/Markdown 入门指南（适合初学者）🌟.md",
+    "碎星知识库/做一个商业分析师/数据分析分阶段学习策略.md",
+    "碎星知识库/AI知识库/工具与平台/Jesse 逐字稿【嘉宾分享部分】.md",
+    "碎星知识库/AI知识库/工具与平台/AI知识库管理方案.md",
+    "attachment/纸张尺寸规格详解.png",
+    "碎星知识库/AI知识库/工具与平台/E2B与AI Agents运行时基础设施.md",
+    "碎星知识库/AI知识库/工具与平台/工具与平台 - Rabbit R1与LAM系统详解.md",
+    "attachment/3-报价算法.png",
+    "attachment/1-报价算法.png",
+    "attachment/2-报价算法.png",
+    "attachment/报价算法.png",
+    "晓黎工作/文链落地/复刻方案",
+    "晓黎工作/文链落地/基础知识",
+    "晓黎工作/文链落地",
+    "晓黎工作/其他工作",
+    "晓黎工作/OpenPenPal落地/视觉设计",
+    "晓黎工作/OpenPenPal落地/物料准备",
+    "晓黎工作/OpenPenPal落地/店铺合作",
+    "晓黎工作/OpenPenPal落地",
+    "晓黎工作/跨境电商",
+    "晓黎工作",
+    "attachment/1-OpenPenPal App设计思路.png",
+    "attachment/OpenPenPal App设计思路.png",
+    "attachment/OpenPenPal信使计划策划书.png",
+    "attachment/11月.png",
+    "attachment/5-1205 ESG产业学院分贸 1.png",
+    "未命名.canvas"
+  ]
+}

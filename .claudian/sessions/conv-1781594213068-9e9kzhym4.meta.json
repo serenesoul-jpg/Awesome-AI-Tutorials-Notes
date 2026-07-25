@@ -1,0 +1,23 @@
+{
+  "id": "conv-1781594213068-9e9kzhym4",
+  "providerId": "claude",
+  "title": "Thought for 7s",
+  "titleGenerationStatus": "pending",
+  "createdAt": 1781594213069,
+  "updatedAt": 1781594263933,
+  "lastResponseAt": 1781594224084,
+  "sessionId": "b6dda189-3e03-408d-95c2-a3e7b0fb872a",
+  "providerState": {
+    "providerSessionId": "b6dda189-3e03-408d-95c2-a3e7b0fb872a"
+  },
+  "currentNote": "03_RESOURCES/AI大模型面试题/01_基础理论/大模型(LLMs)基础面.md",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0
+  }
+}

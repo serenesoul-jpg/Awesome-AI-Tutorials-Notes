@@ -1,0 +1,24 @@
+{
+  "id": "conv-1781775053501-g17ofu0gt",
+  "providerId": "claude",
+  "title": "/Users/rocalight/Desktop/All in one/00_INBOX/OPP分享...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1781775053501,
+  "updatedAt": 1782197947128,
+  "lastResponseAt": 1781839300745,
+  "sessionId": "f0781edc-3d2b-4a57-825d-97bf4e2033e8",
+  "providerState": {
+    "providerSessionId": "f0781edc-3d2b-4a57-825d-97bf4e2033e8"
+  },
+  "currentNote": "00_INBOX/OPP分享-微信支付宝AI化分析/讲稿.md",
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

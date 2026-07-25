@@ -1,0 +1,11 @@
+{
+  "accentColor": "",
+  "cssTheme": "AnuPpuccin",
+  "baseFontSize": 14,
+  "theme": "system",
+  "enabledCssSnippets": [
+    "extended-colorschemes",
+    "mermaid",
+    "dashboard"
+  ]
+}

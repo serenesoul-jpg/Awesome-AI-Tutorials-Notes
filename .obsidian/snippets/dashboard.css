@@ -1,0 +1,201 @@
+/* ==========================================
+   Dashboard Homepage 极简仪表盘样式
+   ========================================== */
+
+/* 仪表盘整体布局 */
+.dashboard {
+  --dashboard-bg: var(--background-primary);
+  --card-bg: var(--background-secondary);
+  --border-color: var(--background-modifier-border);
+  --accent-color: var(--interactive-accent);
+}
+
+/* 按钮组样式 */
+.dashboard button {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.dashboard button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 标题样式增强 */
+.dashboard h1 {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-top: 0.5em;
+  margin-bottom: 0.3em;
+  background: linear-gradient(135deg, var(--text-accent), var(--interactive-accent));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dashboard h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-top: 1.5em;
+  margin-bottom: 0.8em;
+  padding-bottom: 0.3em;
+  border-bottom: 2px solid var(--border-color);
+}
+
+/* 引用块样式 */
+.dashboard blockquote {
+  background: var(--card-bg);
+  border-left: 4px solid var(--accent-color);
+  padding: 12px 20px;
+  margin: 15px 0;
+  border-radius: 6px;
+  font-size: 0.95em;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* 表格样式优化 */
+.dashboard table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 15px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard table thead {
+  background: var(--card-bg);
+  font-weight: 600;
+}
+
+.dashboard table th,
+.dashboard table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.dashboard table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.dashboard table tbody tr:hover {
+  background: var(--card-bg);
+}
+
+.dashboard table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Dataview 表格优化 */
+.dashboard .dataview.table-view-table {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dashboard .dataview.table-view-table tbody tr:hover {
+  background: var(--card-bg);
+}
+
+/* 卡片式布局 */
+.dashboard .block-language-dataview {
+  background: var(--card-bg);
+  border-radius: 10px;
+  padding: 15px;
+  margin: 15px 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: all 0.2s ease;
+}
+
+.dashboard .block-language-dataview:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+/* 分隔线样式 */
+.dashboard hr {
+  border: none;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--border-color), transparent);
+  margin: 30px 0;
+}
+
+/* 快速入口表格居中对齐 */
+.dashboard table:has(a[href*="02_AREAS"]) {
+  text-align: center;
+}
+
+.dashboard table:has(a[href*="02_AREAS"]) td {
+  padding: 15px;
+  font-size: 1.1em;
+}
+
+/* Emoji 和图标增强 */
+.dashboard .emoji {
+  font-size: 1.3em;
+  margin-right: 8px;
+}
+
+/* 统计数字高亮 */
+.dashboard strong {
+  color: var(--accent-color);
+  font-weight: 700;
+}
+
+/* 链接样式优化 */
+.dashboard a {
+  text-decoration: none;
+  color: var(--link-color);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.dashboard a:hover {
+  color: var(--accent-color);
+}
+
+/* 任务列表样式 */
+.dashboard .task-list-item {
+  padding: 8px 0;
+  transition: background 0.15s ease;
+  border-radius: 4px;
+}
+
+.dashboard .task-list-item:hover {
+  background: var(--card-bg);
+  padding-left: 8px;
+}
+
+/* 响应式调整 */
+@media (max-width: 768px) {
+  .dashboard h1 {
+    font-size: 2em;
+  }
+
+  .dashboard button {
+    display: block;
+    width: 100%;
+    margin: 8px 0;
+  }
+}
+
+/* 深色模式优化 */
+.theme-dark .dashboard {
+  --card-bg: rgba(255, 255, 255, 0.05);
+  --border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 浅色模式优化 */
+.theme-light .dashboard {
+  --card-bg: rgba(0, 0, 0, 0.02);
+  --border-color: rgba(0, 0, 0, 0.08);
+}

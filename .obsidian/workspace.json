@@ -1,0 +1,342 @@
+{
+  "main": {
+    "id": "5324373015726ba8",
+    "type": "split",
+    "children": [
+      {
+        "id": "4509724f8bf84da7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e7a7b303c61786dc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "README"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "869f97585bde86b2",
+    "type": "split",
+    "children": [
+      {
+        "id": "ea49b1888521ad4f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b33aa1754478bb4f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "16c8131130cc3558",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "cb3e2391db25c59e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 221.5
+  },
+  "right": {
+    "id": "aa9b0a70b40686fa",
+    "type": "split",
+    "children": [
+      {
+        "id": "1418836b4f2efff3",
+        "type": "tabs",
+        "dimension": 63.65313653136532,
+        "children": [
+          {
+            "id": "c278e612fd59a97b",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "calendar"
+            }
+          },
+          {
+            "id": "a6229bf2300cf909",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
+            }
+          },
+          {
+            "id": "43ff9811251c6b2e",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
+            }
+          },
+          {
+            "id": "4b746505d9ed760e",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "claudian-view"
+            }
+          },
+          {
+            "id": "847002d7cd7037fd",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "DICE_ROLLER_VIEW"
+            }
+          },
+          {
+            "id": "682627c613236991",
+            "type": "leaf",
+            "state": {
+              "type": "DICE_ROLLER_VIEW",
+              "state": {},
+              "icon": "dices",
+              "title": "Dice Tray"
+            }
+          }
+        ],
+        "currentTab": 3
+      },
+      {
+        "id": "e35f597c09b73a6d",
+        "type": "tabs",
+        "dimension": 36.34686346863469,
+        "children": [
+          {
+            "id": "b49215805a0f881b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "奇绩产品组工作/潜空间主持稿/岂凡超/访谈稿V3.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "审核",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "访谈稿V3 的反向链接列表"
+            }
+          },
+          {
+            "id": "a9ffb703d627c34c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "73953d4ffd2d81ef",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "28a5c0b23c9a16a2",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "00_INBOX/Litopia应用分发资料/iOS证书配置指南.md",
+                "followCursor": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "iOS证书配置指南 的大纲"
+            }
+          },
+          {
+            "id": "1fd0538db064caf1",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
+            }
+          },
+          {
+            "id": "7c3f88085f32c21b",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "00_INBOX/dxw简历.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "脚注"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 373.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "workspaces:管理工作区布局": false,
+      "audio-recorder:开始/结束录音": false,
+      "random-note:开始漫游笔记": false,
+      "zk-prefixer:创建时间戳笔记": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "omnisearch:Omnisearch": false,
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "obsidian-regex-pipeline:Regex Rulesets": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "homepage:Open homepage": false,
+      "templater-obsidian:Templater": false,
+      "realclaudian:Open Claudian": false
+    }
+  },
+  "active": "e7a7b303c61786dc",
+  "lastOpenFiles": [
+    "Excalidraw/Drawing 2026-07-13 17.01.28.excalidraw.md",
+    "AI开发/智能记账AI产品方案.md",
+    "AI开发/双链完善执行报告.md",
+    "AI开发/🗺️ AI技术知识地图.md",
+    "AI开发/K1-基础理论与概念/计算基础/存算一体芯片技术/量子计算.md",
+    "AI开发/K1-基础理论与概念/计算基础/存算一体芯片技术/存储的本质.md",
+    "AI开发/K1-基础理论与概念/计算基础/存算一体芯片技术/边缘计算.md",
+    "AI开发/02_AREAS/AI开发/双链完善执行报告.md",
+    "AI大模型面试题/00_原始文件备份/合并前的补充文件/02_预训练与微调_Adapter_Tuning_补充.md",
+    "Excalidraw",
+    "AI开发/02_AREAS/AI开发/双链完善方案.md",
+    "AI开发/02_AREAS/AI开发/工作总结_知识库优化_2026-06-11.md",
+    "AI开发/DeepSeek-OCR/README.md",
+    "AI开发/DeepSeek-OCR/DeepSeek_OCR_paper.pdf",
+    "AI开发/DeepSeek-OCR/OCR改进方向.md",
+    "AI开发/DeepSeek-OCR/assets/show2.jpg",
+    "AI开发/DeepSeek-OCR/assets/show1.jpg",
+    "AI开发/DeepSeek-OCR/assets/logo.svg",
+    "AI开发/DeepSeek-OCR/assets/fig1.png",
+    "AI开发/DeepSeek-OCR/assets/badge.svg",
+    "AI开发/K6-前沿观点与思考/专家观点/AI行业发展的6个核心观点.md",
+    "AI开发/K6-前沿观点与思考/专家观点/软件3.0时代_Karpathy观点解析.md",
+    "AI开发/K6-前沿观点与思考/哲学思辨/高能动性High_Agency概念解析.md",
+    "AI开发/KB README.md",
+    "AI开发/Index.md",
+    "AI开发/CLAWDBOT_PROXY_SETUP.md",
+    "AI大模型面试题/00_原始文件备份/合并前的补充文件/02_预训练与微调_增量预训练_补充.md",
+    "AI大模型面试题/00_原始文件备份/合并前的补充文件/01_基础理论_大模型进阶面_补充.md",
+    "AI大模型面试题/00_原始文件备份/大模型_重复PDF/大模型（LLMs）分布式训练面.pdf",
+    "AI大模型面试题/00_原始文件备份/大模型_重复PDF/大模型（LLMs）参数高效微调(PEFT) 面.pdf",
+    "AI大模型面试题/00_原始文件备份/大模型_重复PDF/大模型 RAG 检索增强生成面.pdf",
+    "AI大模型面试题/机器学习面试八股升级版.pdf",
+    "AI大模型面试题/深度学习面试八股升级版.pdf",
+    "归档.zip",
+    "01_PROJECTS/语言即代码项目.zip",
+    "02_AREAS/AI开发.zip",
+    "Litopia.md",
+    "03_RESOURCES/AI大模型面试题/01_基础理论/大模型(LLMs)基础面.md",
+    "00_INBOX/吴初阳资本市场笔记.md",
+    "02_AREAS/AI开发/K1-基础理论与概念/计算基础/端侧AI芯片技术.md",
+    "02_AREAS/AI开发/Harness Engineering/02_Anthropic_Effective Harnesses for Long-Running Agents.md",
+    "00_INBOX/简单作业/F9P_RTK_Project/results/plots/rtk_imu_trajectory_nagoya_run1_aligned_summary.png",
+    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-5.jpg",
+    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-3.jpg",
+    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-4.jpg",
+    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-1.jpg",
+    "01_PROJECTS/奇绩潜在空间S9/04-其他/obsidian/未命名.canvas",
+    "01_PROJECTS/Qiji_LatentSpace_S9/04-其他/obsidian/未命名.canvas",
+    "00_INBOX/未命名.canvas",
+    "01_PROJECTS/Qiji_LatentSpace_S9/其他/obsidian/未命名.canvas",
+    "奇绩知识库/04-项目档案/其他/obsidian/未命名.canvas",
+    "未命名.canvas"
+  ]
+}

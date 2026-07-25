@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779550048767-kcjhwea1q",
+  "providerId": "claude",
+  "title": "这个文件已经它的副文件夹就是那个进入Agent的新世界，这个已经是archive，就是它已经过时了，...",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1779550048767,
+  "updatedAt": 1781575023958,
+  "lastResponseAt": 1779590091209,
+  "sessionId": "09ca4eee-26f7-4b94-b1d1-0a19ac917c60",
+  "providerState": {
+    "providerSessionId": "09ca4eee-26f7-4b94-b1d1-0a19ac917c60"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 25372,
+    "cacheCreationInputTokens": 14,
+    "cacheReadInputTokens": 39049,
+    "contextWindow": 200000,
+    "contextTokens": 64435,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "conv-1779549143069-pgm1t4obj",
+  "providerId": "claude",
+  "title": "这个插件可以用来做什么？你知道吗？",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1779549143069,
+  "updatedAt": 1779596125512,
+  "lastResponseAt": 1779549908070,
+  "sessionId": "e56eeb75-1351-4816-8be1-48810a653a28",
+  "providerState": {
+    "providerSessionId": "e56eeb75-1351-4816-8be1-48810a653a28"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 25565,
+    "cacheCreationInputTokens": 195,
+    "cacheReadInputTokens": 39033,
+    "contextWindow": 200000,
+    "contextTokens": 64793,
+    "percentage": 32,
+    "contextWindowIsAuthoritative": true
+  }
+}

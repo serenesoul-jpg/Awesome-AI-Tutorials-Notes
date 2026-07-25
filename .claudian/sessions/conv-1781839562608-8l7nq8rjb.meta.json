@@ -1,0 +1,23 @@
+{
+  "id": "conv-1781839562608-8l7nq8rjb",
+  "providerId": "claude",
+  "title": "插曲幻灯片结尾 → 换成\"三种动机同时存在 + 破局点在能力边界外\"的校准语",
+  "titleGenerationStatus": "failed",
+  "createdAt": 1781839562608,
+  "updatedAt": 1782197944276,
+  "lastResponseAt": 1781845438350,
+  "sessionId": "227495ec-0564-4a60-a42b-a2cd98927e06",
+  "providerState": {
+    "providerSessionId": "227495ec-0564-4a60-a42b-a2cd98927e06"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 0,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 0,
+    "contextWindow": 200000,
+    "contextTokens": 0,
+    "percentage": 0,
+    "contextWindowIsAuthoritative": true
+  }
+}

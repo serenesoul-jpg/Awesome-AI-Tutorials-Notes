@@ -1,0 +1,21 @@
+{
+  "workspace:goto-tab-1": [],
+  "obsidian-charts:creation-helper": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "1"
+    }
+  ],
+  "pdf-plus:copy-link-to-selection": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "C"
+    }
+  ],
+  "editor:toggle-checklist-status": []
+}

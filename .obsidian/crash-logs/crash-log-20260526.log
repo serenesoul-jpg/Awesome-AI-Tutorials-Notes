@@ -1,0 +1,328 @@
+[2026-05-26 22:07:04] 🚀 开始监控 Obsidian 进程...
+[2026-05-26 22:07:04] 日志文件: /Users/rocalight/Desktop/All in one/.obsidian/crash-logs/crash-log-20260526.log
+[2026-05-26 22:07:04] 
+[2026-05-26 22:07:05] ✅ Obsidian 已启动 (PID: 86877, 内存: 1346816 KB)
+[2026-05-26 22:25:05] 🚀 开始监控 Obsidian 进程...
+[2026-05-26 22:25:05] 日志文件: /Users/rocalight/Desktop/All in one/.obsidian/crash-logs/crash-log-20260526.log
+[2026-05-26 22:25:05] 
+[2026-05-26 22:25:05] ✅ Obsidian 已启动 (PID: 86876, 内存: 49136 KB)
+[2026-05-26 22:25:14] ⚠️  检测到 PID 变化: 86876 → 86872
+[2026-05-26 22:25:14] ==========================================
+[2026-05-26 22:25:14] ⚠️  检测到 Obsidian 崩溃！
+[2026-05-26 22:25:14] ==========================================
+[2026-05-26 22:25:14] 系统信息：
+[2026-05-26 22:25:14]   - macOS 版本: 26.4.1
+[2026-05-26 22:25:14]   - 内存使用: 234237.
+[2026-05-26 22:25:14] 
+[2026-05-26 22:25:14] 最近的崩溃报告：
+[2026-05-26 22:25:14]   - 未找到崩溃报告文件
+[2026-05-26 22:25:14] 
+[2026-05-26 22:25:14] Obsidian 应用日志（最后20行）：
+2026-05-26 10:06:08 Success.
+2026-05-26 10:06:08 Latest version is 1.12.7
+2026-05-26 10:06:08 App is up to date.
+2026-05-26 11:06:05 Checking for update using Github
+2026-05-26 11:06:06 Success.
+2026-05-26 11:06:06 Latest version is 1.12.7
+2026-05-26 11:06:06 App is up to date.
+2026-05-26 12:06:05 Checking for update using Github
+2026-05-26 12:06:06 Success.
+2026-05-26 12:06:06 Latest version is 1.12.7
+2026-05-26 12:06:06 App is up to date.
+2026-05-26 13:06:05 Checking for update using Github
+2026-05-26 13:06:05 Success.
+2026-05-26 13:06:05 Latest version is 1.12.7
+2026-05-26 13:06:05 App is up to date.
+2026-05-26 14:04:44 Loading updated app package /Users/rocalight/Library/Application Support/obsidian/obsidian-1.12.7.asar
+2026-05-26 14:04:44 Checking for update using Github
+2026-05-26 14:04:45 Success.
+2026-05-26 14:04:45 Latest version is 1.12.7
+2026-05-26 14:04:45 App is up to date.
+[2026-05-26 22:25:14] 
+[2026-05-26 22:25:14] 已启用的插件：
+[
+  "obsidian-advanced-slides",
+  "table-editor-obsidian",
+  "obsidian-annotator",
+  "calendar",
+  "cmenu-plugin",
+  "dataview",
+  "editing-toolbar",
+  "obsidian-excalidraw-plugin",
+  "obsidian-excel-to-markdown-table",
+  "obsidian-latex-environments",
+  "obsidian-latex-suite",
+  "markdown-table-editor",
+  "obsidian-mind-map",
+  "obsidian-minimal-settings",
+  "mousewheel-image-zoom",
+  "obsidian-markmind",
+  "omnisearch",
+  "oz-image-plugin",
+  "obsidian-paste-image-rename",
+  "quick-latex",
+  "obsidian-style-settings",
+  "mermaid-tools",
+  "obsidian-linter",
+  "obsidian-regex-pipeline",
+  "obsidian-file-cooker",
+  "obsidian-outliner",
+  "Enhanced-editing",
+  "obsidian-mindmap-nextgen",
+  "obsidian-enhancing-export",
+  "obsidian-charts",
+  "obsidian-dictionary-plugin",
+  "search-on-internet",
+  "pdf-plus",
+  "homepage",
+  "templater-obsidian",
+  "quickadd",
+  "obsidian-dice-roller",
+  "obsidian-dynbedded",
+  "open-gate",
+  "claudian",
+  "realclaudian"
+][2026-05-26 22:25:14] 
+[2026-05-26 22:25:14] ==========================================
+[2026-05-26 22:25:14] 
+[2026-05-26 22:25:14] ✅ Obsidian 已重启 (新 PID: 86872, 内存: 275088 KB)
+[2026-05-26 22:25:16] ⚠️  检测到 PID 变化: 86872 → 86876
+[2026-05-26 22:25:16] ==========================================
+[2026-05-26 22:25:16] ⚠️  检测到 Obsidian 崩溃！
+[2026-05-26 22:25:16] ==========================================
+[2026-05-26 22:25:16] 系统信息：
+[2026-05-26 22:25:16]   - macOS 版本: 26.4.1
+[2026-05-26 22:25:16]   - 内存使用: 225847.
+[2026-05-26 22:25:16] 
+[2026-05-26 22:25:16] 最近的崩溃报告：
+[2026-05-26 22:25:16]   - 未找到崩溃报告文件
+[2026-05-26 22:25:16] 
+[2026-05-26 22:25:16] Obsidian 应用日志（最后20行）：
+2026-05-26 10:06:08 Success.
+2026-05-26 10:06:08 Latest version is 1.12.7
+2026-05-26 10:06:08 App is up to date.
+2026-05-26 11:06:05 Checking for update using Github
+2026-05-26 11:06:06 Success.
+2026-05-26 11:06:06 Latest version is 1.12.7
+2026-05-26 11:06:06 App is up to date.
+2026-05-26 12:06:05 Checking for update using Github
+2026-05-26 12:06:06 Success.
+2026-05-26 12:06:06 Latest version is 1.12.7
+2026-05-26 12:06:06 App is up to date.
+2026-05-26 13:06:05 Checking for update using Github
+2026-05-26 13:06:05 Success.
+2026-05-26 13:06:05 Latest version is 1.12.7
+2026-05-26 13:06:05 App is up to date.
+2026-05-26 14:04:44 Loading updated app package /Users/rocalight/Library/Application Support/obsidian/obsidian-1.12.7.asar
+2026-05-26 14:04:44 Checking for update using Github
+2026-05-26 14:04:45 Success.
+2026-05-26 14:04:45 Latest version is 1.12.7
+2026-05-26 14:04:45 App is up to date.
+[2026-05-26 22:25:16] 
+[2026-05-26 22:25:16] 已启用的插件：
+[
+  "obsidian-advanced-slides",
+  "table-editor-obsidian",
+  "obsidian-annotator",
+  "calendar",
+  "cmenu-plugin",
+  "dataview",
+  "editing-toolbar",
+  "obsidian-excalidraw-plugin",
+  "obsidian-excel-to-markdown-table",
+  "obsidian-latex-environments",
+  "obsidian-latex-suite",
+  "markdown-table-editor",
+  "obsidian-mind-map",
+  "obsidian-minimal-settings",
+  "mousewheel-image-zoom",
+  "obsidian-markmind",
+  "omnisearch",
+  "oz-image-plugin",
+  "obsidian-paste-image-rename",
+  "quick-latex",
+  "obsidian-style-settings",
+  "mermaid-tools",
+  "obsidian-linter",
+  "obsidian-regex-pipeline",
+  "obsidian-file-cooker",
+  "obsidian-outliner",
+  "Enhanced-editing",
+  "obsidian-mindmap-nextgen",
+  "obsidian-enhancing-export",
+  "obsidian-charts",
+  "obsidian-dictionary-plugin",
+  "search-on-internet",
+  "pdf-plus",
+  "homepage",
+  "templater-obsidian",
+  "quickadd",
+  "obsidian-dice-roller",
+  "obsidian-dynbedded",
+  "open-gate",
+  "claudian",
+  "realclaudian"
+][2026-05-26 22:25:16] 
+[2026-05-26 22:25:16] ==========================================
+[2026-05-26 22:25:16] 
+[2026-05-26 22:25:16] ✅ Obsidian 已重启 (新 PID: 86876, 内存: 49136 KB)
+[2026-05-26 22:25:27] ⚠️  检测到 PID 变化: 86876 → 86875
+[2026-05-26 22:25:27] ==========================================
+[2026-05-26 22:25:27] ⚠️  检测到 Obsidian 崩溃！
+[2026-05-26 22:25:27] ==========================================
+[2026-05-26 22:25:27] 系统信息：
+[2026-05-26 22:25:27]   - macOS 版本: 26.4.1
+[2026-05-26 22:25:27]   - 内存使用: 205608.
+[2026-05-26 22:25:27] 
+[2026-05-26 22:25:27] 最近的崩溃报告：
+[2026-05-26 22:25:27]   - 未找到崩溃报告文件
+[2026-05-26 22:25:27] 
+[2026-05-26 22:25:27] Obsidian 应用日志（最后20行）：
+2026-05-26 10:06:08 Success.
+2026-05-26 10:06:08 Latest version is 1.12.7
+2026-05-26 10:06:08 App is up to date.
+2026-05-26 11:06:05 Checking for update using Github
+2026-05-26 11:06:06 Success.
+2026-05-26 11:06:06 Latest version is 1.12.7
+2026-05-26 11:06:06 App is up to date.
+2026-05-26 12:06:05 Checking for update using Github
+2026-05-26 12:06:06 Success.
+2026-05-26 12:06:06 Latest version is 1.12.7
+2026-05-26 12:06:06 App is up to date.
+2026-05-26 13:06:05 Checking for update using Github
+2026-05-26 13:06:05 Success.
+2026-05-26 13:06:05 Latest version is 1.12.7
+2026-05-26 13:06:05 App is up to date.
+2026-05-26 14:04:44 Loading updated app package /Users/rocalight/Library/Application Support/obsidian/obsidian-1.12.7.asar
+2026-05-26 14:04:44 Checking for update using Github
+2026-05-26 14:04:45 Success.
+2026-05-26 14:04:45 Latest version is 1.12.7
+2026-05-26 14:04:45 App is up to date.
+[2026-05-26 22:25:27] 
+[2026-05-26 22:25:27] 已启用的插件：
+[
+  "obsidian-advanced-slides",
+  "table-editor-obsidian",
+  "obsidian-annotator",
+  "calendar",
+  "cmenu-plugin",
+  "dataview",
+  "editing-toolbar",
+  "obsidian-excalidraw-plugin",
+  "obsidian-excel-to-markdown-table",
+  "obsidian-latex-environments",
+  "obsidian-latex-suite",
+  "markdown-table-editor",
+  "obsidian-mind-map",
+  "obsidian-minimal-settings",
+  "mousewheel-image-zoom",
+  "obsidian-markmind",
+  "omnisearch",
+  "oz-image-plugin",
+  "obsidian-paste-image-rename",
+  "quick-latex",
+  "obsidian-style-settings",
+  "mermaid-tools",
+  "obsidian-linter",
+  "obsidian-regex-pipeline",
+  "obsidian-file-cooker",
+  "obsidian-outliner",
+  "Enhanced-editing",
+  "obsidian-mindmap-nextgen",
+  "obsidian-enhancing-export",
+  "obsidian-charts",
+  "obsidian-dictionary-plugin",
+  "search-on-internet",
+  "pdf-plus",
+  "homepage",
+  "templater-obsidian",
+  "quickadd",
+  "obsidian-dice-roller",
+  "obsidian-dynbedded",
+  "open-gate",
+  "claudian",
+  "realclaudian"
+][2026-05-26 22:25:27] 
+[2026-05-26 22:25:27] ==========================================
+[2026-05-26 22:25:27] 
+[2026-05-26 22:25:27] ✅ Obsidian 已重启 (新 PID: 86875, 内存: 116896 KB)
+[2026-05-26 22:25:29] ⚠️  检测到 PID 变化: 86875 → 86876
+[2026-05-26 22:25:29] ==========================================
+[2026-05-26 22:25:29] ⚠️  检测到 Obsidian 崩溃！
+[2026-05-26 22:25:29] ==========================================
+[2026-05-26 22:25:29] 系统信息：
+[2026-05-26 22:25:29]   - macOS 版本: 26.4.1
+[2026-05-26 22:25:29]   - 内存使用: 196177.
+[2026-05-26 22:25:29] 
+[2026-05-26 22:25:29] 最近的崩溃报告：
+[2026-05-26 22:25:29]   - 未找到崩溃报告文件
+[2026-05-26 22:25:29] 
+[2026-05-26 22:25:29] Obsidian 应用日志（最后20行）：
+2026-05-26 10:06:08 Success.
+2026-05-26 10:06:08 Latest version is 1.12.7
+2026-05-26 10:06:08 App is up to date.
+2026-05-26 11:06:05 Checking for update using Github
+2026-05-26 11:06:06 Success.
+2026-05-26 11:06:06 Latest version is 1.12.7
+2026-05-26 11:06:06 App is up to date.
+2026-05-26 12:06:05 Checking for update using Github
+2026-05-26 12:06:06 Success.
+2026-05-26 12:06:06 Latest version is 1.12.7
+2026-05-26 12:06:06 App is up to date.
+2026-05-26 13:06:05 Checking for update using Github
+2026-05-26 13:06:05 Success.
+2026-05-26 13:06:05 Latest version is 1.12.7
+2026-05-26 13:06:05 App is up to date.
+2026-05-26 14:04:44 Loading updated app package /Users/rocalight/Library/Application Support/obsidian/obsidian-1.12.7.asar
+2026-05-26 14:04:44 Checking for update using Github
+2026-05-26 14:04:45 Success.
+2026-05-26 14:04:45 Latest version is 1.12.7
+2026-05-26 14:04:45 App is up to date.
+[2026-05-26 22:25:29] 
+[2026-05-26 22:25:29] 已启用的插件：
+[
+  "obsidian-advanced-slides",
+  "table-editor-obsidian",
+  "obsidian-annotator",
+  "calendar",
+  "cmenu-plugin",
+  "dataview",
+  "editing-toolbar",
+  "obsidian-excalidraw-plugin",
+  "obsidian-excel-to-markdown-table",
+  "obsidian-latex-environments",
+  "obsidian-latex-suite",
+  "markdown-table-editor",
+  "obsidian-mind-map",
+  "obsidian-minimal-settings",
+  "mousewheel-image-zoom",
+  "obsidian-markmind",
+  "omnisearch",
+  "oz-image-plugin",
+  "obsidian-paste-image-rename",
+  "quick-latex",
+  "obsidian-style-settings",
+  "mermaid-tools",
+  "obsidian-linter",
+  "obsidian-regex-pipeline",
+  "obsidian-file-cooker",
+  "obsidian-outliner",
+  "Enhanced-editing",
+  "obsidian-mindmap-nextgen",
+  "obsidian-enhancing-export",
+  "obsidian-charts",
+  "obsidian-dictionary-plugin",
+  "search-on-internet",
+  "pdf-plus",
+  "homepage",
+  "templater-obsidian",
+  "quickadd",
+  "obsidian-dice-roller",
+  "obsidian-dynbedded",
+  "open-gate",
+  "claudian",
+  "realclaudian"
+][2026-05-26 22:25:29] 
+[2026-05-26 22:25:29] ==========================================
+[2026-05-26 22:25:29] 
+[2026-05-26 22:25:29] ✅ Obsidian 已重启 (新 PID: 86876, 内存: 49136 KB)

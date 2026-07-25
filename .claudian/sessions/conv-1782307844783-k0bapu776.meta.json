@@ -1,0 +1,23 @@
+{
+  "id": "conv-1782307844783-k0bapu776",
+  "providerId": "claude",
+  "title": "这是一个关于 PARA 分类法的问题。用户想知道在 `03_RESOURCES/AI大模型面试...",
+  "titleGenerationStatus": "success",
+  "createdAt": 1782307844783,
+  "updatedAt": 1782479265323,
+  "lastResponseAt": 1782350840793,
+  "sessionId": "7cfff6f1-6beb-48bb-bf0f-888ea4d79160",
+  "providerState": {
+    "providerSessionId": "7cfff6f1-6beb-48bb-bf0f-888ea4d79160"
+  },
+  "usage": {
+    "model": "opus",
+    "inputTokens": 61,
+    "cacheCreationInputTokens": 0,
+    "cacheReadInputTokens": 105984,
+    "contextWindow": 200000,
+    "contextTokens": 106045,
+    "percentage": 53,
+    "contextWindowIsAuthoritative": true
+  }
+}

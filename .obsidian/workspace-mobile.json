@@ -1,0 +1,251 @@
+{
+  "main": {
+    "id": "4535e2e8cdabf7db",
+    "type": "split",
+    "children": [
+      {
+        "id": "509b5d541a64c8f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "2aadd8356aba8f40",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_HOME.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "00_HOME"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f698930648802788",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "cf615a0017be478b",
+        "type": "leaf",
+        "state": {
+          "type": "file-explorer",
+          "state": {
+            "sortOrder": "alphabetical",
+            "autoReveal": false
+          },
+          "icon": "lucide-folder-closed",
+          "title": "Files"
+        }
+      },
+      {
+        "id": "02002e47d77e0170",
+        "type": "leaf",
+        "state": {
+          "type": "search",
+          "state": {
+            "query": "",
+            "matchingCase": false,
+            "explainSearch": false,
+            "collapseAll": false,
+            "extraContext": false,
+            "sortOrder": "alphabetical"
+          },
+          "icon": "lucide-search",
+          "title": "Search"
+        }
+      },
+      {
+        "id": "7e3604ff230f5d12",
+        "type": "leaf",
+        "state": {
+          "type": "tag",
+          "state": {
+            "sortOrder": "frequency",
+            "useHierarchy": true,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-tags",
+          "title": "Tags"
+        }
+      },
+      {
+        "id": "71a3fb935443a244",
+        "type": "leaf",
+        "state": {
+          "type": "bookmarks",
+          "state": {},
+          "icon": "lucide-bookmark",
+          "title": "Bookmarks"
+        }
+      }
+    ],
+    "currentTab": 0,
+    "pinned": true
+  },
+  "right": {
+    "id": "6d3a80f0f0c39256",
+    "type": "mobile-drawer",
+    "children": [
+      {
+        "id": "480b92543f9c312a",
+        "type": "leaf",
+        "state": {
+          "type": "backlink",
+          "state": {
+            "file": "学术研究/课程讲义/知识管理系列/第一节课讲义：从 0 到 1——手把手搭建你的 AI 驱动知识库.md",
+            "collapseAll": true,
+            "extraContext": false,
+            "sortOrder": "alphabetical",
+            "showSearch": false,
+            "searchQuery": "",
+            "backlinkCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-coming-in",
+          "title": "Backlinks"
+        }
+      },
+      {
+        "id": "4d976fe2a015023a",
+        "type": "leaf",
+        "state": {
+          "type": "outgoing-link",
+          "state": {
+            "linksCollapsed": false,
+            "unlinkedCollapsed": true
+          },
+          "icon": "links-going-out",
+          "title": "Outgoing links"
+        }
+      },
+      {
+        "id": "6d7db604cf5a3655",
+        "type": "leaf",
+        "state": {
+          "type": "outline",
+          "state": {
+            "followCursor": false,
+            "showSearch": false,
+            "searchQuery": ""
+          },
+          "icon": "lucide-list",
+          "title": "Outline"
+        }
+      },
+      {
+        "id": "168f6639c2ebf6f4",
+        "type": "leaf",
+        "state": {
+          "type": "calendar",
+          "state": {},
+          "icon": "lucide-ghost",
+          "title": "calendar"
+        }
+      },
+      {
+        "id": "b166bacb8bbf8e0c",
+        "type": "leaf",
+        "state": {
+          "type": "DICE_ROLLER_VIEW",
+          "state": {},
+          "icon": "dices",
+          "title": "Dice Tray"
+        }
+      }
+    ],
+    "currentTab": 0
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "zk-prefixer:Create new unique note": false,
+      "random-note:Open random note": false,
+      "audio-recorder:Start/stop recording": false,
+      "workspaces:Manage workspace layouts": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "markdown-table-editor:Open Markdown Table Editor": false,
+      "omnisearch:Omnisearch": false,
+      "mermaid-tools:Open Mermaid Toolbar": false,
+      "obsidian-regex-pipeline:Regex Rulesets": false,
+      "pdf-plus:PDF++: Toggle auto-copy": false,
+      "pdf-plus:PDF++: Toggle auto-focus": false,
+      "pdf-plus:PDF++: Toggle auto-paste": false,
+      "homepage:Open homepage": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "2aadd8356aba8f40",
+  "lastOpenFiles": [
+    "Linux.md",
+    "Linus.md",
+    "未命名 1.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/4 第四章外部分析/第四章 外部分析之五力模型.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/4 第四章外部分析/第四章补充：外部分析之规模化与去规模化.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/4 第四章外部分析/第四章补充：外部分析之竞争对手分析.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/4 第四章外部分析/第四章补充：外部分析之用户思维.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/3第三章 核心战略思维/第三章第三节：核心战略思维之三｜取舍.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/3第三章 核心战略思维/第三章第一节：核心战略思维之一｜革故.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/3第三章 核心战略思维/第三章第五节：核心战略思维之五｜战略思维偏差.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/3第三章 核心战略思维/第三章第四节：核心战略思维之四｜协同契合性.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/3第三章 核心战略思维/第三章第二节：核心战略思维之二｜竞争的本质.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/重要理论整理/内外环境分析逻辑.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/重要理论整理/21-22年考试论述题.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/重要理论整理/竞争的本质.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/重要理论整理/战略转折点模型.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/重要理论整理/三种外部分析方法.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/重要理论整理/试错机制.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/重要理论整理/内部分析.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/案例合集/案例内容与用法整理.md",
+    "学术研究/专业课笔记/本科阶段/大三课程/战略管理/期末笔记整理/案例合集/战略管理课程案例大全（共45个）.md",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/05_period4_income_structure.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/09_financial_indicators_heatmap.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/02_profit_rate_trend.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/10_financial_overview.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/01_income_expense_trend.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/08_investment_scale_change.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/03_cash_flow_net_assets.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/06_income_items_trend.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/04_period1_income_structure.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/figures/07_loan_repayment_status.png",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/results/financial_visualization_fixed.py",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/results/financial_visualization.py",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/results/enhanced_financial_analysis_english.py",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/results/financial_visualization_final.py",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/results/enhanced_financial_analysis.py",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/results/interactive_dashboard.py",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/datas/第2期收入明细表.csv",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/datas/income_details.csv",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/datas/第4期收入明细表.csv",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/datas/轩菁阁田园综合体财务数据抓取汇总报告.md",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/datas/financial_summary_report.md",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/datas/第3期收入明细表.csv",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/ref/中国数字田园经济调研报告（2025）.md",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/ref/framecc.md",
+    "学术研究/案例研究/企业案例/数字田园综合体/体验/ref/rulers.md",
+    "未命名.canvas"
+  ]
+}
