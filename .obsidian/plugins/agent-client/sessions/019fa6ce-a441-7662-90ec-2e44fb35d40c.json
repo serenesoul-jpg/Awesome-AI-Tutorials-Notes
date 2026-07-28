@@ -3567,7 +3567,528 @@
         }
       ],
       "timestamp": "2026-07-28T08:34:40.652Z"
+    },
+    {
+      "id": "d8ecf7e9-8a9d-4b35-b930-686909714e92",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "请完善这份深度学习的笔记，请按照笔记标准格式为我扩充写完这部分的内容，也可以附上一些你认为好的学习资料，请先计划后行动",
+          "autoMentionContext": {
+            "noteName": "深度学习",
+            "notePath": "深度学习实践/深度学习.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T09:37:23.786Z"
+    },
+    {
+      "id": "a323f7dd-03a3-4173-b8d5-2b29d1a39d54",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "我会先读取 [[深度学习]]、标准模板和同目录内容；再核对几类核心学习资料的当前链接，最后按“实践入口笔记”的结构扩写并检查 Obsidian 格式。先看目标笔记和目录现状，确认是否已有配套代码或资料需要链接进去。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[深度学习]]、学习笔记模板和同目录文件",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "核对适合深度学习入门与实践的资料链接",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "规划笔记结构：定位、前置基础、知识地图、路线、实践流程、项目与资料",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[深度学习]]",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T09:37:34.062Z"
+    },
+    {
+      "id": "02ced208-d118-44da-a3d0-402c8d93a964",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_FZ9YXvqKqHmJS2Vlv6RMWSRr",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_FZ9YXvqKqHmJS2Vlv6RMWSRr",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "started_at_ms": 1785231483240,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T09:38:03.304Z"
+    },
+    {
+      "id": "60382dd5-19cb-4a6b-a7d6-bd7beb8bdeb1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_SNSol02tx9vln7F7Pj8hBhhn",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_SNSol02tx9vln7F7Pj8hBhhn",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "started_at_ms": 1785231483240,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T09:38:03.304Z"
+    },
+    {
+      "id": "377cd7f6-5d4b-4f26-8994-8579a0b57fcd",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Wif3eQaIbDwUXXrGC0TLnIad",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践' -Force",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_Wif3eQaIbDwUXXrGC0TLnIad",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "started_at_ms": 1785231483265,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践' -Force"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践' -Force"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T09:38:03.304Z"
+    },
+    {
+      "id": "53a2a866-465a-4c80-8727-36ae822f84ea",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0be553587cfa9ba2016a6878842fe4819198eeb712c89200a2",
+          "title": "Searching for: PyTorch tutorials official deep learning quickstart, Dive into Deep Learning book official PyTorch, fast.ai course practical deep learning official, Deep Learning Book official MIT Press",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "PyTorch tutorials official deep learning quickstart",
+            "action": {
+              "type": "search",
+              "query": "PyTorch tutorials official deep learning quickstart",
+              "queries": [
+                "PyTorch tutorials official deep learning quickstart",
+                "Dive into Deep Learning book official PyTorch",
+                "fast.ai course practical deep learning official",
+                "Deep Learning Book official MIT Press"
+              ]
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "目标笔记目前只有模板骨架、LeeDL 仓库、本地 PDF 和两个视频链接。我已核对了 PyTorch、Dive into Deep Learning、fast.ai、Deep Learning Book 等资料的当前入口，接下来会把它们放进“相关链接”并按实践路线组织正文。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[深度学习]]、学习笔记模板和同目录文件",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "核对适合深度学习入门与实践的资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划笔记结构：定位、前置基础、知识地图、路线、实践流程、项目与资料",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[深度学习]]",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T09:38:12.486Z"
+    },
+    {
+      "id": "45154468-76e7-400c-bf62-81a06955cd91",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_08f8df66f02a5a7b016a6878a47554819393ed6d0b7df8a7ed",
+          "title": "Opening: https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html",
+            "action": {
+              "type": "open_page",
+              "url": "https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "结构计划：这份 [[深度学习]] 会作为实践入口页，先讲它和 [[机器学习]] 的关系，再补前置基础、神经网络知识地图、PyTorch 标准训练流程、阶段学习路线、练习项目、常见误区和资料链接。重点放在“能训练、能评估、能复盘”，不过度堆公式。现在改写 [[深度学习]]。我会保留你已有的 LeeDL、3Blue1Brown 风格视频和闪客视频链接，同时补充官方/经典资料。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[深度学习]]、学习笔记模板和同目录文件",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "核对适合深度学习入门与实践的资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划笔记结构：定位、前置基础、知识地图、路线、实践流程、项目与资料",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[深度学习]]",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T09:39:13.299Z"
+    },
+    {
+      "id": "366d1611-cf75-43f8-96dc-0877187c34f8",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_6tYXtTMOHZueOwi6wrVlDMcI",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md",
+              "newText": "---\ntitle: \"深度学习\"\ndate: \"2026-07-28\"\ntags:\n  - 深度学习\n  - PyTorch\n  - 神经网络\n  - Datawhale\n  - AI基础\nstatus: draft\n---\n\n# 深度学习\n\n## 摘要\n\n深度学习是机器学习的一个重要分支，核心是使用多层神经网络从数据中自动学习表示。它在计算机视觉、自然语言处理、语音识别、推荐系统、生成模型和大模型中都有基础性作用。\n\n在 [[学习路线-清洗版]] 中，深度学习应放在 [[Python]]、[[Numpy]]、[[Pandas]] 和 [[机器学习]] 之后学习。前置基础解决“数据如何表示、模型如何评估”的问题；深度学习进一步关注神经网络结构、反向传播、优化器、训练技巧、GPU 计算和框架实践。\n\n本笔记作为深度学习实践入口，目标不是一次性吃完所有模型，而是先跑通一个可复现的训练流程：准备数据、定义网络、选择损失函数、训练模型、验证效果、保存结果、分析错误样本。当前建议以 PyTorch 为主线学习。\n\n## 正文\n\n### 学习定位\n\n深度学习阶段要解决三个问题：\n\n- 神经网络如何表达函数：模型可以看成 $y=f_\\theta(x)$，其中 $\\theta$ 是需要学习的参数。\n- 模型如何学习参数：通过损失函数衡量预测误差，再用反向传播和优化器更新参数。\n- 如何完成工程实践：用框架组织数据、模型、训练循环、验证、保存和复现实验。\n\n这一阶段的最低完成标准：\n\n- 能解释张量、参数、前向传播、损失函数、反向传播和优化器。\n- 能使用 PyTorch 定义一个简单神经网络。\n- 能完成一个分类任务和一个回归任务。\n- 能理解训练集、验证集、测试集和数据加载器的作用。\n- 能判断过拟合、欠拟合、学习率过大或过小等常见问题。\n- 能保存模型权重，并复现一次预测结果。\n- 能写一篇深度学习实验复盘，记录数据、模型、参数、指标和问题。\n\n### 前置基础\n\n| 前置笔记 | 需要掌握的内容 | 用途 |\n|---|---|---|\n| [[Python]] | 函数、类、模块、文件处理、调试 | 编写训练脚本和组织项目结构 |\n| [[Numpy]] | 数组、矩阵、广播、向量化 | 理解 Tensor 和批量计算 |\n| [[Pandas]] | 数据读取、清洗、标签处理 | 构造训练集和分析实验结果 |\n| [[机器学习]] | 训练/测试划分、评估指标、过拟合、特征工程 | 理解模型实验的基本方法 |\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见实践 |\n|---|---|---|---|\n| 张量基础 | Tensor、shape、dtype、device、广播 | 理解深度学习中的数据表示 | 创建张量、切换 CPU/GPU |\n| 自动求导 | 计算图、梯度、`backward()`、`no_grad()` | 理解参数如何被更新 | 手写线性回归训练 |\n| 神经网络 | 层、激活函数、前向传播、参数 | 能定义基础 MLP | MNIST 分类 |\n| 损失函数 | 交叉熵、MSE、负对数似然 | 能按任务选择损失 | 分类与回归实验 |\n| 优化器 | SGD、Momentum、Adam、学习率 | 理解训练速度和稳定性 | 比较不同优化器 |\n| 数据管道 | Dataset、DataLoader、batch、shuffle | 能批量加载数据 | 自定义数据集 |\n| 正则化 | Dropout、权重衰减、数据增强、早停 | 能缓解过拟合 | 图像分类实验 |\n| CNN | 卷积、池化、通道、感受野 | 理解图像模型基础 | CIFAR-10 分类 |\n| RNN / 序列模型 | 序列、隐藏状态、LSTM / GRU | 理解序列建模思路 | 文本分类入门 |\n| Transformer | Attention、位置编码、Encoder / Decoder | 理解大模型架构基础 | 阅读简化版 Transformer |\n| 训练技巧 | 学习率调度、梯度裁剪、混合精度、日志记录 | 能提升训练稳定性 | 记录训练曲线 |\n| 实验复现 | 随机种子、配置文件、模型保存、版本记录 | 能复现实验结果 | 保存 checkpoint |\n\n### 推荐学习顺序\n\n#### 第一阶段：理解神经网络基本过程\n\n目标是先建立“输入 - 前向传播 - 损失 - 反向传播 - 参数更新”的闭环。\n\n- 理解线性层、激活函数和多层感知机。\n- 理解损失函数如何衡量预测误差。\n- 理解梯度下降如何更新参数。\n- 用 PyTorch 写一个最小训练循环。\n\n阶段成果：\n\n- 能解释一次训练 step 里发生了什么。\n- 能手写一个线性回归或二分类训练脚本。\n- 能画出 loss 随 epoch 变化的曲线。\n\n#### 第二阶段：掌握 PyTorch 基础\n\n目标是熟悉 PyTorch 的核心对象和代码结构。\n\n- 学习 Tensor 创建、索引、形状变换和 device 切换。\n- 学习 `torch.nn.Module` 定义模型。\n- 学习 `Dataset` 和 `DataLoader` 组织数据。\n- 学习 `loss.backward()`、`optimizer.step()`、`optimizer.zero_grad()`。\n- 学习训练模式和评估模式：`model.train()` 与 `model.eval()`。\n\n阶段成果：\n\n- 能写出标准 PyTorch 训练模板。\n- 能保存和加载模型权重。\n- 能区分训练阶段和验证阶段代码。\n\n#### 第三阶段：完成基础图像分类\n\n目标是把深度学习应用到最常见的 CV 入门任务。\n\n- 使用 MNIST 或 Fashion-MNIST 跑通分类任务。\n- 从 MLP 过渡到 CNN。\n- 理解卷积、池化、通道数和特征图。\n- 学习数据增强和归一化。\n- 输出准确率、混淆矩阵和错误样本。\n\n阶段成果：\n\n- 一个可运行的图像分类 notebook 或脚本。\n- 一张训练/验证 loss 曲线。\n- 一份错误样本分析。\n\n#### 第四阶段：理解序列模型和 Transformer\n\n目标是为 NLP 和大模型打基础。\n\n- 理解文本如何转成 token 和向量。\n- 了解 RNN、LSTM、GRU 的基本思想。\n- 理解 Attention 解决什么问题。\n- 理解 Transformer 的 Encoder、Decoder、Self-Attention 和位置编码。\n- 先关注输入输出和数据流，不急于推完整公式。\n\n阶段成果：\n\n- 能说明 Attention 和普通序列模型的区别。\n- 能画出 Transformer 的简化结构。\n- 能读懂一个简化文本分类模型的代码。\n\n#### 第五阶段：完成一个完整深度学习项目\n\n目标是形成项目闭环，而不是只跑通教程代码。\n\n- 明确任务和评价指标。\n- 整理数据集和目录结构。\n- 定义模型、训练脚本、验证脚本和配置。\n- 记录训练曲线、最优 checkpoint 和实验参数。\n- 分析错误样本和失败原因。\n- 写项目 README 和 Obsidian 复盘笔记。\n\n阶段成果：\n\n- 一个可复现训练项目。\n- 一份实验记录表。\n- 一篇深度学习项目复盘。\n\n### PyTorch 标准训练流程\n\n建议先固定一个最小模板：\n\n1. 准备数据集：构造 `Dataset` 和 `DataLoader`。\n2. 定义模型：继承 `nn.Module`，实现 `forward()`。\n3. 选择损失函数：分类常用 `CrossEntropyLoss`，回归常用 `MSELoss`。\n4. 选择优化器：入门优先使用 Adam 或 SGD。\n5. 训练循环：前向传播、计算损失、反向传播、更新参数。\n6. 验证模型：关闭梯度，使用验证集计算指标。\n7. 保存结果：保存权重、训练曲线和配置。\n8. 复盘实验：记录问题、误差样本和下一步改进。\n\n最小训练循环示例：\n\n```python\nimport torch\nfrom torch import nn\n\nmodel = nn.Sequential(\n    nn.Linear(10, 32),\n    nn.ReLU(),\n    nn.Linear(32, 2),\n)\n\nloss_fn = nn.CrossEntropyLoss()\noptimizer = torch.optim.Adam(model.parameters(), lr=1e-3)\n\nfor epoch in range(10):\n    model.train()\n\n    for x, y in train_loader:\n        logits = model(x)\n        loss = loss_fn(logits, y)\n\n        optimizer.zero_grad()\n        loss.backward()\n        optimizer.step()\n```\n\n验证阶段示例：\n\n```python\nmodel.eval()\ncorrect = 0\ntotal = 0\n\nwith torch.no_grad():\n    for x, y in val_loader:\n        logits = model(x)\n        pred = logits.argmax(dim=1)\n        correct += (pred == y).sum().item()\n        total += y.numel()\n\naccuracy = correct / total\nprint(f\"val accuracy: {accuracy:.4f}\")\n```\n\n### 实验记录模板\n\n| 项目 | 记录内容 |\n|---|---|\n| 任务 | 分类 / 回归 / 检测 / 分割 / 文本分类 |\n| 数据 | 数据来源、样本数量、类别数、划分方式 |\n| 输入 | 输入 shape、预处理、增强方式 |\n| 模型 | 模型结构、参数量、是否使用预训练 |\n| 训练 | batch size、epoch、学习率、优化器、损失函数 |\n| 指标 | accuracy、F1、AUC、MSE、mAP、IoU 等 |\n| 结果 | 最优指标、训练曲线、验证表现 |\n| 问题 | 过拟合、欠拟合、数据噪声、类别不平衡 |\n| 改进 | 数据增强、调学习率、换模型、加正则、清洗数据 |\n\n### 练习清单\n\n- [ ] 学习 Tensor 创建、索引、形状变换和 device 切换。\n- [ ] 用自动求导实现一个简单函数的梯度计算。\n- [ ] 手写一个线性回归训练循环。\n- [ ] 使用 `nn.Module` 定义一个 MLP。\n- [ ] 使用 `Dataset` 和 `DataLoader` 加载数据。\n- [ ] 完成 MNIST 或 Fashion-MNIST 分类。\n- [ ] 比较 SGD 和 Adam 的训练曲线。\n- [ ] 尝试不同学习率，观察 loss 是否震荡或收敛过慢。\n- [ ] 在图像分类中加入 Dropout 或数据增强。\n- [ ] 保存并加载模型 checkpoint。\n- [ ] 阅读 LeeDL 教程中的一个章节并整理笔记。\n- [ ] 完成一个深度学习项目复盘。\n\n### 项目建议\n\n#### MNIST / Fashion-MNIST 分类\n\n适合第一个深度学习项目。重点是跑通训练、验证、保存模型和分析错误样本。\n\n#### CIFAR-10 图像分类\n\n适合练习 CNN、数据增强、过拟合分析和模型对比。\n\n#### 猫狗分类\n\n适合练习真实图片数据组织、迁移学习和预训练模型。\n\n#### 文本情感分类\n\n适合衔接 NLP。重点是文本清洗、tokenization、embedding 和分类指标。\n\n#### 简化 Transformer 阅读与复现\n\n适合为大模型打基础。建议先理解 Attention 输入输出，再阅读完整实现。\n\n### 常见误区\n\n- 只看模型结构，不记录数据处理和训练参数。\n- 过早追求复杂网络，忽视 baseline。\n- 不区分训练集和验证集，导致模型效果判断失真。\n- 不画 loss 曲线，只看最后一个指标。\n- 学习率随便设，遇到不收敛就直接换模型。\n- 不保存随机种子和配置，实验结果难以复现。\n- 把框架 API 当成核心，忽略反向传播、损失函数和优化目标。\n\n### 与后续方向的衔接\n\n| 后续方向 | 深度学习中最需要掌握的部分 | 原因 |\n|---|---|---|\n| CV | CNN、数据增强、迁移学习、分类指标 | 图像分类、检测、分割都建立在这些基础上 |\n| NLP | Embedding、序列模型、Attention、Transformer | 文本分类、摘要、问答和 LLM 都依赖这些概念 |\n| 推荐系统 | Embedding、MLP、特征交叉、排序损失 | 深度推荐模型常用用户和物品向量 |\n| 多模态 | 图像编码器、文本编码器、对齐目标 | 多模态模型需要理解不同模态表示 |\n| 大模型应用 | Transformer、预训练、微调、推理成本 | 理解 LLM 能力边界和工程约束 |\n\n## 相关链接\n\n### 本地资料\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| LeeDL Tutorial PDF | 本地 PDF | 系统学习李宏毅深度学习课程整理材料 | [[LeeDL_Tutorial_v.1.2.4.pdf]] |\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| LeeDL Tutorial | Datawhale 课程 | 配合李宏毅深度学习课程学习 | [GitHub](https://github.com/datawhalechina/leedl-tutorial) |\n| PyTorch Tutorials | 官方教程 | 学习 PyTorch 标准实践 | [PyTorch Tutorials](https://pytorch.org/tutorials/) |\n| PyTorch Quickstart | 官方入门 | 快速跑通训练流程 | [Quickstart](https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html) |\n| Dive into Deep Learning | 交互式教材 | 系统学习深度学习和代码实现 | [D2L](https://d2l.ai/) |\n| Practical Deep Learning for Coders | 实战课程 | 从项目入手学习深度学习 | [fast.ai](https://course.fast.ai/) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| Deep Learning Book | 免费英文书 | 经典理论教材，适合补基础概念 | [MIT Press](https://www.deeplearningbook.org/) |\n| Stanford CS231n | 课程资料 | 适合学习 CNN 和视觉任务 | [CS231n](https://cs231n.stanford.edu/) |\n| Stanford CS224n | 课程资料 | 适合学习 NLP 和 Transformer 前置内容 | [CS224n](https://web.stanford.edu/class/cs224n/) |\n| 3Blue1Brown 神经网络视频 | 可视化视频 | 适合理解神经网络、反向传播和梯度下降直觉 | [Bilibili](https://www.bilibili.com/video/BV1idpkzsEwZ/) |\n| 闪客：一小时从函数到 Transformer | 中文视频 | 适合快速建立从函数到 Transformer 的整体框架 | [Bilibili](https://www.bilibili.com/video/BV1NCgVzoEG9/) |\n\n### 相关笔记\n\n- [[Python]]\n- [[Numpy]]\n- [[Pandas]]\n- [[机器学习]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_6tYXtTMOHZueOwi6wrVlDMcI",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md": {
+                "type": "add",
+                "content": "---\ntitle: \"深度学习\"\ndate: \"2026-07-28\"\ntags:\n  - 深度学习\n  - PyTorch\n  - 神经网络\n  - Datawhale\n  - AI基础\nstatus: draft\n---\n\n# 深度学习\n\n## 摘要\n\n深度学习是机器学习的一个重要分支，核心是使用多层神经网络从数据中自动学习表示。它在计算机视觉、自然语言处理、语音识别、推荐系统、生成模型和大模型中都有基础性作用。\n\n在 [[学习路线-清洗版]] 中，深度学习应放在 [[Python]]、[[Numpy]]、[[Pandas]] 和 [[机器学习]] 之后学习。前置基础解决“数据如何表示、模型如何评估”的问题；深度学习进一步关注神经网络结构、反向传播、优化器、训练技巧、GPU 计算和框架实践。\n\n本笔记作为深度学习实践入口，目标不是一次性吃完所有模型，而是先跑通一个可复现的训练流程：准备数据、定义网络、选择损失函数、训练模型、验证效果、保存结果、分析错误样本。当前建议以 PyTorch 为主线学习。\n\n## 正文\n\n### 学习定位\n\n深度学习阶段要解决三个问题：\n\n- 神经网络如何表达函数：模型可以看成 $y=f_\\theta(x)$，其中 $\\theta$ 是需要学习的参数。\n- 模型如何学习参数：通过损失函数衡量预测误差，再用反向传播和优化器更新参数。\n- 如何完成工程实践：用框架组织数据、模型、训练循环、验证、保存和复现实验。\n\n这一阶段的最低完成标准：\n\n- 能解释张量、参数、前向传播、损失函数、反向传播和优化器。\n- 能使用 PyTorch 定义一个简单神经网络。\n- 能完成一个分类任务和一个回归任务。\n- 能理解训练集、验证集、测试集和数据加载器的作用。\n- 能判断过拟合、欠拟合、学习率过大或过小等常见问题。\n- 能保存模型权重，并复现一次预测结果。\n- 能写一篇深度学习实验复盘，记录数据、模型、参数、指标和问题。\n\n### 前置基础\n\n| 前置笔记 | 需要掌握的内容 | 用途 |\n|---|---|---|\n| [[Python]] | 函数、类、模块、文件处理、调试 | 编写训练脚本和组织项目结构 |\n| [[Numpy]] | 数组、矩阵、广播、向量化 | 理解 Tensor 和批量计算 |\n| [[Pandas]] | 数据读取、清洗、标签处理 | 构造训练集和分析实验结果 |\n| [[机器学习]] | 训练/测试划分、评估指标、过拟合、特征工程 | 理解模型实验的基本方法 |\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见实践 |\n|---|---|---|---|\n| 张量基础 | Tensor、shape、dtype、device、广播 | 理解深度学习中的数据表示 | 创建张量、切换 CPU/GPU |\n| 自动求导 | 计算图、梯度、`backward()`、`no_grad()` | 理解参数如何被更新 | 手写线性回归训练 |\n| 神经网络 | 层、激活函数、前向传播、参数 | 能定义基础 MLP | MNIST 分类 |\n| 损失函数 | 交叉熵、MSE、负对数似然 | 能按任务选择损失 | 分类与回归实验 |\n| 优化器 | SGD、Momentum、Adam、学习率 | 理解训练速度和稳定性 | 比较不同优化器 |\n| 数据管道 | Dataset、DataLoader、batch、shuffle | 能批量加载数据 | 自定义数据集 |\n| 正则化 | Dropout、权重衰减、数据增强、早停 | 能缓解过拟合 | 图像分类实验 |\n| CNN | 卷积、池化、通道、感受野 | 理解图像模型基础 | CIFAR-10 分类 |\n| RNN / 序列模型 | 序列、隐藏状态、LSTM / GRU | 理解序列建模思路 | 文本分类入门 |\n| Transformer | Attention、位置编码、Encoder / Decoder | 理解大模型架构基础 | 阅读简化版 Transformer |\n| 训练技巧 | 学习率调度、梯度裁剪、混合精度、日志记录 | 能提升训练稳定性 | 记录训练曲线 |\n| 实验复现 | 随机种子、配置文件、模型保存、版本记录 | 能复现实验结果 | 保存 checkpoint |\n\n### 推荐学习顺序\n\n#### 第一阶段：理解神经网络基本过程\n\n目标是先建立“输入 - 前向传播 - 损失 - 反向传播 - 参数更新”的闭环。\n\n- 理解线性层、激活函数和多层感知机。\n- 理解损失函数如何衡量预测误差。\n- 理解梯度下降如何更新参数。\n- 用 PyTorch 写一个最小训练循环。\n\n阶段成果：\n\n- 能解释一次训练 step 里发生了什么。\n- 能手写一个线性回归或二分类训练脚本。\n- 能画出 loss 随 epoch 变化的曲线。\n\n#### 第二阶段：掌握 PyTorch 基础\n\n目标是熟悉 PyTorch 的核心对象和代码结构。\n\n- 学习 Tensor 创建、索引、形状变换和 device 切换。\n- 学习 `torch.nn.Module` 定义模型。\n- 学习 `Dataset` 和 `DataLoader` 组织数据。\n- 学习 `loss.backward()`、`optimizer.step()`、`optimizer.zero_grad()`。\n- 学习训练模式和评估模式：`model.train()` 与 `model.eval()`。\n\n阶段成果：\n\n- 能写出标准 PyTorch 训练模板。\n- 能保存和加载模型权重。\n- 能区分训练阶段和验证阶段代码。\n\n#### 第三阶段：完成基础图像分类\n\n目标是把深度学习应用到最常见的 CV 入门任务。\n\n- 使用 MNIST 或 Fashion-MNIST 跑通分类任务。\n- 从 MLP 过渡到 CNN。\n- 理解卷积、池化、通道数和特征图。\n- 学习数据增强和归一化。\n- 输出准确率、混淆矩阵和错误样本。\n\n阶段成果：\n\n- 一个可运行的图像分类 notebook 或脚本。\n- 一张训练/验证 loss 曲线。\n- 一份错误样本分析。\n\n#### 第四阶段：理解序列模型和 Transformer\n\n目标是为 NLP 和大模型打基础。\n\n- 理解文本如何转成 token 和向量。\n- 了解 RNN、LSTM、GRU 的基本思想。\n- 理解 Attention 解决什么问题。\n- 理解 Transformer 的 Encoder、Decoder、Self-Attention 和位置编码。\n- 先关注输入输出和数据流，不急于推完整公式。\n\n阶段成果：\n\n- 能说明 Attention 和普通序列模型的区别。\n- 能画出 Transformer 的简化结构。\n- 能读懂一个简化文本分类模型的代码。\n\n#### 第五阶段：完成一个完整深度学习项目\n\n目标是形成项目闭环，而不是只跑通教程代码。\n\n- 明确任务和评价指标。\n- 整理数据集和目录结构。\n- 定义模型、训练脚本、验证脚本和配置。\n- 记录训练曲线、最优 checkpoint 和实验参数。\n- 分析错误样本和失败原因。\n- 写项目 README 和 Obsidian 复盘笔记。\n\n阶段成果：\n\n- 一个可复现训练项目。\n- 一份实验记录表。\n- 一篇深度学习项目复盘。\n\n### PyTorch 标准训练流程\n\n建议先固定一个最小模板：\n\n1. 准备数据集：构造 `Dataset` 和 `DataLoader`。\n2. 定义模型：继承 `nn.Module`，实现 `forward()`。\n3. 选择损失函数：分类常用 `CrossEntropyLoss`，回归常用 `MSELoss`。\n4. 选择优化器：入门优先使用 Adam 或 SGD。\n5. 训练循环：前向传播、计算损失、反向传播、更新参数。\n6. 验证模型：关闭梯度，使用验证集计算指标。\n7. 保存结果：保存权重、训练曲线和配置。\n8. 复盘实验：记录问题、误差样本和下一步改进。\n\n最小训练循环示例：\n\n```python\nimport torch\nfrom torch import nn\n\nmodel = nn.Sequential(\n    nn.Linear(10, 32),\n    nn.ReLU(),\n    nn.Linear(32, 2),\n)\n\nloss_fn = nn.CrossEntropyLoss()\noptimizer = torch.optim.Adam(model.parameters(), lr=1e-3)\n\nfor epoch in range(10):\n    model.train()\n\n    for x, y in train_loader:\n        logits = model(x)\n        loss = loss_fn(logits, y)\n\n        optimizer.zero_grad()\n        loss.backward()\n        optimizer.step()\n```\n\n验证阶段示例：\n\n```python\nmodel.eval()\ncorrect = 0\ntotal = 0\n\nwith torch.no_grad():\n    for x, y in val_loader:\n        logits = model(x)\n        pred = logits.argmax(dim=1)\n        correct += (pred == y).sum().item()\n        total += y.numel()\n\naccuracy = correct / total\nprint(f\"val accuracy: {accuracy:.4f}\")\n```\n\n### 实验记录模板\n\n| 项目 | 记录内容 |\n|---|---|\n| 任务 | 分类 / 回归 / 检测 / 分割 / 文本分类 |\n| 数据 | 数据来源、样本数量、类别数、划分方式 |\n| 输入 | 输入 shape、预处理、增强方式 |\n| 模型 | 模型结构、参数量、是否使用预训练 |\n| 训练 | batch size、epoch、学习率、优化器、损失函数 |\n| 指标 | accuracy、F1、AUC、MSE、mAP、IoU 等 |\n| 结果 | 最优指标、训练曲线、验证表现 |\n| 问题 | 过拟合、欠拟合、数据噪声、类别不平衡 |\n| 改进 | 数据增强、调学习率、换模型、加正则、清洗数据 |\n\n### 练习清单\n\n- [ ] 学习 Tensor 创建、索引、形状变换和 device 切换。\n- [ ] 用自动求导实现一个简单函数的梯度计算。\n- [ ] 手写一个线性回归训练循环。\n- [ ] 使用 `nn.Module` 定义一个 MLP。\n- [ ] 使用 `Dataset` 和 `DataLoader` 加载数据。\n- [ ] 完成 MNIST 或 Fashion-MNIST 分类。\n- [ ] 比较 SGD 和 Adam 的训练曲线。\n- [ ] 尝试不同学习率，观察 loss 是否震荡或收敛过慢。\n- [ ] 在图像分类中加入 Dropout 或数据增强。\n- [ ] 保存并加载模型 checkpoint。\n- [ ] 阅读 LeeDL 教程中的一个章节并整理笔记。\n- [ ] 完成一个深度学习项目复盘。\n\n### 项目建议\n\n#### MNIST / Fashion-MNIST 分类\n\n适合第一个深度学习项目。重点是跑通训练、验证、保存模型和分析错误样本。\n\n#### CIFAR-10 图像分类\n\n适合练习 CNN、数据增强、过拟合分析和模型对比。\n\n#### 猫狗分类\n\n适合练习真实图片数据组织、迁移学习和预训练模型。\n\n#### 文本情感分类\n\n适合衔接 NLP。重点是文本清洗、tokenization、embedding 和分类指标。\n\n#### 简化 Transformer 阅读与复现\n\n适合为大模型打基础。建议先理解 Attention 输入输出，再阅读完整实现。\n\n### 常见误区\n\n- 只看模型结构，不记录数据处理和训练参数。\n- 过早追求复杂网络，忽视 baseline。\n- 不区分训练集和验证集，导致模型效果判断失真。\n- 不画 loss 曲线，只看最后一个指标。\n- 学习率随便设，遇到不收敛就直接换模型。\n- 不保存随机种子和配置，实验结果难以复现。\n- 把框架 API 当成核心，忽略反向传播、损失函数和优化目标。\n\n### 与后续方向的衔接\n\n| 后续方向 | 深度学习中最需要掌握的部分 | 原因 |\n|---|---|---|\n| CV | CNN、数据增强、迁移学习、分类指标 | 图像分类、检测、分割都建立在这些基础上 |\n| NLP | Embedding、序列模型、Attention、Transformer | 文本分类、摘要、问答和 LLM 都依赖这些概念 |\n| 推荐系统 | Embedding、MLP、特征交叉、排序损失 | 深度推荐模型常用用户和物品向量 |\n| 多模态 | 图像编码器、文本编码器、对齐目标 | 多模态模型需要理解不同模态表示 |\n| 大模型应用 | Transformer、预训练、微调、推理成本 | 理解 LLM 能力边界和工程约束 |\n\n## 相关链接\n\n### 本地资料\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| LeeDL Tutorial PDF | 本地 PDF | 系统学习李宏毅深度学习课程整理材料 | [[LeeDL_Tutorial_v.1.2.4.pdf]] |\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| LeeDL Tutorial | Datawhale 课程 | 配合李宏毅深度学习课程学习 | [GitHub](https://github.com/datawhalechina/leedl-tutorial) |\n| PyTorch Tutorials | 官方教程 | 学习 PyTorch 标准实践 | [PyTorch Tutorials](https://pytorch.org/tutorials/) |\n| PyTorch Quickstart | 官方入门 | 快速跑通训练流程 | [Quickstart](https://pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html) |\n| Dive into Deep Learning | 交互式教材 | 系统学习深度学习和代码实现 | [D2L](https://d2l.ai/) |\n| Practical Deep Learning for Coders | 实战课程 | 从项目入手学习深度学习 | [fast.ai](https://course.fast.ai/) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| Deep Learning Book | 免费英文书 | 经典理论教材，适合补基础概念 | [MIT Press](https://www.deeplearningbook.org/) |\n| Stanford CS231n | 课程资料 | 适合学习 CNN 和视觉任务 | [CS231n](https://cs231n.stanford.edu/) |\n| Stanford CS224n | 课程资料 | 适合学习 NLP 和 Transformer 前置内容 | [CS224n](https://web.stanford.edu/class/cs224n/) |\n| 3Blue1Brown 神经网络视频 | 可视化视频 | 适合理解神经网络、反向传播和梯度下降直觉 | [Bilibili](https://www.bilibili.com/video/BV1idpkzsEwZ/) |\n| 闪客：一小时从函数到 Transformer | 中文视频 | 适合快速建立从函数到 Transformer 的整体框架 | [Bilibili](https://www.bilibili.com/video/BV1NCgVzoEG9/) |\n\n### 相关笔记\n\n- [[Python]]\n- [[Numpy]]\n- [[Pandas]]\n- [[机器学习]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "[[深度学习]] 已写入。现在检查标题结构、wikilink、表格空行和文件状态。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[深度学习]]、学习笔记模板和同目录文件",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "核对适合深度学习入门与实践的资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划笔记结构：定位、前置基础、知识地图、路线、实践流程、项目与资料",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[深度学习]]",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "in_progress"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T09:40:38.937Z"
+    },
+    {
+      "id": "d7039626-3d9f-45bd-a1b9-87da66a5e407",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_rkSqpxdiElZn5sRNkciqbM9l",
+          "title": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md' -Pattern '^# |^## |^### |\\[\\['",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_rkSqpxdiElZn5sRNkciqbM9l",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "started_at_ms": 1785231644860,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md' -Pattern '^# |^## |^### |\\[\\['"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md' -Pattern '^# |^## |^### |\\[\\['"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T09:44:33.613Z"
+    },
+    {
+      "id": "dac72819-aa3e-4522-ab59-362cdf33ca0a",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_z5aklwFXPpV2sEex4fNG9TpK",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md' -TotalCount 60",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_z5aklwFXPpV2sEex4fNG9TpK",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "started_at_ms": 1785231644871,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md' -TotalCount 60"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md' -TotalCount 60"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T09:44:33.613Z"
+    },
+    {
+      "id": "bd23a2eb-c82f-4576-8c6e-b5c4fa07250b",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_nmUnlIO6VgZJFe93KhWWUC7V",
+          "title": "git status --short -- '深度学习实践/深度学习.md' '深度学习实践/LeeDL_Tutorial_v.1.2.4.pdf'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_nmUnlIO6VgZJFe93KhWWUC7V",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "started_at_ms": 1785231644898,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git status --short -- '深度学习实践/深度学习.md' '深度学习实践/LeeDL_Tutorial_v.1.2.4.pdf'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git status --short -- '深度学习实践/深度学习.md' '深度学习实践/LeeDL_Tutorial_v.1.2.4.pdf'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "结构检查正常，本地 PDF 是未跟踪文件，我没有改动。最后检查表格前空行。"
+        }
+      ],
+      "timestamp": "2026-07-28T09:44:33.613Z"
+    },
+    {
+      "id": "e8a55cc8-0752-4da7-a1e8-6d2d62bbbfa8",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_tP7hWZbc0JrALI8z5Mdlwfre",
+          "title": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_tP7hWZbc0JrALI8z5Mdlwfre",
+            "turn_id": "019fa816-0779-7c70-8ed3-5478712142b1",
+            "started_at_ms": 1785231657815,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\深度学习实践\\深度学习.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[深度学习]]、学习笔记模板和同目录文件",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "核对适合深度学习入门与实践的资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划笔记结构：定位、前置基础、知识地图、路线、实践流程、项目与资料",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[深度学习]]",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "已按 [[学习笔记模板]] 完善 [[深度学习]]：  \n[深度学习.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/深度学习实践/深度学习.md:1)\n\n这版已整理成深度学习实践入口笔记，包含：学习定位、前置基础、知识地图、阶段学习路线、PyTorch 标准训练流程、代码模板、实验记录模板、练习清单、项目建议、常见误区、与 CV/NLP/推荐/大模型方向的衔接，以及相关学习资料。原有的 LeeDL、3Blue1Brown 风格视频和闪客视频链接已保留，并补充了 PyTorch 官方教程、D2L、fast.ai、Deep Learning Book、Stanford CS231n / CS224n 等资料。\n\n检查结果：内部笔记使用了 `[[Python]]`、`[[Numpy]]`、`[[Pandas]]`、`[[机器学习]]` 等 wikilink；数学使用 `$...$`；表格前空行检查通过。git 状态显示 `深度学习实践/深度学习.md` 已修改，`LeeDL_Tutorial_v.1.2.4.pdf` 是未跟踪本地资料。"
+        }
+      ],
+      "timestamp": "2026-07-28T09:44:33.613Z"
     }
   ],
-  "savedAt": "2026-07-28T08:34:42.569Z"
+  "savedAt": "2026-07-28T09:44:34.446Z"
 }

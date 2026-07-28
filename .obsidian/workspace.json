@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "深度学习实践/深度学习.md",
+                "file": "Numpy基础/生命游戏代码说明.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "深度学习"
+              "title": "生命游戏代码说明"
             }
           }
         ]
@@ -256,13 +256,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "深度学习实践/深度学习.md",
+                "file": "Numpy基础/生命游戏代码说明.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "深度学习 的大纲"
+              "title": "生命游戏代码说明 的大纲"
             }
           },
           {
@@ -271,7 +271,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "深度学习实践/深度学习.md"
+                "file": "Numpy基础/生命游戏代码说明.md"
               },
               "icon": "lucide-file-signature",
               "title": "脚注"
@@ -313,16 +313,16 @@
   },
   "active": "2eb306fdedff503c",
   "lastOpenFiles": [
+    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
     "Datawhale课程/有关链接.md",
-    "Datawhale课程/学习路线-清洗版.md",
     "深度学习实践/深度学习.md",
-    "机器学习实践/机器学习.md",
     "机器学习实践/西瓜书代码实战.md",
+    "机器学习实践/机器学习.md",
     "深度学习实践/LeeDL_Tutorial_v.1.2.4.pdf",
+    "Datawhale课程/学习路线-清洗版.md",
     "Templates/学习笔记模板.md",
     "深度学习实践/未命名.md",
     "深度学习实践",
-    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
     "机器学习实践/src/de17622c-0887-46d8-a32a-ee8da80a7c54.png",
     "机器学习实践/src/cd28bdb3dab6a33f137ceb4fde2527b14e4e6a41f8ef0bc8a6957dcd2324c840.jpg",
     "机器学习实践/src/82a1f7c37889cc9d03a7ca97b56db6c796fed916d2e2576577d97586c52c80ed.jpg",
@@ -355,7 +355,6 @@
     "copilot/copilot-custom-prompts/Explain like I am 5.md",
     "copilot/copilot-custom-prompts/Emojify.md",
     "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
-    "copilot/copilot-custom-prompts/Clip Web Page.md",
     "Python基础/learn-python-the-smart-way-v2/docs/images/poster/ChatGPT文本检测Baseline逐行精讲.jpg",
     "Python基础/learn-python-the-smart-way-v2/docs/images/poster/AI4Sci竞赛Python语法复习.png",
     "Python基础/learn-python-the-smart-way-v2/docs/images/notes/moriko森林子.jpg",
