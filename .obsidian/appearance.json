@@ -1,8 +1,8 @@
 {
   "accentColor": "",
-  "cssTheme": "AnuPpuccin",
+  "cssTheme": "Blue Topaz",
   "baseFontSize": 14,
-  "theme": "system",
+  "theme": "moonstone",
   "enabledCssSnippets": [
     "extended-colorschemes",
     "mermaid",

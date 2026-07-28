@@ -1,0 +1,3080 @@
+{
+  "version": 1,
+  "sessionId": "019fa6ce-a441-7662-90ec-2e44fb35d40c",
+  "agentId": "codex-acp",
+  "messages": [
+    {
+      "id": "b46b6989-1223-440e-aa54-843116a73fbb",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "您好",
+          "autoMentionContext": {
+            "noteName": "学习路线-清洗版",
+            "notePath": "Datawhale课程/学习路线-清洗版.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T03:40:41.249Z"
+    },
+    {
+      "id": "1e6681e3-3123-40c7-aab4-ede83a3cbfaa",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "您好，我在。可以直接告诉我你想对 [[学习路线-清洗版]] 做什么：整理结构、补充内容、改写、生成目录、检查链接或做成学习计划都可以。"
+        }
+      ],
+      "timestamp": "2026-07-28T03:40:52.023Z"
+    },
+    {
+      "id": "01b4e4ca-ba0c-4dd9-a6df-502631af3534",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "请将文件“学习路线-清洗版”按照这里的模板进行整理",
+          "autoMentionContext": {
+            "noteName": "学习笔记模板",
+            "notePath": "Templates/学习笔记模板.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T03:41:46.212Z"
+    },
+    {
+      "id": "7012750a-ea22-46fe-9f31-2934f2dae883",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "我会先读取模板和目标笔记，确认字段结构与现有内容，再按模板重排 [[学习路线-清洗版]]。不会改动其他笔记。"
+        }
+      ],
+      "timestamp": "2026-07-28T03:41:52.390Z"
+    },
+    {
+      "id": "de511283-de05-4432-8b8c-55beeb53185e",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_iijzXXJ7JoaV9JyfsJTWzxX3",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'",
+          "status": "failed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_iijzXXJ7JoaV9JyfsJTWzxX3",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210117539,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T03:42:30.125Z"
+    },
+    {
+      "id": "71d2c59a-ac86-4841-a45c-17f8d4065750",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_RVVLAZULmiDndFkdUJkce3p2",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md'",
+          "status": "failed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_RVVLAZULmiDndFkdUJkce3p2",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210117577,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "刚才并行读取触发了 Windows 沙箱的启动问题。我改用单个命令逐步读取，先把文件内容拿到再编辑。"
+        }
+      ],
+      "timestamp": "2026-07-28T03:42:30.125Z"
+    },
+    {
+      "id": "5e264937-d949-41bd-a4a3-cdaa7254ca57",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_DHebUmlPn1DsgebZADlXrJwr",
+          "title": "Get-Location",
+          "status": "failed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_DHebUmlPn1DsgebZADlXrJwr",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210125713,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-Command",
+              "Get-Location"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Location"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T03:42:30.125Z"
+    },
+    {
+      "id": "1c08b74b-f892-4f24-b85d-a039cc068055",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_AeibRhATO4ngbNVQqhyuFtFi",
+          "title": "Get-Location",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_AeibRhATO4ngbNVQqhyuFtFi",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210134918,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-Command",
+              "Get-Location"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "reason": "PowerShell cannot start inside the sandbox for this workspace; allow running shell commands so I can read and edit the requested Obsidian notes?",
+            "proposed_execpolicy_amendment": [
+              "Get-Location"
+            ],
+            "available_decisions": [
+              "approved",
+              {
+                "approved_execpolicy_amendment": {
+                  "proposed_execpolicy_amendment": [
+                    "Get-Location"
+                  ]
+                }
+              },
+              "abort"
+            ],
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Location"
+              }
+            ]
+          },
+          "permissionRequest": {
+            "requestId": "101161e7-cd83-49cb-96c0-7e84bc7052fc",
+            "options": [
+              {
+                "optionId": "approved",
+                "name": "Yes, proceed",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "approved-execpolicy-amendment",
+                "name": "Yes, and don't ask again for commands that start with `Get-Location`",
+                "kind": "allow_always"
+              },
+              {
+                "optionId": "abort",
+                "name": "No, and tell Codex what to do differently",
+                "kind": "reject_once"
+              }
+            ],
+            "selectedOptionId": "approved",
+            "isActive": false
+          }
+        },
+        {
+          "type": "text",
+          "text": "PowerShell 读取可用了，但登录配置里 Conda 报了编码噪声；后续我会关闭登录 shell，避免这些无关输出干扰。"
+        }
+      ],
+      "timestamp": "2026-07-28T03:42:30.125Z"
+    },
+    {
+      "id": "b5c36c2b-cec7-45ed-98e2-e23d9a8124af",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_3q6HRqZDDkYzBO85b6nq3Uz1",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_3q6HRqZDDkYzBO85b6nq3Uz1",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210189610,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "reason": "PowerShell cannot start inside the sandbox; allow reading the target note so I can reorganize it?",
+            "proposed_execpolicy_amendment": [
+              "Get-Content"
+            ],
+            "available_decisions": [
+              "approved",
+              {
+                "approved_execpolicy_amendment": {
+                  "proposed_execpolicy_amendment": [
+                    "Get-Content"
+                  ]
+                }
+              },
+              "abort"
+            ],
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md'"
+              }
+            ]
+          },
+          "permissionRequest": {
+            "requestId": "572fb10a-9486-4eca-8ba1-5b779c32127f",
+            "options": [
+              {
+                "optionId": "approved",
+                "name": "Yes, proceed",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "approved-execpolicy-amendment",
+                "name": "Yes, and don't ask again for commands that start with `Get-Content`",
+                "kind": "allow_always"
+              },
+              {
+                "optionId": "abort",
+                "name": "No, and tell Codex what to do differently",
+                "kind": "reject_once"
+              }
+            ],
+            "selectedOptionId": "approved",
+            "isActive": false
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T03:43:09.619Z"
+    },
+    {
+      "id": "55c48930-7409-4e70-8f6f-896ec2dc46e1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_ii1Dybu2AQTrGduwQkyRL3vx",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_ii1Dybu2AQTrGduwQkyRL3vx",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210189638,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "reason": "PowerShell cannot start inside the sandbox; allow reading the template note so I can apply its structure?",
+            "proposed_execpolicy_amendment": [
+              "Get-Content"
+            ],
+            "available_decisions": [
+              "approved",
+              {
+                "approved_execpolicy_amendment": {
+                  "proposed_execpolicy_amendment": [
+                    "Get-Content"
+                  ]
+                }
+              },
+              "abort"
+            ],
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+              }
+            ]
+          },
+          "permissionRequest": {
+            "requestId": "2825e030-83e5-4fd1-8465-e57dfbcbb6cd",
+            "options": [
+              {
+                "optionId": "approved",
+                "name": "Yes, proceed",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "approved-execpolicy-amendment",
+                "name": "Yes, and don't ask again for commands that start with `Get-Content`",
+                "kind": "allow_always"
+              },
+              {
+                "optionId": "abort",
+                "name": "No, and tell Codex what to do differently",
+                "kind": "reject_once"
+              }
+            ],
+            "selectedOptionId": "approved",
+            "isActive": false
+          }
+        },
+        {
+          "type": "text",
+          "text": "模板很简单：YAML frontmatter、一级标题、`摘要 / 正文 / 相关链接` 三段。目标笔记内容较多，我会保留主要学习路线和表格，把元数据修成模板格式，并清掉末尾混入的对话记录。"
+        }
+      ],
+      "timestamp": "2026-07-28T03:43:09.655Z"
+    },
+    {
+      "id": "859df9c3-63b8-479e-9923-bc184a72f1c1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Q0Dd2tqFWQfTTrScSs5WX3sp",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md",
+              "newText": "---\ntitle: \"学习路线-清洗版\"\ndate: \"2026-07-28\"\ntags:\n  - AI学习路线\n  - Datawhale\n  - 人工智能\n  - 课程整理\n  - 学习计划\nstatus: draft\nsource: \"https://www.datawhale.cn/learn/summary/40\"\nbased_on: \"[[Datawhale人工智能培养方案-课程摘要]]\"\n---\n\n# 学习路线-清洗版\n\n## 摘要\n\nDatawhale 人工智能培养方案是一套面向 AI 初学者和转方向学习者的系统课程路线。原方案按照不同专业方向组织课程，并将课程分为“基础、必修、选修、实践”四类。\n\n清洗后的学习路线更适合按阶段执行：先补齐通用基础能力，再选择一个专业方向深入学习，最后通过项目实践形成作品和复盘笔记。\n\n课程性质说明：\n\n- 基础：该方向从业人员需要掌握的通用能力，建议优先学习并反复练习。\n- 必修：专业方向的核心课程，决定是否真正进入该方向。\n- 选修：工作中可能用到的扩展知识，可根据目标岗位选择。\n- 实践：综合运用课程内容的项目或训练，适合用于检验学习效果。\n\n适合人群：\n\n- AI 入门学习者\n- 想从编程、数据分析、数学、工程开发转向 AI 的学习者\n- 想系统补齐机器学习、深度学习和方向知识的人\n- 需要规划 NLP、推荐系统、CV、大数据开发、数据分析学习路径的人\n\n## 正文\n\n### 推荐使用方式\n\n建议不要一开始就同时学习多个方向。更稳妥的方式是：\n\n- 先完成通用基础：Python、数据处理、机器学习基础、必要的数学与工程工具。\n- 再选择一个主方向：NLP、推荐系统、CV、大数据开发或数据分析。\n- 每学完一个阶段，都要输出可见成果：笔记、代码练习、项目、复盘文档。\n- 表格中的课程按“顺序”推进，不建议跳过基础课直接进入方向课。\n- 如果时间有限，优先完成“基础 + 必修 + 一个实践项目”，选修内容放到后续补充。\n\n推荐学习顺序：\n\n- 第 1 阶段：Python 与基础编程\n- 第 2 阶段：NumPy / Pandas / SQL 等数据处理能力\n- 第 3 阶段：机器学习理论与常用算法\n- 第 4 阶段：选择专业方向并学习核心课程\n- 第 5 阶段：完成方向项目并整理作品集\n- 第 6 阶段：根据岗位目标补选修内容\n\n### 通用基础学习路线\n\n这些课程在多个方向中反复出现，建议优先整理成自己的基础能力栈。\n\n| 阶段 | 学习内容 | 推荐课程 | 资料链接 | 学习目标 |\n|---|---|---|---|---|\n| 1 | Python 基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 掌握语法、函数、文件处理、常用库调用，能写基础脚本 |\n| 2 | NumPy 基础 | 巨硬的NumPy | [文字教程](https://github.com/datawhalechina/powerful-numpy) | 掌握数组运算、索引、广播机制和基础数值计算 |\n| 3 | Pandas 基础 | Pandas数据处理与分析 | [文字教程](https://github.com/datawhalechina/joyful-pandas)；配套教材：《pandas数据处理与分析》，作者：耿远昊，出版社：人民邮电出版社 | 能完成数据读取、清洗、分组、统计和分析 |\n| 4 | SQL 基础 | 奇妙的SQL | [文字教程](https://github.com/datawhalechina/wonderful-sql) | 能完成查询、聚合、连接、分组和基础业务取数 |\n| 5 | Excel 基础 | 自由Excel | 原文摘录中链接未完整展示，待从原文补充 | 能完成基础表格处理、分析和可视化 |\n| 6 | 机器学习理论 | 吃瓜教程 | [文字教程](https://www.datawhale.cn/learn/summary/2) / [视频教程](https://www.bilibili.com/video/BV1Mh411e7VU)；配套教材：《机器学习公式详解（第2版）》，作者：谢文睿 | 理解监督学习、模型评估、常见算法和基本公式 |\n| 7 | Java 基础 | 韩顺平 零基础30天学会Java | [视频教程](https://www.bilibili.com/video/BV1fh411y7R8) | 面向大数据开发方向，掌握 Java 基础语法和工程开发基础 |\n\n### 专业方向总览\n\n| 方向 | 英文 | 适合目标 | 核心能力 | 建议优先级 |\n|---|---|---|---|---|\n| 自然语言处理 | NLP | 文本理解、摘要、问答、信息抽取、智能客服、Agent 应用 | Python、机器学习、深度学习、Transformer、文本建模 | 适合对语言、内容、LLM 应用感兴趣的人 |\n| 推荐系统 | RS | 内容推荐、广告推荐、电商推荐、信息流推荐 | Python、Pandas、NumPy、机器学习、召回、排序、特征工程、AB 实验 | 适合想进入互联网算法岗位的人 |\n| 计算机视觉 | CV | 图像分类、目标检测、图像生成、视频理解 | Python、NumPy、机器学习、深度学习、检测模型、生成模型 | 适合对图像、视频、工业视觉感兴趣的人 |\n| 大数据开发 | Big Data Develop | 数据仓库、ETL、离线/实时计算、数据平台 | Python、Java、SQL、Hive、Spark、数仓建模、性能优化 | 适合偏工程、数据平台和后端处理的人 |\n| 数据分析 | Data Analysis / DS | 业务分析、指标分析、报表、用户行为分析 | SQL、Excel、Python、Pandas、Matplotlib、机器学习基础 | 适合希望更快进入数据岗位的人 |\n\n### 自然语言处理 NLP 学习路线\n\n#### 方向定位\n\n自然语言处理关注机器对文本、语音转写文本、对话和语言结构的理解与生成。典型任务包括文本分类、信息抽取、文本摘要、机器翻译、问答系统、对话系统和大语言模型应用。\n\n原文中的典型工作场景是为视频增加“节点摘要”，需要处理视频文本内容，生成关键节点的摘要和起止时间。这类工作通常会涉及数据抽样、目标定义、模型评估、批处理脚本和线上效果分析。\n\n#### 推荐学习顺序\n\n- Python 基础\n- 机器学习理论\n- 深度学习基础\n- NLP 基础任务\n- Transformer / 预训练模型\n- 文本摘要、问答、信息抽取等项目实践\n- 结合业务需求做评估和优化\n\n#### NLP 课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 先掌握脚本编写、文本处理、文件读写和常用库 |\n| 2 | 基础 | 机器学习理论 | 吃瓜教程 | [文字教程](https://www.datawhale.cn/learn/summary/2) / [视频教程](https://www.bilibili.com/video/BV1Mh411e7VU)；配套教材：《机器学习公式详解（第2版）》，作者：谢文睿 | 重点理解分类、回归、模型评估、过拟合和泛化 |\n| 3 | 必修 | NLP 核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议按词向量、序列模型、注意力机制、Transformer 顺序学习 |\n| 4 | 实践 | 文本处理项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成文本分类、关键词抽取、文本摘要等小项目 |\n\n#### 阶段性成果\n\n- 能用 Python 完成文本清洗、分词、统计和特征构造。\n- 能解释常见机器学习模型在文本分类中的作用。\n- 能完成一个基础文本分类项目。\n- 能理解摘要、问答或信息抽取任务的输入输出形式。\n- 能写一篇 NLP 项目复盘笔记。\n\n#### NLP 待办清单\n\n- [ ] 完成 Python 基础课程：聪明办法学Python\n- [ ] 完成机器学习理论课程：吃瓜教程\n- [ ] 整理一篇机器学习基础笔记\n- [ ] 学习 NLP 基础概念：分词、词向量、序列建模、注意力机制\n- [ ] 学习 Transformer 或预训练语言模型基础\n- [ ] 完成一个文本分类练习\n- [ ] 完成一个文本摘要或信息抽取练习\n- [ ] 整理一篇 NLP 项目复盘笔记\n\n### 推荐系统 RS 学习路线\n\n#### 方向定位\n\n推荐系统关注如何为用户匹配合适的内容、商品、视频、广告或服务。典型流程包括数据分析、召回、粗排、精排、重排、特征工程、模型训练、AB 实验和指标评估。\n\n原文中的推荐算法工程师会查看 BI 报表、分析 AB 实验、使用 SQL 下钻问题、结合 Excel 做图，并分析召回模型和精排模型的效果。这说明推荐系统不仅需要建模能力，也需要较强的数据分析和业务理解能力。\n\n#### 推荐学习顺序\n\n- Python 基础\n- Pandas / NumPy\n- SQL\n- 机器学习理论\n- 推荐系统基础\n- 召回、排序、特征工程\n- AB 实验与指标分析\n- 推荐系统项目实践\n\n#### 推荐系统课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 掌握基础脚本、数据处理和实验代码能力 |\n| 2 | 基础 | Pandas基础 | Pandas数据处理与分析 | [文字教程](https://github.com/datawhalechina/joyful-pandas)；配套教材：《pandas数据处理与分析》，作者：耿远昊，出版社：人民邮电出版社 | 能完成用户行为日志、曝光点击数据的清洗与分析 |\n| 3 | 基础 | NumPy基础 | 原文摘录中课程信息被截断 | 待从原文补充 | 重点掌握数组运算和向量化计算 |\n| 4 | 基础 | 机器学习理论 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 重点理解分类、排序、评估指标和模型泛化 |\n| 5 | 必修 | 推荐系统核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议重点学习协同过滤、召回、排序、特征工程 |\n| 6 | 实践 | 推荐系统项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成一个基于用户行为数据的推荐项目 |\n\n#### 阶段性成果\n\n- 能用 Pandas 分析用户行为、曝光、点击和转化数据。\n- 能用 SQL 完成基础指标查询和分组分析。\n- 能理解召回、排序、精排、AB 实验的基本流程。\n- 能完成一个简单推荐系统实验。\n- 能用指标解释推荐策略是否有效。\n\n#### 推荐系统待办清单\n\n- [ ] 完成 Python 基础课程\n- [ ] 完成 Pandas 数据处理课程\n- [ ] 补齐 NumPy 基础\n- [ ] 完成机器学习理论基础\n- [ ] 学习推荐系统基础概念：召回、排序、特征、点击率、转化率\n- [ ] 完成一次用户行为数据分析\n- [ ] 完成一个简单召回或排序模型练习\n- [ ] 整理一篇推荐系统项目复盘笔记\n\n### 计算机视觉 CV 学习路线\n\n#### 方向定位\n\n计算机视觉关注图像和视频内容的理解、检测、分割、生成和增强。典型任务包括图像分类、目标检测、语义分割、OCR、视频理解和图像生成。\n\n原文中的 CV 算法工程师会参与数据标注质量检查、使用 Python 脚本和预训练模型辅助标注、阅读论文，并关注 YOLO、Transformer、Diffusion、多模态和大模型等新技术。\n\n#### 推荐学习顺序\n\n- Python 基础\n- NumPy 基础\n- 机器学习理论\n- 深度学习基础\n- 图像分类\n- 目标检测 / 分割\n- Transformer / Diffusion / 多模态扩展\n- CV 项目实践\n\n#### CV 课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 掌握脚本、文件处理、图像读取和基础工程能力 |\n| 2 | 基础 | NumPy基础 | 巨硬的NumPy | [文字教程](https://github.com/datawhalechina/powerful-numpy) | 理解数组、矩阵运算和图像张量基础 |\n| 3 | 基础 | 机器学习理论 | 吃瓜教程 | [文字教程](https://www.datawhale.cn/learn/summary/2) / [视频教程](https://www.bilibili.com/video/BV1Mh411e7VU) | 掌握分类、损失函数、评估指标和模型训练基础 |\n| 4 | 必修 | CV 核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议按图像分类、目标检测、分割、生成模型推进 |\n| 5 | 实践 | CV 项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成图像分类或目标检测项目 |\n\n#### 阶段性成果\n\n- 能理解图像数据在程序中的表示方式。\n- 能使用 Python 和 NumPy 做基础图像处理。\n- 能完成一个图像分类模型训练流程。\n- 能理解目标检测任务的输入输出和评估指标。\n- 能阅读一篇 CV 方向论文并写摘要笔记。\n\n#### CV 待办清单\n\n- [ ] 完成 Python 基础课程\n- [ ] 完成 NumPy 基础课程：巨硬的NumPy\n- [ ] 完成机器学习理论课程：吃瓜教程\n- [ ] 学习深度学习基础\n- [ ] 学习图像分类任务\n- [ ] 学习目标检测基础，例如 YOLO 系列思路\n- [ ] 完成一个图像分类或目标检测项目\n- [ ] 阅读一篇 CV 论文并整理笔记\n\n### 大数据开发学习路线\n\n#### 方向定位\n\n大数据开发偏工程方向，核心是围绕数据采集、清洗、建模、调度、存储、计算和性能优化构建稳定的数据链路。典型工作包括 ETL、数仓建模、Hive 分区表设计、Spark 作业优化、数据质量排查和报表保障。\n\n原文中的大数据开发工程师会处理 workflow 报警，排查 ads、dm、dwm、dwd 等数仓链路问题，优化 Hive 分区表和 Spark 作业配置。这说明该方向需要 SQL、Java、计算框架和工程排障能力。\n\n#### 推荐学习顺序\n\n- Python 基础\n- Java 基础\n- SQL 基础\n- Linux / Git / Shell 基础\n- 数仓建模\n- Hive / Spark\n- 工作流调度与数据质量\n- 大数据项目实践\n\n#### 大数据开发课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 用于脚本处理、数据处理和自动化任务 |\n| 2 | 基础 | Java基础 | 韩顺平 零基础30天学会Java | [视频教程](https://www.bilibili.com/video/BV1fh411y7R8) | 掌握 Java 基础语法、面向对象和工程开发基础 |\n| 3 | 基础 | SQL基础 | 奇妙的SQL | 原文摘录中链接被截断，通用基础中可参考 [文字教程](https://github.com/datawhalechina/wonderful-sql) | 重点掌握查询、连接、聚合、窗口函数和性能意识 |\n| 4 | 必修 | 大数据核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议学习 Hive、Spark、数仓建模、调度系统 |\n| 5 | 实践 | 大数据项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成一个离线数仓或 ETL 项目 |\n\n#### 阶段性成果\n\n- 能写 SQL 完成指标统计和数据排查。\n- 能理解数仓分层：ods / dwd / dwm / dm / ads 等概念。\n- 能理解 Hive 分区表和 Spark 作业的基本运行方式。\n- 能排查常见数据链路问题。\n- 能完成一个小型 ETL 或数仓建模项目。\n\n#### 大数据开发待办清单\n\n- [ ] 完成 Python 基础课程\n- [ ] 完成 Java 基础课程：韩顺平 零基础30天学会Java\n- [ ] 完成 SQL 基础课程：奇妙的SQL\n- [ ] 学习 Linux / Shell 基础\n- [ ] 学习数仓分层和建模方法\n- [ ] 学习 Hive 基础\n- [ ] 学习 Spark 基础\n- [ ] 完成一个 ETL 或离线数仓项目\n- [ ] 整理一篇数据链路排障复盘笔记\n\n### 数据分析学习路线\n\n#### 方向定位\n\n数据分析关注从业务问题出发，通过数据收集、清洗、分析、可视化和报告输出支持决策。典型任务包括指标分析、销售分析、用户行为分析、市场趋势判断、报表制作和简单建模。\n\n原文中的数据分析师会和业务方沟通需求，使用 SQL 获取销售数据、用户行为数据和产品数据，先用 Excel 做初步整理，再用 Python Pandas 进行复杂预处理，最后用 Matplotlib 可视化，并使用机器学习算法做回归或分类分析。\n\n#### 推荐学习顺序\n\n- Excel 基础\n- SQL 基础\n- Python 基础\n- Pandas 数据处理\n- Matplotlib 可视化\n- 统计学与机器学习基础\n- 业务分析项目实践\n\n#### 数据分析课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 用于自动化处理、数据清洗和分析建模 |\n| 2 | 基础 | SQL基础 | 奇妙的SQL | [文字教程](https://github.com/datawhalechina/wonderful-sql) | 数据分析岗位优先掌握，重点练习查询、分组、连接和窗口函数 |\n| 3 | 基础 | Excel基础 | 自由Excel | 原文摘录中链接未完整展示 | 用于快速整理、透视分析、图表和业务汇报 |\n| 4 | 基础 | Pandas基础 | Pandas数据处理与分析 | [文字教程](https://github.com/datawhalechina/joyful-pandas) | 用于数据清洗、缺失值处理、异常值分析和统计汇总 |\n| 5 | 必修 | 数据可视化 / Matplotlib | 原文摘录中课程信息未完整展示 | 待从原文补充 | 掌握折线图、柱状图、散点图、分布图和业务图表表达 |\n| 6 | 选修 | 机器学习算法 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 掌握回归、分类和模型评估，用于分析增强 |\n\n#### 阶段性成果\n\n- 能独立和业务方澄清分析问题。\n- 能用 SQL 获取并验证数据。\n- 能用 Excel 做基础整理和可视化。\n- 能用 Pandas 完成数据清洗和分析。\n- 能用 Matplotlib 输出可读图表。\n- 能写一份结构完整的数据分析报告。\n\n#### 数据分析待办清单\n\n- [ ] 完成 SQL 基础课程：奇妙的SQL\n- [ ] 完成 Excel 基础课程：自由Excel\n- [ ] 完成 Python 基础课程：聪明办法学Python\n- [ ] 完成 Pandas 数据处理课程\n- [ ] 学习 Matplotlib 可视化\n- [ ] 学习基础统计指标：均值、中位数、方差、分布、相关性\n- [ ] 完成一次销售数据或用户行为数据分析\n- [ ] 输出一份数据分析报告\n\n### 分阶段学习节奏建议\n\n#### 入门期：第 1-4 周\n\n目标是建立基础编程和数据处理能力。\n\n- 学习 Python 基础。\n- 每天写小脚本练习输入输出、函数、循环、文件处理。\n- 学习 NumPy 或 Pandas 的基础操作。\n- 如果目标是数据分析或推荐系统，提前学习 SQL。\n- 如果目标是大数据开发，提前学习 Java。\n\n阶段成果：\n\n- 一篇 Python 基础笔记\n- 一组 Python 练习代码\n- 一个简单数据处理练习\n\n#### 基础强化期：第 5-8 周\n\n目标是补齐机器学习和数据分析基础。\n\n- 学习机器学习理论。\n- 理解分类、回归、聚类、模型评估、过拟合等概念。\n- 使用 Pandas 做一次完整数据清洗。\n- 使用 Matplotlib 做基础可视化。\n\n阶段成果：\n\n- 一篇机器学习基础笔记\n- 一个数据清洗 notebook\n- 一个基础机器学习模型练习\n\n#### 方向进入期：第 9-16 周\n\n目标是选择一个主方向，不再横向分散。\n\n- NLP：学习文本处理、词向量、序列模型、Transformer。\n- 推荐系统：学习召回、排序、特征工程、AB 实验。\n- CV：学习图像分类、目标检测、图像数据处理。\n- 大数据开发：学习 SQL、数仓建模、Hive、Spark。\n- 数据分析：学习指标体系、可视化、分析报告和业务拆解。\n\n阶段成果：\n\n- 一个方向知识框架笔记\n- 一个方向小项目\n- 一篇项目复盘\n\n#### 实践巩固期：第 17 周以后\n\n目标是通过项目形成可展示能力。\n\n- 完成一个完整项目。\n- 整理项目 README。\n- 记录数据来源、处理流程、模型或分析方法、结果评估。\n- 针对岗位补齐选修内容。\n- 定期复盘学习路线，删除低价值任务。\n\n阶段成果：\n\n- 一个完整项目\n- 一篇项目复盘笔记\n- 一份作品集或简历项目描述\n\n### 总待办清单\n\n- [ ] 阅读 [[Datawhale人工智能培养方案-课程摘要]] 原文\n- [ ] 确定主学习方向：NLP / 推荐系统 / CV / 大数据开发 / 数据分析\n- [ ] 完成 Python 基础课程：聪明办法学Python\n- [ ] 完成至少一门数据处理课程：NumPy / Pandas / SQL\n- [ ] 完成机器学习理论课程：吃瓜教程\n- [ ] 整理 Python 基础笔记\n- [ ] 整理机器学习基础笔记\n- [ ] 完成一个基础数据处理练习\n- [ ] 选择一个专业方向并完成核心课程第一阶段\n- [ ] 完成一个方向小项目\n- [ ] 写一篇项目复盘笔记\n- [ ] 根据岗位目标补充选修课程\n- [ ] 整理作品集或项目 README\n\n### 按目标选择路线\n\n| 目标 | 优先路线 | 推荐先学 | 项目建议 |\n|---|---|---|---|\n| 想快速进入数据岗位 | 数据分析 | SQL、Excel、Python、Pandas | 销售数据分析、用户行为分析、指标看板 |\n| 想做互联网推荐算法 | 推荐系统 | Python、Pandas、NumPy、机器学习、SQL | 新闻推荐、商品推荐、点击率预估 |\n| 想做大模型和文本应用 | NLP | Python、机器学习、深度学习、NLP、Transformer | 文本分类、摘要、问答、信息抽取 |\n| 想做图像和视频算法 | CV | Python、NumPy、机器学习、深度学习、图像处理 | 图像分类、目标检测、缺陷检测 |\n| 想做数据平台和数仓 | 大数据开发 | Java、SQL、Python、Hive、Spark、数仓建模 | ETL 流程、离线数仓、指标宽表 |\n\n### 后续补充项\n\n由于当前摘录中部分 HTML 表格被截断，以下内容建议后续从原文继续补齐：\n\n- NLP 方向完整必修、选修、实践课程链接\n- 推荐系统方向完整必修、选修、实践课程链接\n- CV 方向完整必修、选修、实践课程链接\n- 大数据开发方向完整必修、选修、实践课程链接\n- 数据分析方向完整必修、选修、实践课程链接\n- Excel 基础“自由Excel”的完整链接\n- Matplotlib / 数据可视化课程链接\n- 深度学习基础课程链接\n\n### 最小可执行版本\n\n如果时间有限，可以先按下面的最小路线执行：\n\n- [ ] 第一步：完成 Python 基础：聪明办法学Python\n- [ ] 第二步：完成 SQL 或 Pandas，按目标选择\n- [ ] 第三步：完成机器学习理论：吃瓜教程\n- [ ] 第四步：选择一个方向，不再同时推进多个方向\n- [ ] 第五步：完成一个小项目\n- [ ] 第六步：写项目复盘，沉淀为 Obsidian 笔记\n\n建议优先级：\n\n| 当前目标 | 最小路线 |\n|---|---|\n| 数据分析 | SQL → Excel → Python → Pandas → 分析报告 |\n| NLP | Python → 机器学习 → NLP 基础 → Transformer → 文本项目 |\n| 推荐系统 | Python → Pandas → SQL → 机器学习 → 推荐项目 |\n| CV | Python → NumPy → 机器学习 → 深度学习 → 图像项目 |\n| 大数据开发 | Java → SQL → Python → Hive / Spark → 数仓项目 |\n\n## 相关链接\n\n| 课程 / 资料 | 链接 |\n|---|---|\n| Datawhale人工智能培养方案 | [https://www.datawhale.cn/learn/summary/40](https://www.datawhale.cn/learn/summary/40) |\n| 来源笔记 | [[Datawhale人工智能培养方案-课程摘要]] |\n| 聪明办法学Python - 文字教程 | [https://github.com/datawhalechina/learn-python-the-smart-way-v2](https://github.com/datawhalechina/learn-python-the-smart-way-v2) |\n| 聪明办法学Python - 视频教程 | [https://www.bilibili.com/video/BV1x44y1w76d](https://www.bilibili.com/video/BV1x44y1w76d) |\n| 吃瓜教程 - 文字教程 | [https://www.datawhale.cn/learn/summary/2](https://www.datawhale.cn/learn/summary/2) |\n| 吃瓜教程 - 视频教程 | [https://www.bilibili.com/video/BV1Mh411e7VU](https://www.bilibili.com/video/BV1Mh411e7VU) |\n| 巨硬的NumPy | [https://github.com/datawhalechina/powerful-numpy](https://github.com/datawhalechina/powerful-numpy) |\n| Pandas数据处理与分析 | [https://github.com/datawhalechina/joyful-pandas](https://github.com/datawhalechina/joyful-pandas) |\n| 奇妙的SQL | [https://github.com/datawhalechina/wonderful-sql](https://github.com/datawhalechina/wonderful-sql) |\n| 韩顺平 零基础30天学会Java | [https://www.bilibili.com/video/BV1fh411y7R8](https://www.bilibili.com/video/BV1fh411y7R8) |\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_Q0Dd2tqFWQfTTrScSs5WX3sp",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md": {
+                "type": "add",
+                "content": "---\ntitle: \"学习路线-清洗版\"\ndate: \"2026-07-28\"\ntags:\n  - AI学习路线\n  - Datawhale\n  - 人工智能\n  - 课程整理\n  - 学习计划\nstatus: draft\nsource: \"https://www.datawhale.cn/learn/summary/40\"\nbased_on: \"[[Datawhale人工智能培养方案-课程摘要]]\"\n---\n\n# 学习路线-清洗版\n\n## 摘要\n\nDatawhale 人工智能培养方案是一套面向 AI 初学者和转方向学习者的系统课程路线。原方案按照不同专业方向组织课程，并将课程分为“基础、必修、选修、实践”四类。\n\n清洗后的学习路线更适合按阶段执行：先补齐通用基础能力，再选择一个专业方向深入学习，最后通过项目实践形成作品和复盘笔记。\n\n课程性质说明：\n\n- 基础：该方向从业人员需要掌握的通用能力，建议优先学习并反复练习。\n- 必修：专业方向的核心课程，决定是否真正进入该方向。\n- 选修：工作中可能用到的扩展知识，可根据目标岗位选择。\n- 实践：综合运用课程内容的项目或训练，适合用于检验学习效果。\n\n适合人群：\n\n- AI 入门学习者\n- 想从编程、数据分析、数学、工程开发转向 AI 的学习者\n- 想系统补齐机器学习、深度学习和方向知识的人\n- 需要规划 NLP、推荐系统、CV、大数据开发、数据分析学习路径的人\n\n## 正文\n\n### 推荐使用方式\n\n建议不要一开始就同时学习多个方向。更稳妥的方式是：\n\n- 先完成通用基础：Python、数据处理、机器学习基础、必要的数学与工程工具。\n- 再选择一个主方向：NLP、推荐系统、CV、大数据开发或数据分析。\n- 每学完一个阶段，都要输出可见成果：笔记、代码练习、项目、复盘文档。\n- 表格中的课程按“顺序”推进，不建议跳过基础课直接进入方向课。\n- 如果时间有限，优先完成“基础 + 必修 + 一个实践项目”，选修内容放到后续补充。\n\n推荐学习顺序：\n\n- 第 1 阶段：Python 与基础编程\n- 第 2 阶段：NumPy / Pandas / SQL 等数据处理能力\n- 第 3 阶段：机器学习理论与常用算法\n- 第 4 阶段：选择专业方向并学习核心课程\n- 第 5 阶段：完成方向项目并整理作品集\n- 第 6 阶段：根据岗位目标补选修内容\n\n### 通用基础学习路线\n\n这些课程在多个方向中反复出现，建议优先整理成自己的基础能力栈。\n\n| 阶段 | 学习内容 | 推荐课程 | 资料链接 | 学习目标 |\n|---|---|---|---|---|\n| 1 | Python 基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 掌握语法、函数、文件处理、常用库调用，能写基础脚本 |\n| 2 | NumPy 基础 | 巨硬的NumPy | [文字教程](https://github.com/datawhalechina/powerful-numpy) | 掌握数组运算、索引、广播机制和基础数值计算 |\n| 3 | Pandas 基础 | Pandas数据处理与分析 | [文字教程](https://github.com/datawhalechina/joyful-pandas)；配套教材：《pandas数据处理与分析》，作者：耿远昊，出版社：人民邮电出版社 | 能完成数据读取、清洗、分组、统计和分析 |\n| 4 | SQL 基础 | 奇妙的SQL | [文字教程](https://github.com/datawhalechina/wonderful-sql) | 能完成查询、聚合、连接、分组和基础业务取数 |\n| 5 | Excel 基础 | 自由Excel | 原文摘录中链接未完整展示，待从原文补充 | 能完成基础表格处理、分析和可视化 |\n| 6 | 机器学习理论 | 吃瓜教程 | [文字教程](https://www.datawhale.cn/learn/summary/2) / [视频教程](https://www.bilibili.com/video/BV1Mh411e7VU)；配套教材：《机器学习公式详解（第2版）》，作者：谢文睿 | 理解监督学习、模型评估、常见算法和基本公式 |\n| 7 | Java 基础 | 韩顺平 零基础30天学会Java | [视频教程](https://www.bilibili.com/video/BV1fh411y7R8) | 面向大数据开发方向，掌握 Java 基础语法和工程开发基础 |\n\n### 专业方向总览\n\n| 方向 | 英文 | 适合目标 | 核心能力 | 建议优先级 |\n|---|---|---|---|---|\n| 自然语言处理 | NLP | 文本理解、摘要、问答、信息抽取、智能客服、Agent 应用 | Python、机器学习、深度学习、Transformer、文本建模 | 适合对语言、内容、LLM 应用感兴趣的人 |\n| 推荐系统 | RS | 内容推荐、广告推荐、电商推荐、信息流推荐 | Python、Pandas、NumPy、机器学习、召回、排序、特征工程、AB 实验 | 适合想进入互联网算法岗位的人 |\n| 计算机视觉 | CV | 图像分类、目标检测、图像生成、视频理解 | Python、NumPy、机器学习、深度学习、检测模型、生成模型 | 适合对图像、视频、工业视觉感兴趣的人 |\n| 大数据开发 | Big Data Develop | 数据仓库、ETL、离线/实时计算、数据平台 | Python、Java、SQL、Hive、Spark、数仓建模、性能优化 | 适合偏工程、数据平台和后端处理的人 |\n| 数据分析 | Data Analysis / DS | 业务分析、指标分析、报表、用户行为分析 | SQL、Excel、Python、Pandas、Matplotlib、机器学习基础 | 适合希望更快进入数据岗位的人 |\n\n### 自然语言处理 NLP 学习路线\n\n#### 方向定位\n\n自然语言处理关注机器对文本、语音转写文本、对话和语言结构的理解与生成。典型任务包括文本分类、信息抽取、文本摘要、机器翻译、问答系统、对话系统和大语言模型应用。\n\n原文中的典型工作场景是为视频增加“节点摘要”，需要处理视频文本内容，生成关键节点的摘要和起止时间。这类工作通常会涉及数据抽样、目标定义、模型评估、批处理脚本和线上效果分析。\n\n#### 推荐学习顺序\n\n- Python 基础\n- 机器学习理论\n- 深度学习基础\n- NLP 基础任务\n- Transformer / 预训练模型\n- 文本摘要、问答、信息抽取等项目实践\n- 结合业务需求做评估和优化\n\n#### NLP 课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 先掌握脚本编写、文本处理、文件读写和常用库 |\n| 2 | 基础 | 机器学习理论 | 吃瓜教程 | [文字教程](https://www.datawhale.cn/learn/summary/2) / [视频教程](https://www.bilibili.com/video/BV1Mh411e7VU)；配套教材：《机器学习公式详解（第2版）》，作者：谢文睿 | 重点理解分类、回归、模型评估、过拟合和泛化 |\n| 3 | 必修 | NLP 核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议按词向量、序列模型、注意力机制、Transformer 顺序学习 |\n| 4 | 实践 | 文本处理项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成文本分类、关键词抽取、文本摘要等小项目 |\n\n#### 阶段性成果\n\n- 能用 Python 完成文本清洗、分词、统计和特征构造。\n- 能解释常见机器学习模型在文本分类中的作用。\n- 能完成一个基础文本分类项目。\n- 能理解摘要、问答或信息抽取任务的输入输出形式。\n- 能写一篇 NLP 项目复盘笔记。\n\n#### NLP 待办清单\n\n- [ ] 完成 Python 基础课程：聪明办法学Python\n- [ ] 完成机器学习理论课程：吃瓜教程\n- [ ] 整理一篇机器学习基础笔记\n- [ ] 学习 NLP 基础概念：分词、词向量、序列建模、注意力机制\n- [ ] 学习 Transformer 或预训练语言模型基础\n- [ ] 完成一个文本分类练习\n- [ ] 完成一个文本摘要或信息抽取练习\n- [ ] 整理一篇 NLP 项目复盘笔记\n\n### 推荐系统 RS 学习路线\n\n#### 方向定位\n\n推荐系统关注如何为用户匹配合适的内容、商品、视频、广告或服务。典型流程包括数据分析、召回、粗排、精排、重排、特征工程、模型训练、AB 实验和指标评估。\n\n原文中的推荐算法工程师会查看 BI 报表、分析 AB 实验、使用 SQL 下钻问题、结合 Excel 做图，并分析召回模型和精排模型的效果。这说明推荐系统不仅需要建模能力，也需要较强的数据分析和业务理解能力。\n\n#### 推荐学习顺序\n\n- Python 基础\n- Pandas / NumPy\n- SQL\n- 机器学习理论\n- 推荐系统基础\n- 召回、排序、特征工程\n- AB 实验与指标分析\n- 推荐系统项目实践\n\n#### 推荐系统课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 掌握基础脚本、数据处理和实验代码能力 |\n| 2 | 基础 | Pandas基础 | Pandas数据处理与分析 | [文字教程](https://github.com/datawhalechina/joyful-pandas)；配套教材：《pandas数据处理与分析》，作者：耿远昊，出版社：人民邮电出版社 | 能完成用户行为日志、曝光点击数据的清洗与分析 |\n| 3 | 基础 | NumPy基础 | 原文摘录中课程信息被截断 | 待从原文补充 | 重点掌握数组运算和向量化计算 |\n| 4 | 基础 | 机器学习理论 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 重点理解分类、排序、评估指标和模型泛化 |\n| 5 | 必修 | 推荐系统核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议重点学习协同过滤、召回、排序、特征工程 |\n| 6 | 实践 | 推荐系统项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成一个基于用户行为数据的推荐项目 |\n\n#### 阶段性成果\n\n- 能用 Pandas 分析用户行为、曝光、点击和转化数据。\n- 能用 SQL 完成基础指标查询和分组分析。\n- 能理解召回、排序、精排、AB 实验的基本流程。\n- 能完成一个简单推荐系统实验。\n- 能用指标解释推荐策略是否有效。\n\n#### 推荐系统待办清单\n\n- [ ] 完成 Python 基础课程\n- [ ] 完成 Pandas 数据处理课程\n- [ ] 补齐 NumPy 基础\n- [ ] 完成机器学习理论基础\n- [ ] 学习推荐系统基础概念：召回、排序、特征、点击率、转化率\n- [ ] 完成一次用户行为数据分析\n- [ ] 完成一个简单召回或排序模型练习\n- [ ] 整理一篇推荐系统项目复盘笔记\n\n### 计算机视觉 CV 学习路线\n\n#### 方向定位\n\n计算机视觉关注图像和视频内容的理解、检测、分割、生成和增强。典型任务包括图像分类、目标检测、语义分割、OCR、视频理解和图像生成。\n\n原文中的 CV 算法工程师会参与数据标注质量检查、使用 Python 脚本和预训练模型辅助标注、阅读论文，并关注 YOLO、Transformer、Diffusion、多模态和大模型等新技术。\n\n#### 推荐学习顺序\n\n- Python 基础\n- NumPy 基础\n- 机器学习理论\n- 深度学习基础\n- 图像分类\n- 目标检测 / 分割\n- Transformer / Diffusion / 多模态扩展\n- CV 项目实践\n\n#### CV 课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 掌握脚本、文件处理、图像读取和基础工程能力 |\n| 2 | 基础 | NumPy基础 | 巨硬的NumPy | [文字教程](https://github.com/datawhalechina/powerful-numpy) | 理解数组、矩阵运算和图像张量基础 |\n| 3 | 基础 | 机器学习理论 | 吃瓜教程 | [文字教程](https://www.datawhale.cn/learn/summary/2) / [视频教程](https://www.bilibili.com/video/BV1Mh411e7VU) | 掌握分类、损失函数、评估指标和模型训练基础 |\n| 4 | 必修 | CV 核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议按图像分类、目标检测、分割、生成模型推进 |\n| 5 | 实践 | CV 项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成图像分类或目标检测项目 |\n\n#### 阶段性成果\n\n- 能理解图像数据在程序中的表示方式。\n- 能使用 Python 和 NumPy 做基础图像处理。\n- 能完成一个图像分类模型训练流程。\n- 能理解目标检测任务的输入输出和评估指标。\n- 能阅读一篇 CV 方向论文并写摘要笔记。\n\n#### CV 待办清单\n\n- [ ] 完成 Python 基础课程\n- [ ] 完成 NumPy 基础课程：巨硬的NumPy\n- [ ] 完成机器学习理论课程：吃瓜教程\n- [ ] 学习深度学习基础\n- [ ] 学习图像分类任务\n- [ ] 学习目标检测基础，例如 YOLO 系列思路\n- [ ] 完成一个图像分类或目标检测项目\n- [ ] 阅读一篇 CV 论文并整理笔记\n\n### 大数据开发学习路线\n\n#### 方向定位\n\n大数据开发偏工程方向，核心是围绕数据采集、清洗、建模、调度、存储、计算和性能优化构建稳定的数据链路。典型工作包括 ETL、数仓建模、Hive 分区表设计、Spark 作业优化、数据质量排查和报表保障。\n\n原文中的大数据开发工程师会处理 workflow 报警，排查 ads、dm、dwm、dwd 等数仓链路问题，优化 Hive 分区表和 Spark 作业配置。这说明该方向需要 SQL、Java、计算框架和工程排障能力。\n\n#### 推荐学习顺序\n\n- Python 基础\n- Java 基础\n- SQL 基础\n- Linux / Git / Shell 基础\n- 数仓建模\n- Hive / Spark\n- 工作流调度与数据质量\n- 大数据项目实践\n\n#### 大数据开发课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 用于脚本处理、数据处理和自动化任务 |\n| 2 | 基础 | Java基础 | 韩顺平 零基础30天学会Java | [视频教程](https://www.bilibili.com/video/BV1fh411y7R8) | 掌握 Java 基础语法、面向对象和工程开发基础 |\n| 3 | 基础 | SQL基础 | 奇妙的SQL | 原文摘录中链接被截断，通用基础中可参考 [文字教程](https://github.com/datawhalechina/wonderful-sql) | 重点掌握查询、连接、聚合、窗口函数和性能意识 |\n| 4 | 必修 | 大数据核心课程 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议学习 Hive、Spark、数仓建模、调度系统 |\n| 5 | 实践 | 大数据项目 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 建议完成一个离线数仓或 ETL 项目 |\n\n#### 阶段性成果\n\n- 能写 SQL 完成指标统计和数据排查。\n- 能理解数仓分层：ods / dwd / dwm / dm / ads 等概念。\n- 能理解 Hive 分区表和 Spark 作业的基本运行方式。\n- 能排查常见数据链路问题。\n- 能完成一个小型 ETL 或数仓建模项目。\n\n#### 大数据开发待办清单\n\n- [ ] 完成 Python 基础课程\n- [ ] 完成 Java 基础课程：韩顺平 零基础30天学会Java\n- [ ] 完成 SQL 基础课程：奇妙的SQL\n- [ ] 学习 Linux / Shell 基础\n- [ ] 学习数仓分层和建模方法\n- [ ] 学习 Hive 基础\n- [ ] 学习 Spark 基础\n- [ ] 完成一个 ETL 或离线数仓项目\n- [ ] 整理一篇数据链路排障复盘笔记\n\n### 数据分析学习路线\n\n#### 方向定位\n\n数据分析关注从业务问题出发，通过数据收集、清洗、分析、可视化和报告输出支持决策。典型任务包括指标分析、销售分析、用户行为分析、市场趋势判断、报表制作和简单建模。\n\n原文中的数据分析师会和业务方沟通需求，使用 SQL 获取销售数据、用户行为数据和产品数据，先用 Excel 做初步整理，再用 Python Pandas 进行复杂预处理，最后用 Matplotlib 可视化，并使用机器学习算法做回归或分类分析。\n\n#### 推荐学习顺序\n\n- Excel 基础\n- SQL 基础\n- Python 基础\n- Pandas 数据处理\n- Matplotlib 可视化\n- 统计学与机器学习基础\n- 业务分析项目实践\n\n#### 数据分析课程表\n\n| 顺序 | 课程性质 | 课程类型 | 课程名 | 资料链接 | 学习建议 |\n|---|---|---|---|---|---|\n| 1 | 基础 | Python基础 | 聪明办法学Python | [文字教程](https://github.com/datawhalechina/learn-python-the-smart-way-v2) / [视频教程](https://www.bilibili.com/video/BV1x44y1w76d) | 用于自动化处理、数据清洗和分析建模 |\n| 2 | 基础 | SQL基础 | 奇妙的SQL | [文字教程](https://github.com/datawhalechina/wonderful-sql) | 数据分析岗位优先掌握，重点练习查询、分组、连接和窗口函数 |\n| 3 | 基础 | Excel基础 | 自由Excel | 原文摘录中链接未完整展示 | 用于快速整理、透视分析、图表和业务汇报 |\n| 4 | 基础 | Pandas基础 | Pandas数据处理与分析 | [文字教程](https://github.com/datawhalechina/joyful-pandas) | 用于数据清洗、缺失值处理、异常值分析和统计汇总 |\n| 5 | 必修 | 数据可视化 / Matplotlib | 原文摘录中课程信息未完整展示 | 待从原文补充 | 掌握折线图、柱状图、散点图、分布图和业务图表表达 |\n| 6 | 选修 | 机器学习算法 | 原文摘录中课程信息未完整展示 | 待从原文补充 | 掌握回归、分类和模型评估，用于分析增强 |\n\n#### 阶段性成果\n\n- 能独立和业务方澄清分析问题。\n- 能用 SQL 获取并验证数据。\n- 能用 Excel 做基础整理和可视化。\n- 能用 Pandas 完成数据清洗和分析。\n- 能用 Matplotlib 输出可读图表。\n- 能写一份结构完整的数据分析报告。\n\n#### 数据分析待办清单\n\n- [ ] 完成 SQL 基础课程：奇妙的SQL\n- [ ] 完成 Excel 基础课程：自由Excel\n- [ ] 完成 Python 基础课程：聪明办法学Python\n- [ ] 完成 Pandas 数据处理课程\n- [ ] 学习 Matplotlib 可视化\n- [ ] 学习基础统计指标：均值、中位数、方差、分布、相关性\n- [ ] 完成一次销售数据或用户行为数据分析\n- [ ] 输出一份数据分析报告\n\n### 分阶段学习节奏建议\n\n#### 入门期：第 1-4 周\n\n目标是建立基础编程和数据处理能力。\n\n- 学习 Python 基础。\n- 每天写小脚本练习输入输出、函数、循环、文件处理。\n- 学习 NumPy 或 Pandas 的基础操作。\n- 如果目标是数据分析或推荐系统，提前学习 SQL。\n- 如果目标是大数据开发，提前学习 Java。\n\n阶段成果：\n\n- 一篇 Python 基础笔记\n- 一组 Python 练习代码\n- 一个简单数据处理练习\n\n#### 基础强化期：第 5-8 周\n\n目标是补齐机器学习和数据分析基础。\n\n- 学习机器学习理论。\n- 理解分类、回归、聚类、模型评估、过拟合等概念。\n- 使用 Pandas 做一次完整数据清洗。\n- 使用 Matplotlib 做基础可视化。\n\n阶段成果：\n\n- 一篇机器学习基础笔记\n- 一个数据清洗 notebook\n- 一个基础机器学习模型练习\n\n#### 方向进入期：第 9-16 周\n\n目标是选择一个主方向，不再横向分散。\n\n- NLP：学习文本处理、词向量、序列模型、Transformer。\n- 推荐系统：学习召回、排序、特征工程、AB 实验。\n- CV：学习图像分类、目标检测、图像数据处理。\n- 大数据开发：学习 SQL、数仓建模、Hive、Spark。\n- 数据分析：学习指标体系、可视化、分析报告和业务拆解。\n\n阶段成果：\n\n- 一个方向知识框架笔记\n- 一个方向小项目\n- 一篇项目复盘\n\n#### 实践巩固期：第 17 周以后\n\n目标是通过项目形成可展示能力。\n\n- 完成一个完整项目。\n- 整理项目 README。\n- 记录数据来源、处理流程、模型或分析方法、结果评估。\n- 针对岗位补齐选修内容。\n- 定期复盘学习路线，删除低价值任务。\n\n阶段成果：\n\n- 一个完整项目\n- 一篇项目复盘笔记\n- 一份作品集或简历项目描述\n\n### 总待办清单\n\n- [ ] 阅读 [[Datawhale人工智能培养方案-课程摘要]] 原文\n- [ ] 确定主学习方向：NLP / 推荐系统 / CV / 大数据开发 / 数据分析\n- [ ] 完成 Python 基础课程：聪明办法学Python\n- [ ] 完成至少一门数据处理课程：NumPy / Pandas / SQL\n- [ ] 完成机器学习理论课程：吃瓜教程\n- [ ] 整理 Python 基础笔记\n- [ ] 整理机器学习基础笔记\n- [ ] 完成一个基础数据处理练习\n- [ ] 选择一个专业方向并完成核心课程第一阶段\n- [ ] 完成一个方向小项目\n- [ ] 写一篇项目复盘笔记\n- [ ] 根据岗位目标补充选修课程\n- [ ] 整理作品集或项目 README\n\n### 按目标选择路线\n\n| 目标 | 优先路线 | 推荐先学 | 项目建议 |\n|---|---|---|---|\n| 想快速进入数据岗位 | 数据分析 | SQL、Excel、Python、Pandas | 销售数据分析、用户行为分析、指标看板 |\n| 想做互联网推荐算法 | 推荐系统 | Python、Pandas、NumPy、机器学习、SQL | 新闻推荐、商品推荐、点击率预估 |\n| 想做大模型和文本应用 | NLP | Python、机器学习、深度学习、NLP、Transformer | 文本分类、摘要、问答、信息抽取 |\n| 想做图像和视频算法 | CV | Python、NumPy、机器学习、深度学习、图像处理 | 图像分类、目标检测、缺陷检测 |\n| 想做数据平台和数仓 | 大数据开发 | Java、SQL、Python、Hive、Spark、数仓建模 | ETL 流程、离线数仓、指标宽表 |\n\n### 后续补充项\n\n由于当前摘录中部分 HTML 表格被截断，以下内容建议后续从原文继续补齐：\n\n- NLP 方向完整必修、选修、实践课程链接\n- 推荐系统方向完整必修、选修、实践课程链接\n- CV 方向完整必修、选修、实践课程链接\n- 大数据开发方向完整必修、选修、实践课程链接\n- 数据分析方向完整必修、选修、实践课程链接\n- Excel 基础“自由Excel”的完整链接\n- Matplotlib / 数据可视化课程链接\n- 深度学习基础课程链接\n\n### 最小可执行版本\n\n如果时间有限，可以先按下面的最小路线执行：\n\n- [ ] 第一步：完成 Python 基础：聪明办法学Python\n- [ ] 第二步：完成 SQL 或 Pandas，按目标选择\n- [ ] 第三步：完成机器学习理论：吃瓜教程\n- [ ] 第四步：选择一个方向，不再同时推进多个方向\n- [ ] 第五步：完成一个小项目\n- [ ] 第六步：写项目复盘，沉淀为 Obsidian 笔记\n\n建议优先级：\n\n| 当前目标 | 最小路线 |\n|---|---|\n| 数据分析 | SQL → Excel → Python → Pandas → 分析报告 |\n| NLP | Python → 机器学习 → NLP 基础 → Transformer → 文本项目 |\n| 推荐系统 | Python → Pandas → SQL → 机器学习 → 推荐项目 |\n| CV | Python → NumPy → 机器学习 → 深度学习 → 图像项目 |\n| 大数据开发 | Java → SQL → Python → Hive / Spark → 数仓项目 |\n\n## 相关链接\n\n| 课程 / 资料 | 链接 |\n|---|---|\n| Datawhale人工智能培养方案 | [https://www.datawhale.cn/learn/summary/40](https://www.datawhale.cn/learn/summary/40) |\n| 来源笔记 | [[Datawhale人工智能培养方案-课程摘要]] |\n| 聪明办法学Python - 文字教程 | [https://github.com/datawhalechina/learn-python-the-smart-way-v2](https://github.com/datawhalechina/learn-python-the-smart-way-v2) |\n| 聪明办法学Python - 视频教程 | [https://www.bilibili.com/video/BV1x44y1w76d](https://www.bilibili.com/video/BV1x44y1w76d) |\n| 吃瓜教程 - 文字教程 | [https://www.datawhale.cn/learn/summary/2](https://www.datawhale.cn/learn/summary/2) |\n| 吃瓜教程 - 视频教程 | [https://www.bilibili.com/video/BV1Mh411e7VU](https://www.bilibili.com/video/BV1Mh411e7VU) |\n| 巨硬的NumPy | [https://github.com/datawhalechina/powerful-numpy](https://github.com/datawhalechina/powerful-numpy) |\n| Pandas数据处理与分析 | [https://github.com/datawhalechina/joyful-pandas](https://github.com/datawhalechina/joyful-pandas) |\n| 奇妙的SQL | [https://github.com/datawhalechina/wonderful-sql](https://github.com/datawhalechina/wonderful-sql) |\n| 韩顺平 零基础30天学会Java | [https://www.bilibili.com/video/BV1fh411y7R8](https://www.bilibili.com/video/BV1fh411y7R8) |\n"
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "已完成文件重写。现在我会做一次格式检查：确认 frontmatter、模板三段、wikilink、以及表格前空行都符合 Obsidian 的渲染要求。"
+        }
+      ],
+      "timestamp": "2026-07-28T03:52:40.381Z"
+    },
+    {
+      "id": "250e5d43-9225-43f2-883e-1f7437dbfd77",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Cf7jHFJUdrWNliCWIv1XqXyl",
+          "title": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md' -Pattern '^## |^# |^---$|\\[\\[Datawhale人工智能培养方案-课程摘要\\]\\]'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_Cf7jHFJUdrWNliCWIv1XqXyl",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210776288,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md' -Pattern '^## |^# |^---$|\\[\\[Datawhale人工智能培养方案-课程摘要\\]\\]'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "reason": "PowerShell cannot start inside the sandbox; allow checking headings and wikilinks in the edited note?",
+            "proposed_execpolicy_amendment": [
+              "Select-String"
+            ],
+            "available_decisions": [
+              "approved",
+              {
+                "approved_execpolicy_amendment": {
+                  "proposed_execpolicy_amendment": [
+                    "Select-String"
+                  ]
+                }
+              },
+              "abort"
+            ],
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md' -Pattern '^## |^# |^---$|\\[\\[Datawhale人工智能培养方案-课程摘要\\]\\]'"
+              }
+            ]
+          },
+          "permissionRequest": {
+            "requestId": "82ca460d-3bbf-4222-90cb-8d41a1b5910a",
+            "options": [
+              {
+                "optionId": "approved",
+                "name": "Yes, proceed",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "approved-execpolicy-amendment",
+                "name": "Yes, and don't ask again for commands that start with `Select-String`",
+                "kind": "allow_always"
+              },
+              {
+                "optionId": "abort",
+                "name": "No, and tell Codex what to do differently",
+                "kind": "reject_once"
+              }
+            ],
+            "selectedOptionId": "approved",
+            "isActive": false
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T03:52:56.300Z"
+    },
+    {
+      "id": "2ae15d54-5821-481f-85c6-9bc2c4b6f7b5",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_HJEo0kb2odqOKwofdK28mn8u",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md' -TotalCount 40",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_HJEo0kb2odqOKwofdK28mn8u",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785210776312,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md' -TotalCount 40"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "reason": "PowerShell cannot start inside the sandbox; allow reading the edited note to verify the template formatting?",
+            "proposed_execpolicy_amendment": [
+              "Get-Content"
+            ],
+            "available_decisions": [
+              "approved",
+              {
+                "approved_execpolicy_amendment": {
+                  "proposed_execpolicy_amendment": [
+                    "Get-Content"
+                  ]
+                }
+              },
+              "abort"
+            ],
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md' -TotalCount 40"
+              }
+            ]
+          },
+          "permissionRequest": {
+            "requestId": "702b2fd4-e726-4c90-b8d7-22fd736d76ef",
+            "options": [
+              {
+                "optionId": "approved",
+                "name": "Yes, proceed",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "approved-execpolicy-amendment",
+                "name": "Yes, and don't ask again for commands that start with `Get-Content`",
+                "kind": "allow_always"
+              },
+              {
+                "optionId": "abort",
+                "name": "No, and tell Codex what to do differently",
+                "kind": "reject_once"
+              }
+            ],
+            "selectedOptionId": "approved",
+            "isActive": false
+          }
+        },
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Planning table line and YAML checks****Deciding on frontmatter field consistency****Patching frontmatter to remove extras**"
+        },
+        {
+          "type": "text",
+          "text": "格式检查显示模板三段已经就位。为更贴近你给的模板，我再把 frontmatter 收窄到模板已有字段，来源信息保留在“相关链接”里。"
+        }
+      ],
+      "timestamp": "2026-07-28T03:52:56.318Z"
+    },
+    {
+      "id": "8f33683f-3ba3-49d4-8966-c46b331818d0",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_9sZpQa5jEN1TPIN9yS4G0kLQ",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md",
+              "newText": "status: draft\n---\n",
+              "oldText": "status: draft\nsource: \"https://www.datawhale.cn/learn/summary/40\"\nbased_on: \"[[Datawhale人工智能培养方案-课程摘要]]\"\n---\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_9sZpQa5jEN1TPIN9yS4G0kLQ",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程\\学习路线-清洗版.md": {
+                "type": "update",
+                "unified_diff": "@@ -10,4 +10,2 @@\n status: draft\n-source: \"https://www.datawhale.cn/learn/summary/40\"\n-based_on: \"[[Datawhale人工智能培养方案-课程摘要]]\"\n ---\n",
+                "move_path": null
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "我会最后看一下 git diff，确保只有目标笔记按模板整理，没有误改其他文件。"
+        }
+      ],
+      "timestamp": "2026-07-28T05:45:44.509Z"
+    },
+    {
+      "id": "589f355c-40b2-4ada-a9c2-255594b86e38",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_bOmysguRJu4EK28D1oKNII9a",
+          "title": "git diff -- 'Datawhale课程/学习路线-清洗版.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_bOmysguRJu4EK28D1oKNII9a",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785217510192,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git diff -- 'Datawhale课程/学习路线-清洗版.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "reason": "PowerShell cannot start inside the sandbox; allow checking the final diff for the edited note?",
+            "proposed_execpolicy_amendment": [
+              "git",
+              "diff"
+            ],
+            "available_decisions": [
+              "approved",
+              {
+                "approved_execpolicy_amendment": {
+                  "proposed_execpolicy_amendment": [
+                    "git",
+                    "diff"
+                  ]
+                }
+              },
+              "abort"
+            ],
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git diff -- 'Datawhale课程/学习路线-清洗版.md'"
+              }
+            ]
+          },
+          "permissionRequest": {
+            "requestId": "6ec6e4f6-4179-432e-938f-2cff7b510f81",
+            "options": [
+              {
+                "optionId": "approved",
+                "name": "Yes, proceed",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "approved-execpolicy-amendment",
+                "name": "Yes, and don't ask again for commands that start with `git diff`",
+                "kind": "allow_always"
+              },
+              {
+                "optionId": "abort",
+                "name": "No, and tell Codex what to do differently",
+                "kind": "reject_once"
+              }
+            ],
+            "selectedOptionId": "approved",
+            "isActive": false
+          }
+        },
+        {
+          "type": "text",
+          "text": "`git diff` 没有输出，说明这个文件目前可能是未跟踪文件或内容与索引状态不同步。我再查一下状态，确认仓库视角。"
+        }
+      ],
+      "timestamp": "2026-07-28T05:45:44.509Z"
+    },
+    {
+      "id": "3f4d2cdf-72a2-411d-8802-9cb9c694cb4e",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_vDXskennlkxpVMPDLupTM49H",
+          "title": "git status --short -- 'Datawhale课程/学习路线-清洗版.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_vDXskennlkxpVMPDLupTM49H",
+            "turn_id": "019fa6d0-7168-7652-a390-61664788fb2d",
+            "started_at_ms": 1785217998885,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git status --short -- 'Datawhale课程/学习路线-清洗版.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "reason": "PowerShell cannot start inside the sandbox; allow checking git status for the edited note?",
+            "proposed_execpolicy_amendment": [
+              "git",
+              "status"
+            ],
+            "available_decisions": [
+              "approved",
+              {
+                "approved_execpolicy_amendment": {
+                  "proposed_execpolicy_amendment": [
+                    "git",
+                    "status"
+                  ]
+                }
+              },
+              "abort"
+            ],
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git status --short -- 'Datawhale课程/学习路线-清洗版.md'"
+              }
+            ]
+          },
+          "permissionRequest": {
+            "requestId": "67583ec3-04b4-4e21-9bab-6272543ac7fa",
+            "options": [
+              {
+                "optionId": "approved",
+                "name": "Yes, proceed",
+                "kind": "allow_once"
+              },
+              {
+                "optionId": "approved-execpolicy-amendment",
+                "name": "Yes, and don't ask again for commands that start with `git status`",
+                "kind": "allow_always"
+              },
+              {
+                "optionId": "abort",
+                "name": "No, and tell Codex what to do differently",
+                "kind": "reject_once"
+              }
+            ],
+            "selectedOptionId": "approved",
+            "isActive": false
+          }
+        },
+        {
+          "type": "text",
+          "text": "已按 [[学习笔记模板]] 整理完成：  \n[学习路线-清洗版.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/Datawhale课程/学习路线-清洗版.md)\n\n主要处理了三点：加入标准 frontmatter，重排为 `摘要 / 正文 / 相关链接` 三段，并把来源笔记改成 Obsidian 可点击的 `[[Datawhale人工智能培养方案-课程摘要]]`。同时清理了文件末尾混入的对话记录，表格前也保留了空行，避免 Obsidian 渲染成纯文本。\n\n补充：该文件在 git 中当前显示为未跟踪文件 `??`，还没有被提交进仓库。"
+        }
+      ],
+      "timestamp": "2026-07-28T05:53:42.851Z"
+    },
+    {
+      "id": "9c1dd3d2-21d3-41c1-b418-f3341ab60aed",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "好的，现在请按照笔记标准格式为我扩充写完这部分的内容，也可以附上一些你认为好的学习资料，请先计划后行动",
+          "autoMentionContext": {
+            "noteName": "Python",
+            "notePath": "Python基础/Python.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:00:38.589Z"
+    },
+    {
+      "id": "6f93e1d5-a4e1-4098-b40a-346d4aed08a8",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "我会先看 [[Python]] 当前内容和模板结构，再给出整理计划；计划确认清楚后我会直接改写这个笔记，并保留 Obsidian 的 wikilink 和表格空行规范。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Python]] 与学习笔记模板，确认现有内容和标准格式",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "制定扩充结构：摘要、正文模块、练习路线、资料链接",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "按模板改写并扩充 Python 笔记",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "检查 Obsidian Markdown 格式、wikilink、表格空行和文件状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T06:02:18.771Z"
+    },
+    {
+      "id": "6d5fc123-bc9d-4ccf-b7ce-7b7bb8827c10",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_gJecdfGWJ9oLRxFLaPHKSqbt",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_gJecdfGWJ9oLRxFLaPHKSqbt",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218578850,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:02:58.875Z"
+    },
+    {
+      "id": "9abe0e23-a673-485a-a7d2-70b30ad5590e",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_OL9TwGoBEahVU4TWUuihCF1P",
+          "title": "rg --files",
+          "status": "failed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_OL9TwGoBEahVU4TWUuihCF1P",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218578857,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "rg --files"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "rg --files"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:02:58.875Z"
+    },
+    {
+      "id": "159a5fea-c4fa-4947-82a8-59e4817d7297",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_qGtJ6DPd9mLuMkroKxbjAgcw",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_qGtJ6DPd9mLuMkroKxbjAgcw",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218578887,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "我已经看到 [[Python]] 目前内容比较短，且 frontmatter 里标题还是模板占位符；它需要补上一级标题、完整摘要、系统正文、练习安排和资源表。我再核对一下仓库里同类笔记的写法，然后开始改。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Python]] 与学习笔记模板，确认现有内容和标准格式",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "制定扩充结构：摘要、正文模块、练习路线、资料链接",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "按模板改写并扩充 Python 笔记",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "检查 Obsidian Markdown 格式、wikilink、表格空行和文件状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T06:02:58.911Z"
+    },
+    {
+      "id": "cb7f1cc6-0254-497f-9fcb-212dba0f8760",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_JGTw1fqjd0GrzC05R8QUUpsF",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Recurse -Filter '*.md' | Select-Object -First 40 -ExpandProperty FullName",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_JGTw1fqjd0GrzC05R8QUUpsF",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218634302,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Recurse -Filter '*.md' | Select-Object -First 40 -ExpandProperty FullName"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Recurse -Filter '*.md' | Select-Object -First 40 -ExpandProperty FullName"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:03:54.310Z"
+    },
+    {
+      "id": "4119d1e7-6269-4b5e-af5c-083fef6b6e7e",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_4dSfC5TK9pz1Ku9ojUb6jS7O",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础' -Force",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_4dSfC5TK9pz1Ku9ojUb6jS7O",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218634335,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础' -Force"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础' -Force"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:03:54.344Z"
+    },
+    {
+      "id": "c0867681-6aea-4be7-a401-be2f6a57f438",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0442164015f3e78c016a68465587648195b8abf70ff4bd8a8c",
+          "title": "Searching for: Python official tutorial documentation Python 3 tutorial, Datawhale learn Python the smart way v2 GitHub, Automate the Boring Stuff with Python free online book, Python Tutor visualize code execution",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "Python official tutorial documentation Python 3 tutorial",
+            "action": {
+              "type": "search",
+              "query": "Python official tutorial documentation Python 3 tutorial",
+              "queries": [
+                "Python official tutorial documentation Python 3 tutorial",
+                "Datawhale learn Python the smart way v2 GitHub",
+                "Automate the Boring Stuff with Python free online book",
+                "Python Tutor visualize code execution"
+              ]
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "整理计划如下：\n\n1. 用模板补齐元数据：`title / date / tags / status`，并加入 `# Python` 一级标题。\n2. `摘要` 写成课程定位：这是 AI 学习路线里的编程入口，重点是能写脚本、处理文件、调用库、完成小项目。\n3. `正文` 分成学习目标、知识地图、推荐学习路径、阶段练习、常见误区和项目建议。\n4. `相关链接` 保留你原来的 Datawhale、Notion、个人仓库链接，并补充官方文档、Automate the Boring Stuff、Python Tutor 等适合入门和练习的资料。\n5. 最后做 Markdown 检查，尤其确认表格前有空行、内部笔记使用 `[[Note Name]]`。现在开始改写 [[Python]]。我会保留原有资源入口，但把零散说明整理成可执行的学习笔记。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Python]] 与学习笔记模板，确认现有内容和标准格式",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "制定扩充结构：摘要、正文模块、练习路线、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按模板改写并扩充 Python 笔记",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "检查 Obsidian Markdown 格式、wikilink、表格空行和文件状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T06:10:12.999Z"
+    },
+    {
+      "id": "cf5e8189-05ae-4723-b1ca-fb37904d76ef",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_jiEk2E5a7p8PZspQ64vsBdne",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md",
+              "newText": "---\ntitle: \"Python\"\ndate: \"2026-07-28\"\ntags:\n  - Datawhale\n  - Python\n  - 编程基础\n  - AI基础\nstatus: draft\n---\n\n# Python\n\n## 摘要\n\nPython 是进入 AI、数据分析、机器学习和自动化开发的基础工具。对初学者来说，学习 Python 的目标不是背完所有语法，而是尽快具备三类能力：能读懂常见代码、能写小脚本解决具体问题、能调用第三方库完成数据处理或项目实验。\n\n在 [[学习路线-清洗版]] 中，Python 属于通用基础课程，建议优先完成。后续学习 NumPy、Pandas、机器学习、NLP、推荐系统、CV 或数据分析时，都会反复用到 Python 的变量、函数、数据结构、文件读写、异常处理、模块管理和调试能力。\n\n本笔记适合配合 Datawhale 的“聪明办法学 Python 第二版”使用。已有基础的同学不必从语法逐字刷起，可以直接用项目驱动学习：一边补语法，一边完成脚本、数据清洗、小工具或课程作业。\n\n## 正文\n\n### 学习定位\n\nPython 基础阶段要解决的是“能不能独立写程序”的问题，而不是“是否掌握高级框架”。如果后续目标是 AI 或数据方向，建议把重点放在脚本能力、数据处理能力和问题拆解能力上。\n\n这一阶段的最低完成标准：\n\n- 能用 Python 表达变量、分支、循环、函数和基础数据结构。\n- 能读写文本文件、CSV 文件和简单 JSON 数据。\n- 能使用列表、字典、集合组织数据。\n- 能用函数拆分重复逻辑。\n- 能理解报错信息，并根据 traceback 定位问题。\n- 能安装和导入第三方库。\n- 能完成一个 100-300 行左右的小项目。\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见练习 |\n|---|---|---|---|\n| 环境配置 | Python、VS Code / PyCharm、终端、pip、虚拟环境 | 能独立运行 `.py` 文件并安装库 | 运行 hello world，安装 requests |\n| 基础语法 | 变量、类型、表达式、输入输出、注释 | 能写简单脚本 | 计算器、单位换算、成绩判断 |\n| 流程控制 | `if`、`for`、`while`、`break`、`continue` | 能表达条件判断和重复任务 | 猜数字、批量重命名逻辑 |\n| 数据结构 | 字符串、列表、元组、字典、集合 | 能组织和处理多条数据 | 词频统计、学生成绩统计 |\n| 函数 | 参数、返回值、作用域、默认参数 | 能把重复代码封装为函数 | 封装数据清洗函数 |\n| 文件处理 | 文件读写、路径、CSV、JSON | 能处理本地数据文件 | 读取日志、清洗 CSV |\n| 异常处理 | `try` / `except`、常见报错、调试 | 能定位并处理运行错误 | 输入校验、文件不存在处理 |\n| 模块与包 | `import`、标准库、第三方库、pip | 能复用已有工具 | 使用 `random`、`datetime`、`requests` |\n| 面向对象 | 类、对象、属性、方法 | 能理解常见库的调用方式 | 写一个简单账户类或任务类 |\n| 项目实践 | 脚本、小工具、数据处理、爬取公开网页 | 能完成完整小任务 | 待办清单、文件整理器、数据分析脚本 |\n\n### 推荐学习顺序\n\n#### 第一阶段：能跑起来\n\n目标是建立最基本的编程反馈循环。\n\n- 安装 Python，并确认命令行能运行 `python --version`。\n- 学会创建 `.py` 文件并运行。\n- 理解变量、数字、字符串、布尔值。\n- 学会使用 `print()` 和 `input()`。\n- 写 3-5 个极小脚本，例如 BMI 计算器、温度转换、成绩等级判断。\n\n阶段成果：\n\n- 一篇环境配置笔记。\n- 至少 5 个基础语法练习脚本。\n- 能解释“代码从上到下执行”的基本过程。\n\n#### 第二阶段：能处理一组数据\n\n目标是掌握流程控制和内置数据结构。\n\n- 学习 `if / elif / else`。\n- 学习 `for` 和 `while` 循环。\n- 掌握列表、字典、集合和字符串操作。\n- 学会用循环遍历数据，用字典统计信息。\n- 练习从多条数据中筛选、汇总和排序。\n\n阶段成果：\n\n- 一个学生成绩统计脚本。\n- 一个词频统计脚本。\n- 能解释列表和字典分别适合解决什么问题。\n\n#### 第三阶段：能复用代码\n\n目标是把脚本从“能跑”改造成“能维护”。\n\n- 学习函数的参数、返回值和作用域。\n- 把重复逻辑封装成函数。\n- 学会使用标准库，例如 `math`、`random`、`datetime`、`pathlib`、`json`、`csv`。\n- 理解模块导入和文件拆分。\n\n阶段成果：\n\n- 把前面的练习脚本重构为函数版本。\n- 写一个带多个函数的数据清洗脚本。\n- 能说明“函数为什么能降低重复代码”。\n\n#### 第四阶段：能读写文件\n\n目标是让 Python 开始处理真实资料。\n\n- 学习文本文件读取和写入。\n- 学习 CSV 与 JSON 的基本读写。\n- 学习路径处理，优先使用 `pathlib`。\n- 学会处理文件不存在、编码错误、空值等常见问题。\n\n阶段成果：\n\n- 一个批量整理文件名的小工具。\n- 一个读取 CSV 并输出统计结果的脚本。\n- 一个读取 JSON 并提取字段的脚本。\n\n#### 第五阶段：能完成小项目\n\n目标是形成完整任务闭环。\n\n- 选择一个小项目，先写清楚输入、处理过程和输出。\n- 把代码拆成函数，保留必要注释。\n- 给项目写 README，说明用途、运行方式和结果。\n- 整理一篇项目复盘，记录遇到的报错和解决办法。\n\n适合的入门项目：\n\n- 文件夹批量整理工具。\n- 课程资料链接清单生成器。\n- Markdown 笔记标题检查脚本。\n- CSV 成绩统计与可视化脚本。\n- 简单命令行待办清单。\n- 网页公开信息抓取与保存脚本。\n\n### 学习建议\n\n#### 用项目倒逼语法\n\nPython 的语法点很多，但初学阶段最容易卡在“看完懂，自己写不出来”。建议先选一个小任务，再围绕任务补语法。例如想做 CSV 统计，就会自然遇到文件读取、循环、字典、函数、异常处理等内容。\n\n#### 先学会看报错\n\n不要只把报错当成失败。Python 的 traceback 通常会告诉你出错文件、行号和错误类型。每次遇到报错，都建议记录三件事：\n\n- 错误类型是什么，例如 `SyntaxError`、`NameError`、`TypeError`、`FileNotFoundError`。\n- 出错位置在哪一行。\n- 最后是通过修改变量、类型、路径还是缩进解决的。\n\n#### 保持代码规模可控\n\n初学阶段不要一上来写大项目。更稳妥的路线是：\n\n- 先写 20 行以内的小脚本。\n- 再写 50 行左右的数据处理脚本。\n- 再写 100-300 行、有函数拆分的小项目。\n- 最后再接触 Web、爬虫、自动化、数据分析或机器学习方向库。\n\n### 与后续课程的衔接\n\n| 后续方向 | Python 中最需要掌握的部分 | 原因 |\n|---|---|---|\n| NumPy / Pandas | 列表、字典、函数、文件读写 | 数据处理库的操作大量依赖这些基础概念 |\n| 机器学习 | 函数、模块、调试、数据结构 | 训练脚本需要清晰组织数据和模型流程 |\n| NLP | 字符串、文件处理、正则、字典统计 | 文本清洗、分词、词频统计都依赖这些能力 |\n| 推荐系统 | CSV / JSON、Pandas 前置基础、脚本能力 | 用户行为数据通常需要批量清洗和分析 |\n| CV | 文件路径、批量处理、第三方库调用 | 图像数据通常以文件夹和批量样本组织 |\n| 数据分析 | CSV、Excel 思维、Pandas 前置基础 | 分析工作需要读取、清洗和汇总数据 |\n\n### 练习清单\n\n- [ ] 安装 Python 并确认命令行可运行。\n- [ ] 完成变量、类型、输入输出练习。\n- [ ] 完成条件判断练习。\n- [ ] 完成循环练习。\n- [ ] 完成字符串、列表、字典练习。\n- [ ] 写一个词频统计脚本。\n- [ ] 写一个学生成绩统计脚本。\n- [ ] 学会读写 TXT、CSV、JSON 文件。\n- [ ] 用函数重构一个旧脚本。\n- [ ] 学会安装并导入第三方库。\n- [ ] 完成一个 100-300 行的小项目。\n- [ ] 写一篇 Python 项目复盘笔记。\n\n### 期末或速通建议\n\n如果目的是期末复习，可以优先抓住这些高频内容：\n\n- 基础语法：变量、类型转换、运算符、字符串格式化。\n- 流程控制：条件判断、循环、循环嵌套。\n- 数据结构：列表、字典、字符串切片和常用方法。\n- 函数：参数、返回值、局部变量和全局变量。\n- 文件：打开、读取、写入、关闭、编码。\n- 常见题型：排序、统计、查找、去重、字符串处理、文件读写。\n\n如果已经有编程基础，可以跳过过细的语法讲解，直接做项目。Python 实操性很强，项目会更快暴露薄弱点。\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| 聪明办法学 Python 第二版 | Datawhale 课程 | 系统入门主线 | [课程简介](https://datawhalechina.github.io/learn-python-the-smart-way-v2/) |\n| learn-python-the-smart-way-v2 | GitHub 仓库 | 查看课程源码、课件和资料 | [GitHub](https://github.com/datawhalechina/learn-python-the-smart-way-v2) |\n| Python 学习笔记 | Notion 笔记 | 辅助理解与查漏补缺 | [Notion](https://pickle-diamond-3e3.notion.site/Python-4b8be1ee494449938e9d9f8bf6ffce27) |\n| Python_learning | 个人仓库 | 期末速通与复习资料 | [GitHub](https://github.com/ChangLiu-weiyu/Python_learning) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| Python 官方教程 | 官方文档 | 概念准确，适合作为最终参考 | [The Python Tutorial](https://docs.python.org/3/tutorial/) |\n| Python 标准库文档 | 官方文档 | 查 `pathlib`、`csv`、`json`、`datetime` 等标准库 | [The Python Standard Library](https://docs.python.org/3/library/) |\n| Automate the Boring Stuff with Python | 免费英文书 | 适合用自动化小项目巩固语法 | [在线阅读](https://automatetheboringstuff.com/) |\n| Python Tutor | 可视化工具 | 适合观察变量、循环、函数调用过程 | [Python Tutor](https://pythontutor.com/) |\n| Real Python | 英文教程站 | 适合补充专题文章和工程习惯 | [Real Python](https://realpython.com/) |\n\n### 相关笔记\n\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_jiEk2E5a7p8PZspQ64vsBdne",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md": {
+                "type": "add",
+                "content": "---\ntitle: \"Python\"\ndate: \"2026-07-28\"\ntags:\n  - Datawhale\n  - Python\n  - 编程基础\n  - AI基础\nstatus: draft\n---\n\n# Python\n\n## 摘要\n\nPython 是进入 AI、数据分析、机器学习和自动化开发的基础工具。对初学者来说，学习 Python 的目标不是背完所有语法，而是尽快具备三类能力：能读懂常见代码、能写小脚本解决具体问题、能调用第三方库完成数据处理或项目实验。\n\n在 [[学习路线-清洗版]] 中，Python 属于通用基础课程，建议优先完成。后续学习 NumPy、Pandas、机器学习、NLP、推荐系统、CV 或数据分析时，都会反复用到 Python 的变量、函数、数据结构、文件读写、异常处理、模块管理和调试能力。\n\n本笔记适合配合 Datawhale 的“聪明办法学 Python 第二版”使用。已有基础的同学不必从语法逐字刷起，可以直接用项目驱动学习：一边补语法，一边完成脚本、数据清洗、小工具或课程作业。\n\n## 正文\n\n### 学习定位\n\nPython 基础阶段要解决的是“能不能独立写程序”的问题，而不是“是否掌握高级框架”。如果后续目标是 AI 或数据方向，建议把重点放在脚本能力、数据处理能力和问题拆解能力上。\n\n这一阶段的最低完成标准：\n\n- 能用 Python 表达变量、分支、循环、函数和基础数据结构。\n- 能读写文本文件、CSV 文件和简单 JSON 数据。\n- 能使用列表、字典、集合组织数据。\n- 能用函数拆分重复逻辑。\n- 能理解报错信息，并根据 traceback 定位问题。\n- 能安装和导入第三方库。\n- 能完成一个 100-300 行左右的小项目。\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见练习 |\n|---|---|---|---|\n| 环境配置 | Python、VS Code / PyCharm、终端、pip、虚拟环境 | 能独立运行 `.py` 文件并安装库 | 运行 hello world，安装 requests |\n| 基础语法 | 变量、类型、表达式、输入输出、注释 | 能写简单脚本 | 计算器、单位换算、成绩判断 |\n| 流程控制 | `if`、`for`、`while`、`break`、`continue` | 能表达条件判断和重复任务 | 猜数字、批量重命名逻辑 |\n| 数据结构 | 字符串、列表、元组、字典、集合 | 能组织和处理多条数据 | 词频统计、学生成绩统计 |\n| 函数 | 参数、返回值、作用域、默认参数 | 能把重复代码封装为函数 | 封装数据清洗函数 |\n| 文件处理 | 文件读写、路径、CSV、JSON | 能处理本地数据文件 | 读取日志、清洗 CSV |\n| 异常处理 | `try` / `except`、常见报错、调试 | 能定位并处理运行错误 | 输入校验、文件不存在处理 |\n| 模块与包 | `import`、标准库、第三方库、pip | 能复用已有工具 | 使用 `random`、`datetime`、`requests` |\n| 面向对象 | 类、对象、属性、方法 | 能理解常见库的调用方式 | 写一个简单账户类或任务类 |\n| 项目实践 | 脚本、小工具、数据处理、爬取公开网页 | 能完成完整小任务 | 待办清单、文件整理器、数据分析脚本 |\n\n### 推荐学习顺序\n\n#### 第一阶段：能跑起来\n\n目标是建立最基本的编程反馈循环。\n\n- 安装 Python，并确认命令行能运行 `python --version`。\n- 学会创建 `.py` 文件并运行。\n- 理解变量、数字、字符串、布尔值。\n- 学会使用 `print()` 和 `input()`。\n- 写 3-5 个极小脚本，例如 BMI 计算器、温度转换、成绩等级判断。\n\n阶段成果：\n\n- 一篇环境配置笔记。\n- 至少 5 个基础语法练习脚本。\n- 能解释“代码从上到下执行”的基本过程。\n\n#### 第二阶段：能处理一组数据\n\n目标是掌握流程控制和内置数据结构。\n\n- 学习 `if / elif / else`。\n- 学习 `for` 和 `while` 循环。\n- 掌握列表、字典、集合和字符串操作。\n- 学会用循环遍历数据，用字典统计信息。\n- 练习从多条数据中筛选、汇总和排序。\n\n阶段成果：\n\n- 一个学生成绩统计脚本。\n- 一个词频统计脚本。\n- 能解释列表和字典分别适合解决什么问题。\n\n#### 第三阶段：能复用代码\n\n目标是把脚本从“能跑”改造成“能维护”。\n\n- 学习函数的参数、返回值和作用域。\n- 把重复逻辑封装成函数。\n- 学会使用标准库，例如 `math`、`random`、`datetime`、`pathlib`、`json`、`csv`。\n- 理解模块导入和文件拆分。\n\n阶段成果：\n\n- 把前面的练习脚本重构为函数版本。\n- 写一个带多个函数的数据清洗脚本。\n- 能说明“函数为什么能降低重复代码”。\n\n#### 第四阶段：能读写文件\n\n目标是让 Python 开始处理真实资料。\n\n- 学习文本文件读取和写入。\n- 学习 CSV 与 JSON 的基本读写。\n- 学习路径处理，优先使用 `pathlib`。\n- 学会处理文件不存在、编码错误、空值等常见问题。\n\n阶段成果：\n\n- 一个批量整理文件名的小工具。\n- 一个读取 CSV 并输出统计结果的脚本。\n- 一个读取 JSON 并提取字段的脚本。\n\n#### 第五阶段：能完成小项目\n\n目标是形成完整任务闭环。\n\n- 选择一个小项目，先写清楚输入、处理过程和输出。\n- 把代码拆成函数，保留必要注释。\n- 给项目写 README，说明用途、运行方式和结果。\n- 整理一篇项目复盘，记录遇到的报错和解决办法。\n\n适合的入门项目：\n\n- 文件夹批量整理工具。\n- 课程资料链接清单生成器。\n- Markdown 笔记标题检查脚本。\n- CSV 成绩统计与可视化脚本。\n- 简单命令行待办清单。\n- 网页公开信息抓取与保存脚本。\n\n### 学习建议\n\n#### 用项目倒逼语法\n\nPython 的语法点很多，但初学阶段最容易卡在“看完懂，自己写不出来”。建议先选一个小任务，再围绕任务补语法。例如想做 CSV 统计，就会自然遇到文件读取、循环、字典、函数、异常处理等内容。\n\n#### 先学会看报错\n\n不要只把报错当成失败。Python 的 traceback 通常会告诉你出错文件、行号和错误类型。每次遇到报错，都建议记录三件事：\n\n- 错误类型是什么，例如 `SyntaxError`、`NameError`、`TypeError`、`FileNotFoundError`。\n- 出错位置在哪一行。\n- 最后是通过修改变量、类型、路径还是缩进解决的。\n\n#### 保持代码规模可控\n\n初学阶段不要一上来写大项目。更稳妥的路线是：\n\n- 先写 20 行以内的小脚本。\n- 再写 50 行左右的数据处理脚本。\n- 再写 100-300 行、有函数拆分的小项目。\n- 最后再接触 Web、爬虫、自动化、数据分析或机器学习方向库。\n\n### 与后续课程的衔接\n\n| 后续方向 | Python 中最需要掌握的部分 | 原因 |\n|---|---|---|\n| NumPy / Pandas | 列表、字典、函数、文件读写 | 数据处理库的操作大量依赖这些基础概念 |\n| 机器学习 | 函数、模块、调试、数据结构 | 训练脚本需要清晰组织数据和模型流程 |\n| NLP | 字符串、文件处理、正则、字典统计 | 文本清洗、分词、词频统计都依赖这些能力 |\n| 推荐系统 | CSV / JSON、Pandas 前置基础、脚本能力 | 用户行为数据通常需要批量清洗和分析 |\n| CV | 文件路径、批量处理、第三方库调用 | 图像数据通常以文件夹和批量样本组织 |\n| 数据分析 | CSV、Excel 思维、Pandas 前置基础 | 分析工作需要读取、清洗和汇总数据 |\n\n### 练习清单\n\n- [ ] 安装 Python 并确认命令行可运行。\n- [ ] 完成变量、类型、输入输出练习。\n- [ ] 完成条件判断练习。\n- [ ] 完成循环练习。\n- [ ] 完成字符串、列表、字典练习。\n- [ ] 写一个词频统计脚本。\n- [ ] 写一个学生成绩统计脚本。\n- [ ] 学会读写 TXT、CSV、JSON 文件。\n- [ ] 用函数重构一个旧脚本。\n- [ ] 学会安装并导入第三方库。\n- [ ] 完成一个 100-300 行的小项目。\n- [ ] 写一篇 Python 项目复盘笔记。\n\n### 期末或速通建议\n\n如果目的是期末复习，可以优先抓住这些高频内容：\n\n- 基础语法：变量、类型转换、运算符、字符串格式化。\n- 流程控制：条件判断、循环、循环嵌套。\n- 数据结构：列表、字典、字符串切片和常用方法。\n- 函数：参数、返回值、局部变量和全局变量。\n- 文件：打开、读取、写入、关闭、编码。\n- 常见题型：排序、统计、查找、去重、字符串处理、文件读写。\n\n如果已经有编程基础，可以跳过过细的语法讲解，直接做项目。Python 实操性很强，项目会更快暴露薄弱点。\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| 聪明办法学 Python 第二版 | Datawhale 课程 | 系统入门主线 | [课程简介](https://datawhalechina.github.io/learn-python-the-smart-way-v2/) |\n| learn-python-the-smart-way-v2 | GitHub 仓库 | 查看课程源码、课件和资料 | [GitHub](https://github.com/datawhalechina/learn-python-the-smart-way-v2) |\n| Python 学习笔记 | Notion 笔记 | 辅助理解与查漏补缺 | [Notion](https://pickle-diamond-3e3.notion.site/Python-4b8be1ee494449938e9d9f8bf6ffce27) |\n| Python_learning | 个人仓库 | 期末速通与复习资料 | [GitHub](https://github.com/ChangLiu-weiyu/Python_learning) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| Python 官方教程 | 官方文档 | 概念准确，适合作为最终参考 | [The Python Tutorial](https://docs.python.org/3/tutorial/) |\n| Python 标准库文档 | 官方文档 | 查 `pathlib`、`csv`、`json`、`datetime` 等标准库 | [The Python Standard Library](https://docs.python.org/3/library/) |\n| Automate the Boring Stuff with Python | 免费英文书 | 适合用自动化小项目巩固语法 | [在线阅读](https://automatetheboringstuff.com/) |\n| Python Tutor | 可视化工具 | 适合观察变量、循环、函数调用过程 | [Python Tutor](https://pythontutor.com/) |\n| Real Python | 英文教程站 | 适合补充专题文章和工程习惯 | [Real Python](https://realpython.com/) |\n\n### 相关笔记\n\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "内容已写入。接下来我会做一次结构和渲染检查，重点看模板字段、标题层级、wikilink，以及每个表格前是否有空行。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Python]] 与学习笔记模板，确认现有内容和标准格式",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "制定扩充结构：摘要、正文模块、练习路线、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按模板改写并扩充 Python 笔记",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查 Obsidian Markdown 格式、wikilink、表格空行和文件状态",
+              "priority": "medium",
+              "status": "in_progress"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T06:10:12.999Z"
+    },
+    {
+      "id": "a33b26ac-9e5d-41e7-9842-ad9dcfed97cf",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_RdDtQWPePe1wAN2bfifu3CWk",
+          "title": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md' -Pattern '^# |^## |^### |\\[\\['",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_RdDtQWPePe1wAN2bfifu3CWk",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218767598,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md' -Pattern '^# |^## |^### |\\[\\['"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md' -Pattern '^# |^## |^### |\\[\\['"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:10:13.000Z"
+    },
+    {
+      "id": "245a3d4b-8d2c-420f-a2c2-78430e6a8ae1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_LIlr3H9tE6fvEVhSyI253tCx",
+          "title": "git status --short -- 'Python基础/Python.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_LIlr3H9tE6fvEVhSyI253tCx",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218767610,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git status --short -- 'Python基础/Python.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git status --short -- 'Python基础/Python.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:10:13.000Z"
+    },
+    {
+      "id": "4f0c55c6-6857-4408-aca5-d60ae6a24315",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_2crC50yslsUDrZVwrsZsJtaR",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md' -TotalCount 60",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_2crC50yslsUDrZVwrsZsJtaR",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218767639,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md' -TotalCount 60"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md' -TotalCount 60"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "初步检查通过：模板三段、一级标题和 wikilink 都在。文件在 git 中显示为未跟踪，说明它还没有被纳入版本控制；我再做一个表格空行检查。"
+        }
+      ],
+      "timestamp": "2026-07-28T06:10:13.000Z"
+    },
+    {
+      "id": "8f372918-bb8e-49cf-9fed-6f1cdb728846",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_M0caKoLra2C65nHyGCuxST8y",
+          "title": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_M0caKoLra2C65nHyGCuxST8y",
+            "turn_id": "019fa74f-95c5-73c2-a8f3-712b3c9feb80",
+            "started_at_ms": 1785218783135,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Python基础\\Python.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Python]] 与学习笔记模板，确认现有内容和标准格式",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "制定扩充结构：摘要、正文模块、练习路线、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按模板改写并扩充 Python 笔记",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查 Obsidian Markdown 格式、wikilink、表格空行和文件状态",
+              "priority": "medium",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "已按 [[学习笔记模板]] 扩充完成 [[Python]]：  \n[Python.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/Python基础/Python.md:1)\n\n我做了这些处理：补齐标准 frontmatter 和 `# Python` 标题；扩写 `摘要 / 正文 / 相关链接`；新增学习定位、知识地图、阶段路线、练习清单、期末速通建议、与后续 AI/数据课程的衔接；内部笔记都用了 `[[Note Name]]` wikilink。已检查表格前空行，Obsidian 应能正常渲染。\n\n补充资料已加入相关链接区，包括 Python 官方教程、标准库文档、Datawhale 课程、Automate the Boring Stuff、Python Tutor 和 Real Python。当前 git 状态显示该文件仍是未跟踪文件：`?? Python基础/Python.md`。"
+        }
+      ],
+      "timestamp": "2026-07-28T06:10:13.000Z"
+    },
+    {
+      "id": "8c1838a8-1be0-4a61-9fab-93b3e81e1e0f",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "请完善这份numpy的笔记，请按照笔记标准格式为我扩充写完这部分的内容，也可以附上一些你认为好的学习资料，请先计划后行动",
+          "autoMentionContext": {
+            "noteName": "Numpy",
+            "notePath": "Numpy基础/Numpy.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:42:22.938Z"
+    },
+    {
+      "id": "bc6a28db-caf3-42cd-8da3-da48e8c4a3af",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Planning before execution****Planning comprehensive NumPy note**"
+        },
+        {
+          "type": "text",
+          "text": "计划如下：先读取 [[Numpy]] 和 [[学习笔记模板]]，确认当前内容与标准格式；再按 `摘要 / 正文 / 相关链接` 扩展为完整学习笔记；最后检查 Obsidian 表格空行、wikilink 和 git 状态。我现在读取目标笔记和模板；同时会看一下同目录情况，避免误改其他文件。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Numpy]] 与学习笔记模板，确认当前内容和格式差距",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "设计扩充结构：学习定位、知识地图、路线、练习、资料链接",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "按标准格式改写并扩充 Numpy 笔记",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "检查 Markdown 渲染规则、wikilink 和文件状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T06:42:33.390Z"
+    },
+    {
+      "id": "77a8ba8c-26d4-4689-9fa6-253de8864ec4",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_J6jVZVy7FggnpEagOqisl56V",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_J6jVZVy7FggnpEagOqisl56V",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "started_at_ms": 1785220967002,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:42:47.059Z"
+    },
+    {
+      "id": "ea646dcb-148e-4a95-b2d6-7ef149168d50",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_oiaqufKOsgJCYAUrEKLsMb5f",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础' -Force",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_oiaqufKOsgJCYAUrEKLsMb5f",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "started_at_ms": 1785220967011,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础' -Force"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础' -Force"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:42:47.059Z"
+    },
+    {
+      "id": "fb06e16b-d478-40d4-9375-e4b17999e1e1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_psFnmWvpkSw4f4xndiK3U3bb",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_psFnmWvpkSw4f4xndiK3U3bb",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "started_at_ms": 1785220967030,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "当前 [[Numpy]] 只有模板骨架和三个链接，旁边有一个 `life_game.py`，可以作为 NumPy 实践项目线索。我会把笔记扩展为“入门到能用 NumPy 写向量化计算”的路线，并把生命游戏作为推荐练习之一。扩充结构确定为：摘要说明 NumPy 在 AI/数据路线中的定位；正文覆盖 ndarray、dtype、索引切片、广播、向量化、统计与线性代数、随机数、文件读写、性能思维和项目练习；相关链接保留原资料并补充官方文档、NumPy quickstart、SciPy Lecture Notes 等。接下来写入文件。现在改写 [[Numpy]]。我会保留你已有的 Datawhale、From Python to NumPy 和 B 站链接，并补上更系统的学习路线与练习清单。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Numpy]] 与学习笔记模板，确认当前内容和格式差距",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "设计扩充结构：学习定位、知识地图、路线、练习、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 Numpy 笔记",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "检查 Markdown 渲染规则、wikilink 和文件状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T06:42:47.059Z"
+    },
+    {
+      "id": "f43d9670-e062-4ff3-9d47-22ed2f51df8e",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_UYnq5FSnt0R4jIsoCQgS1fZw",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md",
+              "newText": "---\ntitle: \"Numpy\"\ndate: \"2026-07-28\"\ntags:\n  - Datawhale\n  - Numpy\n  - Python\n  - 数据处理\n  - AI基础\nstatus: draft\n---\n\n# Numpy\n\n## 摘要\n\nNumpy 是 Python 科学计算和数据处理的基础库。它提供了高效的多维数组 `ndarray`，并围绕数组计算、广播机制、向量化操作、线性代数、随机数和统计函数构建了一套数值计算工具。\n\n在 [[学习路线-清洗版]] 中，Numpy 属于通用基础能力。它是 Pandas、Scikit-learn、PyTorch、TensorFlow、OpenCV 等库的重要前置知识。学好 Numpy 的关键不是记住所有 API，而是理解“数组思维”：把一组数据看成整体，用向量化计算替代大量手写循环。\n\n本笔记适合在完成 [[Python]] 基础后学习。目标是能读懂常见数组代码，能独立完成数组创建、索引切片、统计聚合、广播运算和简单矩阵计算，并能用 Numpy 完成一个小型数据或模拟项目。\n\n## 正文\n\n### 学习定位\n\nNumpy 解决的是 Python 原生列表在数值计算中的两个问题：速度不够快，表达不够直接。原生 Python 更适合通用逻辑，而 Numpy 更适合批量数值计算、矩阵运算和结构化数据处理。\n\n这一阶段的最低完成标准：\n\n- 能创建一维、二维和多维数组。\n- 能理解 `shape`、`ndim`、`dtype`、`size` 的含义。\n- 能熟练使用索引、切片、布尔索引和花式索引。\n- 能理解广播机制，并判断两个数组能否一起运算。\n- 能使用向量化操作替代常见循环。\n- 能进行基础统计、排序、聚合和矩阵计算。\n- 能使用随机数生成模拟数据。\n- 能把 Numpy 和后续的 Pandas、机器学习、图像处理联系起来。\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见练习 |\n|---|---|---|---|\n| 数组基础 | `array`、`arange`、`linspace`、`zeros`、`ones`、`empty` | 能创建不同形状的数组 | 创建向量、矩阵、网格数据 |\n| 数组属性 | `shape`、`ndim`、`dtype`、`size`、`itemsize` | 能判断数组结构和数据类型 | 查看二维成绩表信息 |\n| 数据类型 | 整数、浮点数、布尔值、类型转换 | 理解 `dtype` 对内存和计算的影响 | 将字符串数字转为浮点数 |\n| 索引切片 | 基础索引、切片、多维索引、视图与拷贝 | 能提取数组局部数据 | 提取矩阵行、列、子矩阵 |\n| 布尔索引 | 条件筛选、掩码、`where` | 能按条件过滤数据 | 筛选高于均值的数据 |\n| 花式索引 | 整数数组索引、指定行列选择 | 能按位置批量选择数据 | 提取指定样本 |\n| 广播机制 | 维度对齐、标量广播、向量广播 | 能写出简洁数组运算 | 每列标准化、批量加偏置 |\n| 向量化 | 通用函数、逐元素计算、避免 Python 循环 | 能提升计算表达力和速度 | 向量化实现距离计算 |\n| 统计聚合 | `sum`、`mean`、`std`、`min`、`max`、`argmax` | 能按轴统计数据 | 计算每门课平均分 |\n| 形状变换 | `reshape`、`ravel`、`transpose`、`concatenate` | 能调整数组结构 | 展平图片、拼接样本 |\n| 线性代数 | 矩阵乘法、点积、范数、求逆、特征值 | 理解机器学习中的矩阵运算基础 | 计算向量距离、矩阵乘法 |\n| 随机数 | `default_rng`、随机采样、正态分布、打乱 | 能生成实验数据 | 模拟抛硬币、随机游走 |\n| 文件读写 | `loadtxt`、`savetxt`、`save`、`load` | 能保存和读取数组 | 保存中间计算结果 |\n\n### 推荐学习顺序\n\n#### 第一阶段：理解 ndarray\n\n目标是从 Python 列表切换到 Numpy 数组思维。\n\n- 学习 `np.array()`、`np.arange()`、`np.linspace()`。\n- 理解一维数组、二维数组和多维数组。\n- 查看 `shape`、`ndim`、`dtype`、`size`。\n- 比较 Python list 和 Numpy array 的区别。\n- 理解同一个数组通常只保存一种数据类型。\n\n阶段成果：\n\n- 能创建向量、矩阵和三维数组。\n- 能解释 `shape=(3, 4)` 表示什么。\n- 能说明为什么 `[1, 2, 3] * 2` 和 `np.array([1, 2, 3]) * 2` 的结果不同。\n\n#### 第二阶段：掌握索引和切片\n\n目标是能从数组中准确取出需要的数据。\n\n- 学习一维切片：`arr[start:stop:step]`。\n- 学习二维索引：`arr[row, col]`。\n- 学习提取某一行、某一列和子矩阵。\n- 理解切片通常返回视图，修改视图可能影响原数组。\n- 学习布尔索引和条件筛选。\n\n阶段成果：\n\n- 能从二维成绩表中提取某个学生、某门课、某个分数区间。\n- 能筛选出大于平均值的数据。\n- 能解释视图和拷贝的区别。\n\n#### 第三阶段：掌握广播和向量化\n\n目标是减少手写循环，用数组整体计算。\n\n- 学习数组和标量的运算。\n- 学习相同形状数组的逐元素运算。\n- 学习二维数组和一维数组之间的广播。\n- 学会按行或按列做标准化。\n- 使用 `np.where()` 表达条件替换。\n\n阶段成果：\n\n- 能对每列数据减去均值、除以标准差。\n- 能用向量化方式计算两个向量之间的欧氏距离。\n- 能判断常见数组形状是否可以广播。\n\n#### 第四阶段：统计、聚合和形状变换\n\n目标是能处理真实数据中的汇总分析问题。\n\n- 学习 `axis=0` 和 `axis=1` 的区别。\n- 学习求和、均值、标准差、最大最小值、排序和排名。\n- 学习 `reshape()`、`transpose()`、`concatenate()`、`stack()`。\n- 学习缺失值和异常值的基础处理，例如 `np.nan`、`np.isnan()`、`np.nanmean()`。\n\n阶段成果：\n\n- 能计算每行、每列的统计指标。\n- 能把一维数组 reshape 为二维表。\n- 能处理包含 `nan` 的基础数据。\n\n#### 第五阶段：连接机器学习和图像处理\n\n目标是把 Numpy 用到后续 AI 学习场景中。\n\n- 理解向量、矩阵、张量和样本批次。\n- 学习矩阵乘法 `@` 和 `np.matmul()`。\n- 学习范数、点积、距离计算。\n- 使用随机数生成模拟数据。\n- 把图片理解为形状为 `(height, width, channels)` 的数组。\n\n阶段成果：\n\n- 能写一个简单线性模型的预测计算。\n- 能生成随机样本并计算统计结果。\n- 能理解图像数组的 shape 含义。\n\n### 核心概念说明\n\n#### `axis` 的理解\n\n`axis` 是 Numpy 初学者最容易混淆的概念。可以先用二维数组理解：\n\n- `axis=0`：沿着行方向压缩，结果通常是“每一列”的统计值。\n- `axis=1`：沿着列方向压缩，结果通常是“每一行”的统计值。\n\n例如一个形状为 `(3, 4)` 的成绩表，3 表示学生，4 表示科目：\n\n- `arr.mean(axis=0)` 得到每门课的平均分。\n- `arr.mean(axis=1)` 得到每个学生的平均分。\n\n#### 广播机制\n\n广播机制允许不同形状的数组一起运算。判断原则可以简化为：从最后一个维度向前对齐，每个维度要么相等，要么其中一个是 1。\n\n常见可广播例子：\n\n- `(3, 4)` 和 `(4,)`：可以把一维数组广播到每一行。\n- `(3, 4)` 和 `(3, 1)`：可以把每行对应的值广播到该行所有列。\n- `(5, 1)` 和 `(1, 4)`：可以广播成 `(5, 4)`。\n\n常见不可广播例子：\n\n- `(3, 4)` 和 `(3,)`：最后一维 4 和 3 不相等，也没有 1，因此不能直接广播。\n\n#### 视图和拷贝\n\nNumpy 为了效率，经常不会复制数据，而是返回原数组的一种“视图”。切片通常返回视图，花式索引和布尔索引通常返回拷贝。初学阶段要特别注意：修改切片得到的数组，可能会影响原数组。\n\n建议习惯：如果你明确不想影响原数组，就使用 `.copy()`。\n\n### 常用代码片段\n\n创建数组：\n\n```python\nimport numpy as np\n\na = np.array([1, 2, 3])\nb = np.arange(0, 10, 2)\nc = np.linspace(0, 1, 5)\nd = np.zeros((3, 4))\ne = np.ones((2, 3))\n```\n\n查看数组信息：\n\n```python\narr = np.array([[1, 2, 3], [4, 5, 6]])\n\nprint(arr.shape)\nprint(arr.ndim)\nprint(arr.dtype)\nprint(arr.size)\n```\n\n索引与切片：\n\n```python\narr = np.arange(12).reshape(3, 4)\n\nfirst_row = arr[0, :]\nsecond_col = arr[:, 1]\nsub = arr[:2, 1:3]\nmask = arr > arr.mean()\nlarge_values = arr[mask]\n```\n\n按列标准化：\n\n```python\nx = np.array([[80, 90, 70], [85, 88, 92], [78, 95, 86]])\n\nmean = x.mean(axis=0)\nstd = x.std(axis=0)\nx_norm = (x - mean) / std\n```\n\n随机数生成：\n\n```python\nrng = np.random.default_rng(seed=42)\n\nsamples = rng.normal(loc=0, scale=1, size=(100, 3))\nindices = rng.choice(100, size=10, replace=False)\n```\n\n### 练习清单\n\n- [ ] 创建一维、二维和三维数组，并查看 `shape`、`ndim`、`dtype`。\n- [ ] 用 `arange` 和 `reshape` 创建一个 5x5 矩阵。\n- [ ] 提取矩阵的第一行、最后一列和中心 3x3 子矩阵。\n- [ ] 用布尔索引筛选出数组中大于均值的元素。\n- [ ] 对二维数组分别计算每行均值和每列均值。\n- [ ] 对每一列做标准化处理。\n- [ ] 用 `np.where()` 把低于阈值的数据替换为 0。\n- [ ] 用随机数模拟 1000 次掷骰子，并统计每个点数出现次数。\n- [ ] 用向量化方式计算两个向量之间的欧氏距离。\n- [ ] 用矩阵乘法实现一个简单线性模型预测。\n- [ ] 读取一个 CSV 文件，计算每列均值并保存结果。\n- [ ] 阅读并运行同目录下的 `life_game.py`，理解其中的数组邻域计算。\n\n### 项目建议\n\n#### 生命游戏模拟\n\n同目录下已有 `life_game.py`，可以作为 Numpy 项目练习。重点关注这些问题：\n\n- 网格如何用二维数组表示。\n- 每个细胞的邻居数量如何计算。\n- 如何用布尔条件批量更新细胞状态。\n- 哪些地方可以用向量化替代循环。\n\n#### 成绩统计器\n\n用二维数组表示学生成绩，完成以下功能：\n\n- 计算每个学生平均分。\n- 计算每门课程平均分。\n- 找出每门课最高分和最低分。\n- 对每个学生进行总分排名。\n- 筛选出需要补强的科目。\n\n#### 图片数组实验\n\n如果后续想学 CV，可以提前理解图片和数组的关系：\n\n- 读取图片并查看数组形状。\n- 将图片转为灰度。\n- 调整亮度和对比度。\n- 裁剪局部区域。\n- 理解 RGB 三个通道的含义。\n\n### 常见误区\n\n- 把 Numpy 当成“更复杂的列表”：Numpy 的核心是数组整体计算，不是把 list 操作换个名字。\n- 忽略 `dtype`：整数数组和浮点数组在除法、缺失值、内存占用上可能表现不同。\n- 混淆 `axis=0` 和 `axis=1`：建议每次都结合数组形状理解，不要死记。\n- 不区分视图和拷贝：切片后修改数据时要特别小心。\n- 过早追求高级技巧：先把创建数组、索引切片、广播、统计聚合练熟，比记住冷门 API 更重要。\n\n### 与后续课程的衔接\n\n| 后续方向 | Numpy 中最需要掌握的部分 | 原因 |\n|---|---|---|\n| Pandas | 数组、布尔索引、缺失值、统计聚合 | Pandas 的 Series 和 DataFrame 底层思维与数组高度相关 |\n| 机器学习 | 矩阵乘法、向量化、随机数、统计函数 | 特征矩阵、标签向量、模型参数都依赖数组表达 |\n| NLP | 向量、矩阵、距离计算、批量运算 | 词向量、文本特征和相似度计算需要这些基础 |\n| 推荐系统 | 稀疏行为矩阵、向量相似度、排序 | 用户和物品特征常以矩阵或向量形式处理 |\n| CV | 多维数组、切片、广播、图像 shape | 图片本质上是高维数组 |\n| 深度学习 | 张量、广播、矩阵乘法、批量计算 | 深度学习框架中的 Tensor 思维来自数组计算 |\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| 巨硬的 Numpy | Datawhale 课程 | 系统入门主线 | [GitHub](https://github.com/datawhalechina/powerful-numpy) |\n| From Python to Numpy | 进阶教程 | 理解如何从 Python 循环转向向量化思维 | [在线阅读](https://www.labri.fr/perso/nrougier/from-python-to-numpy/) |\n| 一个 10 分钟的 Numpy 入门教程 | 视频教程 | 快速建立直观印象 | [Bilibili](https://www.bilibili.com/video/BV1Wy4y1h7ii/) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| NumPy 官方文档 | 官方文档 | API 查询和权威说明 | [NumPy Documentation](https://numpy.org/doc/stable/) |\n| NumPy Quickstart | 官方入门 | 适合快速过一遍核心概念 | [Quickstart Tutorial](https://numpy.org/doc/stable/user/quickstart.html) |\n| NumPy for MATLAB users | 官方迁移指南 | 适合有矩阵计算基础的人 | [NumPy for MATLAB users](https://numpy.org/doc/stable/user/numpy-for-matlab-users.html) |\n| SciPy Lecture Notes - NumPy | 教程 | 内容清晰，适合作为补充练习 | [Advanced NumPy](https://scipy-lectures.org/advanced/advanced_numpy/) |\n| Python Data Science Handbook - NumPy | 免费书籍章节 | 适合衔接数据科学和 Pandas | [Computation on NumPy Arrays](https://jakevdp.github.io/PythonDataScienceHandbook/02.00-introduction-to-numpy.html) |\n\n### 相关笔记\n\n- [[Python]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_UYnq5FSnt0R4jIsoCQgS1fZw",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md": {
+                "type": "add",
+                "content": "---\ntitle: \"Numpy\"\ndate: \"2026-07-28\"\ntags:\n  - Datawhale\n  - Numpy\n  - Python\n  - 数据处理\n  - AI基础\nstatus: draft\n---\n\n# Numpy\n\n## 摘要\n\nNumpy 是 Python 科学计算和数据处理的基础库。它提供了高效的多维数组 `ndarray`，并围绕数组计算、广播机制、向量化操作、线性代数、随机数和统计函数构建了一套数值计算工具。\n\n在 [[学习路线-清洗版]] 中，Numpy 属于通用基础能力。它是 Pandas、Scikit-learn、PyTorch、TensorFlow、OpenCV 等库的重要前置知识。学好 Numpy 的关键不是记住所有 API，而是理解“数组思维”：把一组数据看成整体，用向量化计算替代大量手写循环。\n\n本笔记适合在完成 [[Python]] 基础后学习。目标是能读懂常见数组代码，能独立完成数组创建、索引切片、统计聚合、广播运算和简单矩阵计算，并能用 Numpy 完成一个小型数据或模拟项目。\n\n## 正文\n\n### 学习定位\n\nNumpy 解决的是 Python 原生列表在数值计算中的两个问题：速度不够快，表达不够直接。原生 Python 更适合通用逻辑，而 Numpy 更适合批量数值计算、矩阵运算和结构化数据处理。\n\n这一阶段的最低完成标准：\n\n- 能创建一维、二维和多维数组。\n- 能理解 `shape`、`ndim`、`dtype`、`size` 的含义。\n- 能熟练使用索引、切片、布尔索引和花式索引。\n- 能理解广播机制，并判断两个数组能否一起运算。\n- 能使用向量化操作替代常见循环。\n- 能进行基础统计、排序、聚合和矩阵计算。\n- 能使用随机数生成模拟数据。\n- 能把 Numpy 和后续的 Pandas、机器学习、图像处理联系起来。\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见练习 |\n|---|---|---|---|\n| 数组基础 | `array`、`arange`、`linspace`、`zeros`、`ones`、`empty` | 能创建不同形状的数组 | 创建向量、矩阵、网格数据 |\n| 数组属性 | `shape`、`ndim`、`dtype`、`size`、`itemsize` | 能判断数组结构和数据类型 | 查看二维成绩表信息 |\n| 数据类型 | 整数、浮点数、布尔值、类型转换 | 理解 `dtype` 对内存和计算的影响 | 将字符串数字转为浮点数 |\n| 索引切片 | 基础索引、切片、多维索引、视图与拷贝 | 能提取数组局部数据 | 提取矩阵行、列、子矩阵 |\n| 布尔索引 | 条件筛选、掩码、`where` | 能按条件过滤数据 | 筛选高于均值的数据 |\n| 花式索引 | 整数数组索引、指定行列选择 | 能按位置批量选择数据 | 提取指定样本 |\n| 广播机制 | 维度对齐、标量广播、向量广播 | 能写出简洁数组运算 | 每列标准化、批量加偏置 |\n| 向量化 | 通用函数、逐元素计算、避免 Python 循环 | 能提升计算表达力和速度 | 向量化实现距离计算 |\n| 统计聚合 | `sum`、`mean`、`std`、`min`、`max`、`argmax` | 能按轴统计数据 | 计算每门课平均分 |\n| 形状变换 | `reshape`、`ravel`、`transpose`、`concatenate` | 能调整数组结构 | 展平图片、拼接样本 |\n| 线性代数 | 矩阵乘法、点积、范数、求逆、特征值 | 理解机器学习中的矩阵运算基础 | 计算向量距离、矩阵乘法 |\n| 随机数 | `default_rng`、随机采样、正态分布、打乱 | 能生成实验数据 | 模拟抛硬币、随机游走 |\n| 文件读写 | `loadtxt`、`savetxt`、`save`、`load` | 能保存和读取数组 | 保存中间计算结果 |\n\n### 推荐学习顺序\n\n#### 第一阶段：理解 ndarray\n\n目标是从 Python 列表切换到 Numpy 数组思维。\n\n- 学习 `np.array()`、`np.arange()`、`np.linspace()`。\n- 理解一维数组、二维数组和多维数组。\n- 查看 `shape`、`ndim`、`dtype`、`size`。\n- 比较 Python list 和 Numpy array 的区别。\n- 理解同一个数组通常只保存一种数据类型。\n\n阶段成果：\n\n- 能创建向量、矩阵和三维数组。\n- 能解释 `shape=(3, 4)` 表示什么。\n- 能说明为什么 `[1, 2, 3] * 2` 和 `np.array([1, 2, 3]) * 2` 的结果不同。\n\n#### 第二阶段：掌握索引和切片\n\n目标是能从数组中准确取出需要的数据。\n\n- 学习一维切片：`arr[start:stop:step]`。\n- 学习二维索引：`arr[row, col]`。\n- 学习提取某一行、某一列和子矩阵。\n- 理解切片通常返回视图，修改视图可能影响原数组。\n- 学习布尔索引和条件筛选。\n\n阶段成果：\n\n- 能从二维成绩表中提取某个学生、某门课、某个分数区间。\n- 能筛选出大于平均值的数据。\n- 能解释视图和拷贝的区别。\n\n#### 第三阶段：掌握广播和向量化\n\n目标是减少手写循环，用数组整体计算。\n\n- 学习数组和标量的运算。\n- 学习相同形状数组的逐元素运算。\n- 学习二维数组和一维数组之间的广播。\n- 学会按行或按列做标准化。\n- 使用 `np.where()` 表达条件替换。\n\n阶段成果：\n\n- 能对每列数据减去均值、除以标准差。\n- 能用向量化方式计算两个向量之间的欧氏距离。\n- 能判断常见数组形状是否可以广播。\n\n#### 第四阶段：统计、聚合和形状变换\n\n目标是能处理真实数据中的汇总分析问题。\n\n- 学习 `axis=0` 和 `axis=1` 的区别。\n- 学习求和、均值、标准差、最大最小值、排序和排名。\n- 学习 `reshape()`、`transpose()`、`concatenate()`、`stack()`。\n- 学习缺失值和异常值的基础处理，例如 `np.nan`、`np.isnan()`、`np.nanmean()`。\n\n阶段成果：\n\n- 能计算每行、每列的统计指标。\n- 能把一维数组 reshape 为二维表。\n- 能处理包含 `nan` 的基础数据。\n\n#### 第五阶段：连接机器学习和图像处理\n\n目标是把 Numpy 用到后续 AI 学习场景中。\n\n- 理解向量、矩阵、张量和样本批次。\n- 学习矩阵乘法 `@` 和 `np.matmul()`。\n- 学习范数、点积、距离计算。\n- 使用随机数生成模拟数据。\n- 把图片理解为形状为 `(height, width, channels)` 的数组。\n\n阶段成果：\n\n- 能写一个简单线性模型的预测计算。\n- 能生成随机样本并计算统计结果。\n- 能理解图像数组的 shape 含义。\n\n### 核心概念说明\n\n#### `axis` 的理解\n\n`axis` 是 Numpy 初学者最容易混淆的概念。可以先用二维数组理解：\n\n- `axis=0`：沿着行方向压缩，结果通常是“每一列”的统计值。\n- `axis=1`：沿着列方向压缩，结果通常是“每一行”的统计值。\n\n例如一个形状为 `(3, 4)` 的成绩表，3 表示学生，4 表示科目：\n\n- `arr.mean(axis=0)` 得到每门课的平均分。\n- `arr.mean(axis=1)` 得到每个学生的平均分。\n\n#### 广播机制\n\n广播机制允许不同形状的数组一起运算。判断原则可以简化为：从最后一个维度向前对齐，每个维度要么相等，要么其中一个是 1。\n\n常见可广播例子：\n\n- `(3, 4)` 和 `(4,)`：可以把一维数组广播到每一行。\n- `(3, 4)` 和 `(3, 1)`：可以把每行对应的值广播到该行所有列。\n- `(5, 1)` 和 `(1, 4)`：可以广播成 `(5, 4)`。\n\n常见不可广播例子：\n\n- `(3, 4)` 和 `(3,)`：最后一维 4 和 3 不相等，也没有 1，因此不能直接广播。\n\n#### 视图和拷贝\n\nNumpy 为了效率，经常不会复制数据，而是返回原数组的一种“视图”。切片通常返回视图，花式索引和布尔索引通常返回拷贝。初学阶段要特别注意：修改切片得到的数组，可能会影响原数组。\n\n建议习惯：如果你明确不想影响原数组，就使用 `.copy()`。\n\n### 常用代码片段\n\n创建数组：\n\n```python\nimport numpy as np\n\na = np.array([1, 2, 3])\nb = np.arange(0, 10, 2)\nc = np.linspace(0, 1, 5)\nd = np.zeros((3, 4))\ne = np.ones((2, 3))\n```\n\n查看数组信息：\n\n```python\narr = np.array([[1, 2, 3], [4, 5, 6]])\n\nprint(arr.shape)\nprint(arr.ndim)\nprint(arr.dtype)\nprint(arr.size)\n```\n\n索引与切片：\n\n```python\narr = np.arange(12).reshape(3, 4)\n\nfirst_row = arr[0, :]\nsecond_col = arr[:, 1]\nsub = arr[:2, 1:3]\nmask = arr > arr.mean()\nlarge_values = arr[mask]\n```\n\n按列标准化：\n\n```python\nx = np.array([[80, 90, 70], [85, 88, 92], [78, 95, 86]])\n\nmean = x.mean(axis=0)\nstd = x.std(axis=0)\nx_norm = (x - mean) / std\n```\n\n随机数生成：\n\n```python\nrng = np.random.default_rng(seed=42)\n\nsamples = rng.normal(loc=0, scale=1, size=(100, 3))\nindices = rng.choice(100, size=10, replace=False)\n```\n\n### 练习清单\n\n- [ ] 创建一维、二维和三维数组，并查看 `shape`、`ndim`、`dtype`。\n- [ ] 用 `arange` 和 `reshape` 创建一个 5x5 矩阵。\n- [ ] 提取矩阵的第一行、最后一列和中心 3x3 子矩阵。\n- [ ] 用布尔索引筛选出数组中大于均值的元素。\n- [ ] 对二维数组分别计算每行均值和每列均值。\n- [ ] 对每一列做标准化处理。\n- [ ] 用 `np.where()` 把低于阈值的数据替换为 0。\n- [ ] 用随机数模拟 1000 次掷骰子，并统计每个点数出现次数。\n- [ ] 用向量化方式计算两个向量之间的欧氏距离。\n- [ ] 用矩阵乘法实现一个简单线性模型预测。\n- [ ] 读取一个 CSV 文件，计算每列均值并保存结果。\n- [ ] 阅读并运行同目录下的 `life_game.py`，理解其中的数组邻域计算。\n\n### 项目建议\n\n#### 生命游戏模拟\n\n同目录下已有 `life_game.py`，可以作为 Numpy 项目练习。重点关注这些问题：\n\n- 网格如何用二维数组表示。\n- 每个细胞的邻居数量如何计算。\n- 如何用布尔条件批量更新细胞状态。\n- 哪些地方可以用向量化替代循环。\n\n#### 成绩统计器\n\n用二维数组表示学生成绩，完成以下功能：\n\n- 计算每个学生平均分。\n- 计算每门课程平均分。\n- 找出每门课最高分和最低分。\n- 对每个学生进行总分排名。\n- 筛选出需要补强的科目。\n\n#### 图片数组实验\n\n如果后续想学 CV，可以提前理解图片和数组的关系：\n\n- 读取图片并查看数组形状。\n- 将图片转为灰度。\n- 调整亮度和对比度。\n- 裁剪局部区域。\n- 理解 RGB 三个通道的含义。\n\n### 常见误区\n\n- 把 Numpy 当成“更复杂的列表”：Numpy 的核心是数组整体计算，不是把 list 操作换个名字。\n- 忽略 `dtype`：整数数组和浮点数组在除法、缺失值、内存占用上可能表现不同。\n- 混淆 `axis=0` 和 `axis=1`：建议每次都结合数组形状理解，不要死记。\n- 不区分视图和拷贝：切片后修改数据时要特别小心。\n- 过早追求高级技巧：先把创建数组、索引切片、广播、统计聚合练熟，比记住冷门 API 更重要。\n\n### 与后续课程的衔接\n\n| 后续方向 | Numpy 中最需要掌握的部分 | 原因 |\n|---|---|---|\n| Pandas | 数组、布尔索引、缺失值、统计聚合 | Pandas 的 Series 和 DataFrame 底层思维与数组高度相关 |\n| 机器学习 | 矩阵乘法、向量化、随机数、统计函数 | 特征矩阵、标签向量、模型参数都依赖数组表达 |\n| NLP | 向量、矩阵、距离计算、批量运算 | 词向量、文本特征和相似度计算需要这些基础 |\n| 推荐系统 | 稀疏行为矩阵、向量相似度、排序 | 用户和物品特征常以矩阵或向量形式处理 |\n| CV | 多维数组、切片、广播、图像 shape | 图片本质上是高维数组 |\n| 深度学习 | 张量、广播、矩阵乘法、批量计算 | 深度学习框架中的 Tensor 思维来自数组计算 |\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| 巨硬的 Numpy | Datawhale 课程 | 系统入门主线 | [GitHub](https://github.com/datawhalechina/powerful-numpy) |\n| From Python to Numpy | 进阶教程 | 理解如何从 Python 循环转向向量化思维 | [在线阅读](https://www.labri.fr/perso/nrougier/from-python-to-numpy/) |\n| 一个 10 分钟的 Numpy 入门教程 | 视频教程 | 快速建立直观印象 | [Bilibili](https://www.bilibili.com/video/BV1Wy4y1h7ii/) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| NumPy 官方文档 | 官方文档 | API 查询和权威说明 | [NumPy Documentation](https://numpy.org/doc/stable/) |\n| NumPy Quickstart | 官方入门 | 适合快速过一遍核心概念 | [Quickstart Tutorial](https://numpy.org/doc/stable/user/quickstart.html) |\n| NumPy for MATLAB users | 官方迁移指南 | 适合有矩阵计算基础的人 | [NumPy for MATLAB users](https://numpy.org/doc/stable/user/numpy-for-matlab-users.html) |\n| SciPy Lecture Notes - NumPy | 教程 | 内容清晰，适合作为补充练习 | [Advanced NumPy](https://scipy-lectures.org/advanced/advanced_numpy/) |\n| Python Data Science Handbook - NumPy | 免费书籍章节 | 适合衔接数据科学和 Pandas | [Computation on NumPy Arrays](https://jakevdp.github.io/PythonDataScienceHandbook/02.00-introduction-to-numpy.html) |\n\n### 相关笔记\n\n- [[Python]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "文件已写入。我会检查标题结构、wikilink、表格空行，并确认 git 里只有目标笔记发生变化。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Numpy]] 与学习笔记模板，确认当前内容和格式差距",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "设计扩充结构：学习定位、知识地图、路线、练习、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 Numpy 笔记",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查 Markdown 渲染规则、wikilink 和文件状态",
+              "priority": "medium",
+              "status": "in_progress"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T06:45:49.223Z"
+    },
+    {
+      "id": "7da513e3-b9b5-476e-940b-caccd9529018",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_2O6iF4ryIU9nqQQjAgM6KE5K",
+          "title": "git status --short -- 'Numpy基础/Numpy.md' 'Numpy基础/life_game.py'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_2O6iF4ryIU9nqQQjAgM6KE5K",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "started_at_ms": 1785221091881,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git status --short -- 'Numpy基础/Numpy.md' 'Numpy基础/life_game.py'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git status --short -- 'Numpy基础/Numpy.md' 'Numpy基础/life_game.py'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:45:49.223Z"
+    },
+    {
+      "id": "f4029b3d-9e68-4652-aec3-eb17a7d4dc8b",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_SxiY3V4BwUmjVZPO1NBtszeZ",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md' -TotalCount 50",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_SxiY3V4BwUmjVZPO1NBtszeZ",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "started_at_ms": 1785221091884,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md' -TotalCount 50"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md' -TotalCount 50"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T06:45:49.223Z"
+    },
+    {
+      "id": "429b1d82-7208-4dee-8fb0-1054d6a3d186",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_mz2bwSUHXcpUM5MAgPhQpETg",
+          "title": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md' -Pattern '^# |^## |^### |\\[\\['",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_mz2bwSUHXcpUM5MAgPhQpETg",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "started_at_ms": 1785221091911,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md' -Pattern '^# |^## |^### |\\[\\['"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md' -Pattern '^# |^## |^### |\\[\\['"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Checking table formatting and filename cases****Verifying blank lines in tables**"
+        },
+        {
+          "type": "text",
+          "text": "结构检查正常；`Select-String` 也匹配到了代码块里的 `[[1, 2, 3]...]` 数组字面量，这不是笔记链接问题，因为它在 fenced code block 内。最后我会检查表格空行。"
+        }
+      ],
+      "timestamp": "2026-07-28T06:45:49.223Z"
+    },
+    {
+      "id": "ca3e4d7b-b317-42ca-a9db-8e2a3be42400",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_HDdDcGejjPE0ieuCSlgiwx51",
+          "title": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_HDdDcGejjPE0ieuCSlgiwx51",
+            "turn_id": "019fa775-cc8b-7960-a86c-fe00e7405dc7",
+            "started_at_ms": 1785221110836,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Numpy基础\\Numpy.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Numpy]] 与学习笔记模板，确认当前内容和格式差距",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "设计扩充结构：学习定位、知识地图、路线、练习、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 Numpy 笔记",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查 Markdown 渲染规则、wikilink 和文件状态",
+              "priority": "medium",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "已按 [[学习笔记模板]] 完善 [[Numpy]]：  \n[Numpy.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/Numpy基础/Numpy.md:1)\n\n已扩充为完整学习笔记，包含：Numpy 学习定位、知识地图、阶段学习路线、核心概念说明、常用代码片段、练习清单、项目建议、常见误区、与后续课程的衔接，以及相关学习资料。你原来的 Datawhale、From Python to Numpy、B 站教程链接都保留了，并补充了 NumPy 官方文档、Quickstart、SciPy Lecture Notes、Python Data Science Handbook 等资料。\n\n检查结果：模板结构正常，内部笔记使用了 `[[Python]]`、`[[学习路线-清洗版]]` 等 wikilink；表格前均有空行，Obsidian 可以正常渲染。git 当前显示 `Numpy基础/Numpy.md` 和同目录的 `life_game.py` 都是未跟踪文件。"
+        }
+      ],
+      "timestamp": "2026-07-28T06:45:49.223Z"
+    },
+    {
+      "id": "b9b7deea-0984-4a59-bc20-0889c2c7d0f0",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "请完善这份Pandas的笔记，请按照笔记标准格式为我扩充写完这部分的内容，也可以附上一些你认为好的学习资料，请先计划后行动",
+          "autoMentionContext": {
+            "noteName": "Pandas",
+            "notePath": "Pandas基础/Pandas.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:32:21.503Z"
+    },
+    {
+      "id": "35280ca2-50a3-4645-9318-4f2b8417ed20",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Planning file inspection and editing****Preparing detailed Pandas.md edits**"
+        },
+        {
+          "type": "text",
+          "text": "我会先读取 [[Pandas]] 当前内容和标准模板，再确认同目录是否有配套材料；随后给出扩充结构并直接写入，最后做 Obsidian Markdown 检查。现在读取文件内容；我会只碰 [[Pandas]] 这一个目标笔记。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Pandas]]、学习笔记模板和同目录文件，确认现有内容",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "规划扩充结构：定位、知识地图、学习路线、练习项目、资料链接",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "按标准格式改写并扩充 Pandas 笔记",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T07:32:37.223Z"
+    },
+    {
+      "id": "1f8fa805-792e-4be9-9317-44a615231133",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_kMllvmUUIZZqbfQmWeNJN2mQ",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_kMllvmUUIZZqbfQmWeNJN2mQ",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "started_at_ms": 1785223972044,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:32:52.111Z"
+    },
+    {
+      "id": "bf55d27d-082f-44e4-be95-96839eea77f6",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_pvymxo3bKoeBbOG7QXqbwT14",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_pvymxo3bKoeBbOG7QXqbwT14",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "started_at_ms": 1785223972044,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:32:52.111Z"
+    },
+    {
+      "id": "7e8d6d45-5cf7-45e4-ac0c-79dc70b24f53",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_WldRM6Nslp6ArAXxGw1HownQ",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础' -Force",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_WldRM6Nslp6ArAXxGw1HownQ",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "started_at_ms": 1785223972087,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础' -Force"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础' -Force"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "[[Pandas]] 目前也是模板骨架加两个链接。扩充时我会把它定位为 NumPy 之后、数据分析和机器学习之前的核心数据处理笔记，重点写清 Series/DataFrame、索引、清洗、分组聚合、合并、时间序列和实战流程。扩充计划确定：保留 Joyful Pandas 和 B 站链接，新增官方文档、10 minutes to pandas、Python Data Science Handbook 等资料；正文按“能读表、能清洗、能统计、能合并、能输出分析结果”的路线组织。现在写入文件。开始改写 [[Pandas]]。内容会偏实用：从读写数据、清洗、筛选、分组统计到项目输出，方便后续接数据分析和机器学习。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Pandas]]、学习笔记模板和同目录文件，确认现有内容",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划扩充结构：定位、知识地图、学习路线、练习项目、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 Pandas 笔记",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T07:32:52.111Z"
+    },
+    {
+      "id": "f481cb6f-b71b-4bae-a52b-263dd21e582e",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_43EhOgHz06ZLrAaEqEmPgq8j",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md",
+              "newText": "---\ntitle: \"Pandas\"\ndate: \"2026-07-28\"\ntags:\n  - Datawhale\n  - Pandas\n  - Python\n  - 数据处理\n  - 数据分析\nstatus: draft\n---\n\n# Pandas\n\n## 摘要\n\nPandas 是 Python 数据分析中最常用的表格数据处理库。它以 `Series` 和 `DataFrame` 为核心数据结构，提供了数据读取、筛选、清洗、分组聚合、连接合并、时间序列处理和结果导出等能力。\n\n在 [[学习路线-清洗版]] 中，Pandas 属于通用数据处理基础，建议在完成 [[Python]] 和 [[Numpy]] 后学习。它直接服务于数据分析、推荐系统、机器学习实验和业务报表处理，是从“会写 Python 脚本”走向“能处理真实数据”的关键工具。\n\n学习 Pandas 的重点不是背 API，而是掌握一套稳定的数据处理流程：读取数据、理解字段、检查质量、清洗转换、筛选统计、分组分析、合并多表、输出结果，并把每一步写成可复现的代码。\n\n## 正文\n\n### 学习定位\n\nPandas 主要处理结构化数据，也就是类似 Excel、CSV、数据库表这种按行列组织的数据。它比 Excel 更适合自动化、批量处理和可复现分析；比纯 Numpy 更适合带字段名、索引和混合类型的数据。\n\n这一阶段的最低完成标准：\n\n- 能读取 CSV、Excel、JSON 等常见数据文件。\n- 能理解 `Series`、`DataFrame`、索引、列名和数据类型。\n- 能完成行列选择、条件筛选和排序。\n- 能处理缺失值、重复值、异常值和类型转换。\n- 能使用 `groupby` 做分组统计。\n- 能使用 `merge`、`concat` 拼接或关联多张表。\n- 能对时间字段进行解析、筛选和重采样。\n- 能把分析结果导出为 CSV、Excel 或图表前置数据。\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见练习 |\n|---|---|---|---|\n| 数据结构 | `Series`、`DataFrame`、索引、列名 | 理解 Pandas 如何表示表格数据 | 创建学生成绩表 |\n| 数据读取 | `read_csv`、`read_excel`、`read_json`、编码、分隔符 | 能正确读入常见文件 | 读取课程成绩 CSV |\n| 数据查看 | `head`、`tail`、`info`、`describe`、`shape`、`dtypes` | 快速了解数据规模和字段 | 写数据检查清单 |\n| 行列选择 | `loc`、`iloc`、列选择、条件筛选 | 能准确取出所需数据 | 筛选高分学生和指定列 |\n| 数据清洗 | 缺失值、重复值、异常值、字符串清洗 | 能提升数据质量 | 删除重复用户、填补缺失值 |\n| 类型转换 | `astype`、`to_datetime`、分类变量 | 能修正字段类型 | 将日期字符串转为时间 |\n| 排序排名 | `sort_values`、`rank`、`nlargest` | 能找出 Top N 和排序结果 | 销售额排名、成绩排名 |\n| 分组聚合 | `groupby`、`agg`、`transform`、`pivot_table` | 能按类别统计指标 | 按城市统计销售额 |\n| 合并连接 | `merge`、`join`、`concat` | 能处理多表分析 | 用户表与订单表关联 |\n| 时间序列 | 时间解析、时间筛选、重采样、滑动窗口 | 能处理按日期变化的数据 | 按月统计订单量 |\n| 可视化前处理 | 汇总表、透视表、导出数据 | 能为 Matplotlib 或报表准备数据 | 输出趋势图数据 |\n| 性能意识 | 向量化、避免逐行循环、合理类型 | 能写出更稳的处理代码 | 用向量化替代 `iterrows` |\n\n### 推荐学习顺序\n\n#### 第一阶段：读入并理解一张表\n\n目标是建立 Pandas 的基本操作手感。\n\n- 学习 `pd.Series` 和 `pd.DataFrame`。\n- 使用 `read_csv()` 和 `read_excel()` 读取数据。\n- 使用 `head()`、`info()`、`describe()`、`shape`、`dtypes` 查看数据。\n- 理解行索引、列名和字段类型。\n- 学会导出结果到 CSV 或 Excel。\n\n阶段成果：\n\n- 能读取一份 CSV 数据并说明每一列含义。\n- 能写一段数据概览代码。\n- 能导出清洗后的结果文件。\n\n#### 第二阶段：筛选、排序和新增字段\n\n目标是能从数据中取出问题相关的部分。\n\n- 学习按列选择和多列选择。\n- 学习 `loc` 和 `iloc` 的区别。\n- 学习条件筛选，例如分数大于 80、日期在某范围内。\n- 学习多条件组合：`&`、`|`、`~`。\n- 学习新增列、修改列和删除列。\n- 学习排序、排名和 Top N 筛选。\n\n阶段成果：\n\n- 能筛选出符合条件的用户、订单或课程记录。\n- 能创建新指标列，例如总分、转化率、客单价。\n- 能输出 Top N 排名表。\n\n#### 第三阶段：数据清洗\n\n目标是处理真实数据中的脏数据问题。\n\n- 学习缺失值检查：`isna()`、`notna()`。\n- 学习缺失值处理：删除、填充、按组填充。\n- 学习重复值处理：`duplicated()`、`drop_duplicates()`。\n- 学习类型转换：`astype()`、`to_numeric()`、`to_datetime()`。\n- 学习字符串清洗：`str.strip()`、`str.lower()`、`str.contains()`、`str.replace()`。\n- 学习异常值初步处理，例如极端值检查、范围过滤。\n\n阶段成果：\n\n- 能写一份基础数据质量报告。\n- 能清洗一份包含缺失、重复、类型错误的数据。\n- 能记录每一步清洗规则，保证可复现。\n\n#### 第四阶段：分组统计和透视分析\n\n目标是从明细数据得到业务指标。\n\n- 学习 `groupby()` 的基本用法。\n- 学习聚合函数：`sum`、`mean`、`count`、`nunique`、`max`、`min`。\n- 学习 `agg()` 同时计算多个指标。\n- 学习 `transform()` 生成组内指标。\n- 学习 `pivot_table()` 做透视表。\n\n阶段成果：\n\n- 能按日期、城市、品类、用户分组统计指标。\n- 能计算每组占比、组内排名和 Top N。\n- 能输出一张用于报告的汇总表。\n\n#### 第五阶段：多表合并和时间序列\n\n目标是处理更接近业务场景的数据。\n\n- 学习 `merge()` 的 `left`、`right`、`inner`、`outer` 连接。\n- 理解主键、外键和重复键对合并结果的影响。\n- 学习 `concat()` 纵向或横向拼接数据。\n- 学习时间字段解析和时间筛选。\n- 学习按日、周、月重采样或分组。\n\n阶段成果：\n\n- 能把用户表、订单表、商品表合并成分析宽表。\n- 能检查合并前后行数是否异常。\n- 能按月统计趋势指标。\n\n### 标准数据分析流程\n\n建议每次处理数据时按下面顺序推进：\n\n1. 明确问题：要回答什么业务问题或学习问题。\n2. 读取数据：确认文件路径、编码、分隔符和字段名。\n3. 初步查看：看行数、列数、字段类型、缺失情况和样例数据。\n4. 数据清洗：处理缺失、重复、类型错误、异常值和无效字段。\n5. 特征构造：新增必要指标列，例如总价、时长、转化率、分组标签。\n6. 筛选分析：按问题需要筛选记录、排序、分组和统计。\n7. 结果验证：检查总数、均值、占比是否合理，避免合并或过滤错误。\n8. 输出结果：保存表格、生成可视化前置数据或写分析报告。\n9. 复盘沉淀：记录字段含义、处理规则、关键发现和下一步问题。\n\n### 常用代码片段\n\n读取和查看数据：\n\n```python\nimport pandas as pd\n\ndf = pd.read_csv(\"data.csv\")\n\nprint(df.shape)\nprint(df.head())\nprint(df.info())\nprint(df.describe())\n```\n\n筛选和新增字段：\n\n```python\nhigh_score = df[df[\"score\"] >= 80]\nselected = df.loc[df[\"city\"] == \"Shanghai\", [\"user_id\", \"score\", \"city\"]]\n\ndf[\"passed\"] = df[\"score\"] >= 60\ndf[\"score_level\"] = pd.cut(df[\"score\"], bins=[0, 60, 80, 100], labels=[\"low\", \"mid\", \"high\"])\n```\n\n缺失值和重复值处理：\n\n```python\nmissing = df.isna().sum()\n\ndf = df.drop_duplicates()\ndf[\"age\"] = df[\"age\"].fillna(df[\"age\"].median())\ndf[\"date\"] = pd.to_datetime(df[\"date\"], errors=\"coerce\")\n```\n\n分组聚合：\n\n```python\nsummary = (\n    df.groupby(\"city\")\n      .agg(\n          user_count=(\"user_id\", \"nunique\"),\n          order_count=(\"order_id\", \"count\"),\n          total_amount=(\"amount\", \"sum\"),\n          avg_amount=(\"amount\", \"mean\"),\n      )\n      .reset_index()\n)\n```\n\n多表合并：\n\n```python\norders = pd.read_csv(\"orders.csv\")\nusers = pd.read_csv(\"users.csv\")\n\ndf = orders.merge(users, on=\"user_id\", how=\"left\")\n```\n\n时间序列统计：\n\n```python\ndf[\"date\"] = pd.to_datetime(df[\"date\"])\n\nmonthly = (\n    df.set_index(\"date\")\n      .resample(\"ME\")\n      .agg(order_count=(\"order_id\", \"count\"), total_amount=(\"amount\", \"sum\"))\n      .reset_index()\n)\n```\n\n### 练习清单\n\n- [ ] 读取一份 CSV 文件，并输出 `shape`、`head()`、`info()`、`describe()`。\n- [ ] 选择指定列，并筛选出满足条件的行。\n- [ ] 新增一列业务指标，例如总价、平均分、是否及格。\n- [ ] 处理缺失值：统计缺失数量、选择删除或填充。\n- [ ] 处理重复值：找出重复记录并去重。\n- [ ] 将日期字符串转为 datetime 类型。\n- [ ] 按类别分组，计算数量、均值、总和和唯一值数量。\n- [ ] 用 `pivot_table()` 生成一张透视表。\n- [ ] 合并两张表，并检查合并前后行数变化。\n- [ ] 按月统计趋势指标。\n- [ ] 导出清洗后的 CSV 或 Excel 文件。\n- [ ] 写一篇 Pandas 数据清洗复盘笔记。\n\n### 项目建议\n\n#### 销售数据分析\n\n输入订单明细表，完成以下任务：\n\n- 清洗订单日期、销售额、地区、品类等字段。\n- 统计总销售额、订单数、客单价。\n- 按月、地区、品类分组分析。\n- 找出销售额 Top N 商品或地区。\n- 输出一份汇总表和分析结论。\n\n#### 用户行为分析\n\n输入用户行为日志，完成以下任务：\n\n- 解析用户 ID、行为类型、商品 ID、时间字段。\n- 统计浏览、点击、收藏、购买等行为次数。\n- 计算转化率和用户活跃度。\n- 按日期观察行为趋势。\n- 找出高活跃用户和高热度商品。\n\n#### 课程成绩分析\n\n输入学生成绩表，完成以下任务：\n\n- 清洗缺失成绩和异常分数。\n- 计算每个学生总分、平均分和排名。\n- 计算每门课平均分、最高分和最低分。\n- 按班级或分数段统计人数。\n- 输出需要重点复习的科目列表。\n\n### 常见误区\n\n- 把 Pandas 当 Excel 手动操作：Pandas 的优势是可复现和批量处理，每一步都应该尽量写成代码。\n- 忽略字段类型：数字被读成字符串、日期没有转为 datetime，会导致排序、统计和筛选出错。\n- 滥用逐行循环：很多 `iterrows()` 能做的事情，都应该优先考虑向量化、`groupby` 或 `apply`。\n- 合并后不检查行数：多表连接很容易因为重复键造成行数膨胀。\n- 不记录清洗规则：数据分析结果是否可信，很大程度取决于清洗规则是否明确。\n\n### 与后续课程的衔接\n\n| 后续方向 | Pandas 中最需要掌握的部分 | 原因 |\n|---|---|---|\n| 数据分析 | 清洗、分组、透视表、时间序列、导出 | 业务分析通常围绕表格数据展开 |\n| 机器学习 | 特征选择、缺失值处理、类型转换、训练集构造 | 建模前需要把原始数据整理成特征矩阵 |\n| 推荐系统 | 用户行为日志、曝光点击数据、分组统计、多表合并 | 推荐系统实验依赖大量行为数据处理 |\n| NLP | 标注数据表、文本字段清洗、标签统计 | 文本任务常用 DataFrame 管理样本和标签 |\n| 大数据开发 | SQL 思维、多表关联、指标聚合 | Pandas 可以帮助理解离线数仓和指标加工逻辑 |\n| 可视化 | 聚合表、趋势表、分类统计 | Matplotlib、Seaborn 绘图前通常需要 Pandas 整理数据 |\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| Joyful Pandas | Datawhale 课程 | 系统入门主线 | [Content](https://inter.joyfulpandas.datawhale.club/Content/index.html) |\n| Pandas 核心内容总结 | 视频教程 | 快速建立整体印象 | [Bilibili](https://www.bilibili.com/video/BV1rt4y1W769/) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| Pandas 官方文档 | 官方文档 | API 查询和权威说明 | [Pandas Documentation](https://pandas.pydata.org/docs/) |\n| 10 minutes to pandas | 官方入门 | 快速熟悉核心操作 | [User Guide](https://pandas.pydata.org/docs/user_guide/10min.html) |\n| Pandas User Guide | 官方指南 | 适合系统补齐索引、合并、分组等专题 | [User Guide](https://pandas.pydata.org/docs/user_guide/index.html) |\n| Python Data Science Handbook - Pandas | 免费书籍章节 | 适合衔接数据科学实践 | [Data Manipulation with Pandas](https://jakevdp.github.io/PythonDataScienceHandbook/03.00-introduction-to-pandas.html) |\n| Practical Business Python | 实战文章 | 适合学习业务数据处理案例 | [Practical Business Python](https://pbpython.com/) |\n\n### 相关笔记\n\n- [[Python]]\n- [[Numpy]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_43EhOgHz06ZLrAaEqEmPgq8j",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md": {
+                "type": "add",
+                "content": "---\ntitle: \"Pandas\"\ndate: \"2026-07-28\"\ntags:\n  - Datawhale\n  - Pandas\n  - Python\n  - 数据处理\n  - 数据分析\nstatus: draft\n---\n\n# Pandas\n\n## 摘要\n\nPandas 是 Python 数据分析中最常用的表格数据处理库。它以 `Series` 和 `DataFrame` 为核心数据结构，提供了数据读取、筛选、清洗、分组聚合、连接合并、时间序列处理和结果导出等能力。\n\n在 [[学习路线-清洗版]] 中，Pandas 属于通用数据处理基础，建议在完成 [[Python]] 和 [[Numpy]] 后学习。它直接服务于数据分析、推荐系统、机器学习实验和业务报表处理，是从“会写 Python 脚本”走向“能处理真实数据”的关键工具。\n\n学习 Pandas 的重点不是背 API，而是掌握一套稳定的数据处理流程：读取数据、理解字段、检查质量、清洗转换、筛选统计、分组分析、合并多表、输出结果，并把每一步写成可复现的代码。\n\n## 正文\n\n### 学习定位\n\nPandas 主要处理结构化数据，也就是类似 Excel、CSV、数据库表这种按行列组织的数据。它比 Excel 更适合自动化、批量处理和可复现分析；比纯 Numpy 更适合带字段名、索引和混合类型的数据。\n\n这一阶段的最低完成标准：\n\n- 能读取 CSV、Excel、JSON 等常见数据文件。\n- 能理解 `Series`、`DataFrame`、索引、列名和数据类型。\n- 能完成行列选择、条件筛选和排序。\n- 能处理缺失值、重复值、异常值和类型转换。\n- 能使用 `groupby` 做分组统计。\n- 能使用 `merge`、`concat` 拼接或关联多张表。\n- 能对时间字段进行解析、筛选和重采样。\n- 能把分析结果导出为 CSV、Excel 或图表前置数据。\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见练习 |\n|---|---|---|---|\n| 数据结构 | `Series`、`DataFrame`、索引、列名 | 理解 Pandas 如何表示表格数据 | 创建学生成绩表 |\n| 数据读取 | `read_csv`、`read_excel`、`read_json`、编码、分隔符 | 能正确读入常见文件 | 读取课程成绩 CSV |\n| 数据查看 | `head`、`tail`、`info`、`describe`、`shape`、`dtypes` | 快速了解数据规模和字段 | 写数据检查清单 |\n| 行列选择 | `loc`、`iloc`、列选择、条件筛选 | 能准确取出所需数据 | 筛选高分学生和指定列 |\n| 数据清洗 | 缺失值、重复值、异常值、字符串清洗 | 能提升数据质量 | 删除重复用户、填补缺失值 |\n| 类型转换 | `astype`、`to_datetime`、分类变量 | 能修正字段类型 | 将日期字符串转为时间 |\n| 排序排名 | `sort_values`、`rank`、`nlargest` | 能找出 Top N 和排序结果 | 销售额排名、成绩排名 |\n| 分组聚合 | `groupby`、`agg`、`transform`、`pivot_table` | 能按类别统计指标 | 按城市统计销售额 |\n| 合并连接 | `merge`、`join`、`concat` | 能处理多表分析 | 用户表与订单表关联 |\n| 时间序列 | 时间解析、时间筛选、重采样、滑动窗口 | 能处理按日期变化的数据 | 按月统计订单量 |\n| 可视化前处理 | 汇总表、透视表、导出数据 | 能为 Matplotlib 或报表准备数据 | 输出趋势图数据 |\n| 性能意识 | 向量化、避免逐行循环、合理类型 | 能写出更稳的处理代码 | 用向量化替代 `iterrows` |\n\n### 推荐学习顺序\n\n#### 第一阶段：读入并理解一张表\n\n目标是建立 Pandas 的基本操作手感。\n\n- 学习 `pd.Series` 和 `pd.DataFrame`。\n- 使用 `read_csv()` 和 `read_excel()` 读取数据。\n- 使用 `head()`、`info()`、`describe()`、`shape`、`dtypes` 查看数据。\n- 理解行索引、列名和字段类型。\n- 学会导出结果到 CSV 或 Excel。\n\n阶段成果：\n\n- 能读取一份 CSV 数据并说明每一列含义。\n- 能写一段数据概览代码。\n- 能导出清洗后的结果文件。\n\n#### 第二阶段：筛选、排序和新增字段\n\n目标是能从数据中取出问题相关的部分。\n\n- 学习按列选择和多列选择。\n- 学习 `loc` 和 `iloc` 的区别。\n- 学习条件筛选，例如分数大于 80、日期在某范围内。\n- 学习多条件组合：`&`、`|`、`~`。\n- 学习新增列、修改列和删除列。\n- 学习排序、排名和 Top N 筛选。\n\n阶段成果：\n\n- 能筛选出符合条件的用户、订单或课程记录。\n- 能创建新指标列，例如总分、转化率、客单价。\n- 能输出 Top N 排名表。\n\n#### 第三阶段：数据清洗\n\n目标是处理真实数据中的脏数据问题。\n\n- 学习缺失值检查：`isna()`、`notna()`。\n- 学习缺失值处理：删除、填充、按组填充。\n- 学习重复值处理：`duplicated()`、`drop_duplicates()`。\n- 学习类型转换：`astype()`、`to_numeric()`、`to_datetime()`。\n- 学习字符串清洗：`str.strip()`、`str.lower()`、`str.contains()`、`str.replace()`。\n- 学习异常值初步处理，例如极端值检查、范围过滤。\n\n阶段成果：\n\n- 能写一份基础数据质量报告。\n- 能清洗一份包含缺失、重复、类型错误的数据。\n- 能记录每一步清洗规则，保证可复现。\n\n#### 第四阶段：分组统计和透视分析\n\n目标是从明细数据得到业务指标。\n\n- 学习 `groupby()` 的基本用法。\n- 学习聚合函数：`sum`、`mean`、`count`、`nunique`、`max`、`min`。\n- 学习 `agg()` 同时计算多个指标。\n- 学习 `transform()` 生成组内指标。\n- 学习 `pivot_table()` 做透视表。\n\n阶段成果：\n\n- 能按日期、城市、品类、用户分组统计指标。\n- 能计算每组占比、组内排名和 Top N。\n- 能输出一张用于报告的汇总表。\n\n#### 第五阶段：多表合并和时间序列\n\n目标是处理更接近业务场景的数据。\n\n- 学习 `merge()` 的 `left`、`right`、`inner`、`outer` 连接。\n- 理解主键、外键和重复键对合并结果的影响。\n- 学习 `concat()` 纵向或横向拼接数据。\n- 学习时间字段解析和时间筛选。\n- 学习按日、周、月重采样或分组。\n\n阶段成果：\n\n- 能把用户表、订单表、商品表合并成分析宽表。\n- 能检查合并前后行数是否异常。\n- 能按月统计趋势指标。\n\n### 标准数据分析流程\n\n建议每次处理数据时按下面顺序推进：\n\n1. 明确问题：要回答什么业务问题或学习问题。\n2. 读取数据：确认文件路径、编码、分隔符和字段名。\n3. 初步查看：看行数、列数、字段类型、缺失情况和样例数据。\n4. 数据清洗：处理缺失、重复、类型错误、异常值和无效字段。\n5. 特征构造：新增必要指标列，例如总价、时长、转化率、分组标签。\n6. 筛选分析：按问题需要筛选记录、排序、分组和统计。\n7. 结果验证：检查总数、均值、占比是否合理，避免合并或过滤错误。\n8. 输出结果：保存表格、生成可视化前置数据或写分析报告。\n9. 复盘沉淀：记录字段含义、处理规则、关键发现和下一步问题。\n\n### 常用代码片段\n\n读取和查看数据：\n\n```python\nimport pandas as pd\n\ndf = pd.read_csv(\"data.csv\")\n\nprint(df.shape)\nprint(df.head())\nprint(df.info())\nprint(df.describe())\n```\n\n筛选和新增字段：\n\n```python\nhigh_score = df[df[\"score\"] >= 80]\nselected = df.loc[df[\"city\"] == \"Shanghai\", [\"user_id\", \"score\", \"city\"]]\n\ndf[\"passed\"] = df[\"score\"] >= 60\ndf[\"score_level\"] = pd.cut(df[\"score\"], bins=[0, 60, 80, 100], labels=[\"low\", \"mid\", \"high\"])\n```\n\n缺失值和重复值处理：\n\n```python\nmissing = df.isna().sum()\n\ndf = df.drop_duplicates()\ndf[\"age\"] = df[\"age\"].fillna(df[\"age\"].median())\ndf[\"date\"] = pd.to_datetime(df[\"date\"], errors=\"coerce\")\n```\n\n分组聚合：\n\n```python\nsummary = (\n    df.groupby(\"city\")\n      .agg(\n          user_count=(\"user_id\", \"nunique\"),\n          order_count=(\"order_id\", \"count\"),\n          total_amount=(\"amount\", \"sum\"),\n          avg_amount=(\"amount\", \"mean\"),\n      )\n      .reset_index()\n)\n```\n\n多表合并：\n\n```python\norders = pd.read_csv(\"orders.csv\")\nusers = pd.read_csv(\"users.csv\")\n\ndf = orders.merge(users, on=\"user_id\", how=\"left\")\n```\n\n时间序列统计：\n\n```python\ndf[\"date\"] = pd.to_datetime(df[\"date\"])\n\nmonthly = (\n    df.set_index(\"date\")\n      .resample(\"ME\")\n      .agg(order_count=(\"order_id\", \"count\"), total_amount=(\"amount\", \"sum\"))\n      .reset_index()\n)\n```\n\n### 练习清单\n\n- [ ] 读取一份 CSV 文件，并输出 `shape`、`head()`、`info()`、`describe()`。\n- [ ] 选择指定列，并筛选出满足条件的行。\n- [ ] 新增一列业务指标，例如总价、平均分、是否及格。\n- [ ] 处理缺失值：统计缺失数量、选择删除或填充。\n- [ ] 处理重复值：找出重复记录并去重。\n- [ ] 将日期字符串转为 datetime 类型。\n- [ ] 按类别分组，计算数量、均值、总和和唯一值数量。\n- [ ] 用 `pivot_table()` 生成一张透视表。\n- [ ] 合并两张表，并检查合并前后行数变化。\n- [ ] 按月统计趋势指标。\n- [ ] 导出清洗后的 CSV 或 Excel 文件。\n- [ ] 写一篇 Pandas 数据清洗复盘笔记。\n\n### 项目建议\n\n#### 销售数据分析\n\n输入订单明细表，完成以下任务：\n\n- 清洗订单日期、销售额、地区、品类等字段。\n- 统计总销售额、订单数、客单价。\n- 按月、地区、品类分组分析。\n- 找出销售额 Top N 商品或地区。\n- 输出一份汇总表和分析结论。\n\n#### 用户行为分析\n\n输入用户行为日志，完成以下任务：\n\n- 解析用户 ID、行为类型、商品 ID、时间字段。\n- 统计浏览、点击、收藏、购买等行为次数。\n- 计算转化率和用户活跃度。\n- 按日期观察行为趋势。\n- 找出高活跃用户和高热度商品。\n\n#### 课程成绩分析\n\n输入学生成绩表，完成以下任务：\n\n- 清洗缺失成绩和异常分数。\n- 计算每个学生总分、平均分和排名。\n- 计算每门课平均分、最高分和最低分。\n- 按班级或分数段统计人数。\n- 输出需要重点复习的科目列表。\n\n### 常见误区\n\n- 把 Pandas 当 Excel 手动操作：Pandas 的优势是可复现和批量处理，每一步都应该尽量写成代码。\n- 忽略字段类型：数字被读成字符串、日期没有转为 datetime，会导致排序、统计和筛选出错。\n- 滥用逐行循环：很多 `iterrows()` 能做的事情，都应该优先考虑向量化、`groupby` 或 `apply`。\n- 合并后不检查行数：多表连接很容易因为重复键造成行数膨胀。\n- 不记录清洗规则：数据分析结果是否可信，很大程度取决于清洗规则是否明确。\n\n### 与后续课程的衔接\n\n| 后续方向 | Pandas 中最需要掌握的部分 | 原因 |\n|---|---|---|\n| 数据分析 | 清洗、分组、透视表、时间序列、导出 | 业务分析通常围绕表格数据展开 |\n| 机器学习 | 特征选择、缺失值处理、类型转换、训练集构造 | 建模前需要把原始数据整理成特征矩阵 |\n| 推荐系统 | 用户行为日志、曝光点击数据、分组统计、多表合并 | 推荐系统实验依赖大量行为数据处理 |\n| NLP | 标注数据表、文本字段清洗、标签统计 | 文本任务常用 DataFrame 管理样本和标签 |\n| 大数据开发 | SQL 思维、多表关联、指标聚合 | Pandas 可以帮助理解离线数仓和指标加工逻辑 |\n| 可视化 | 聚合表、趋势表、分类统计 | Matplotlib、Seaborn 绘图前通常需要 Pandas 整理数据 |\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| Joyful Pandas | Datawhale 课程 | 系统入门主线 | [Content](https://inter.joyfulpandas.datawhale.club/Content/index.html) |\n| Pandas 核心内容总结 | 视频教程 | 快速建立整体印象 | [Bilibili](https://www.bilibili.com/video/BV1rt4y1W769/) |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| Pandas 官方文档 | 官方文档 | API 查询和权威说明 | [Pandas Documentation](https://pandas.pydata.org/docs/) |\n| 10 minutes to pandas | 官方入门 | 快速熟悉核心操作 | [User Guide](https://pandas.pydata.org/docs/user_guide/10min.html) |\n| Pandas User Guide | 官方指南 | 适合系统补齐索引、合并、分组等专题 | [User Guide](https://pandas.pydata.org/docs/user_guide/index.html) |\n| Python Data Science Handbook - Pandas | 免费书籍章节 | 适合衔接数据科学实践 | [Data Manipulation with Pandas](https://jakevdp.github.io/PythonDataScienceHandbook/03.00-introduction-to-pandas.html) |\n| Practical Business Python | 实战文章 | 适合学习业务数据处理案例 | [Practical Business Python](https://pbpython.com/) |\n\n### 相关笔记\n\n- [[Python]]\n- [[Numpy]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "[[Pandas]] 已扩写完成。我现在做格式检查：标题、wikilink、表格空行和 git 状态都会核对。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Pandas]]、学习笔记模板和同目录文件，确认现有内容",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划扩充结构：定位、知识地图、学习路线、练习项目、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 Pandas 笔记",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "in_progress"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T07:34:35.149Z"
+    },
+    {
+      "id": "8633efe9-c62d-4f99-98ee-be2851633660",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_8wIwcb6CDqPHuN5wuy4XTKxR",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md' -TotalCount 50",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_8wIwcb6CDqPHuN5wuy4XTKxR",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "started_at_ms": 1785224098453,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md' -TotalCount 50"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md' -TotalCount 50"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:35:37.882Z"
+    },
+    {
+      "id": "c88abd37-1e5d-41b1-8762-e07fb3b3fc05",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_V2zSUr1f2RuAtNOYdntLJWlF",
+          "title": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md' -Pattern '^# |^## |^### |\\[\\['",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_V2zSUr1f2RuAtNOYdntLJWlF",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "started_at_ms": 1785224098468,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md' -Pattern '^# |^## |^### |\\[\\['"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md' -Pattern '^# |^## |^### |\\[\\['"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:35:37.882Z"
+    },
+    {
+      "id": "2b81b3b7-a25e-4875-9a86-a96cc523676f",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_UVf7iOP0cm08hvV6rS1wVD8U",
+          "title": "git status --short -- 'Pandas基础/Pandas.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_UVf7iOP0cm08hvV6rS1wVD8U",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "started_at_ms": 1785224098493,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git status --short -- 'Pandas基础/Pandas.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git status --short -- 'Pandas基础/Pandas.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "结构检查通过，Pandas 笔记在 git 中仍是未跟踪文件。我再检查表格前空行，确保 Obsidian 不会把表格渲染成纯文本。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:35:37.882Z"
+    },
+    {
+      "id": "434dbc31-d5da-4601-b697-d4c61d323ac1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_LLaq8Tp5G7MIuhEzFf9YBHIM",
+          "title": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_LLaq8Tp5G7MIuhEzFf9YBHIM",
+            "turn_id": "019fa7a3-8da7-70e3-874d-aab4e84738ad",
+            "started_at_ms": 1785224110691,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Pandas基础\\Pandas.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[Pandas]]、学习笔记模板和同目录文件，确认现有内容",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划扩充结构：定位、知识地图、学习路线、练习项目、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 Pandas 笔记",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "已按 [[学习笔记模板]] 完善 [[Pandas]]：  \n[Pandas.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/Pandas基础/Pandas.md:1)\n\n内容已扩充为完整学习笔记，包含 Pandas 学习定位、知识地图、阶段学习路线、标准数据分析流程、常用代码片段、练习清单、项目建议、常见误区、与后续课程的衔接，以及相关学习资料。你原来的 Joyful Pandas 和 B 站链接已保留，并补充了 Pandas 官方文档、10 minutes to pandas、Python Data Science Handbook、Practical Business Python 等资料。\n\n检查结果：模板结构正常，内部笔记使用了 `[[Python]]`、`[[Numpy]]`、`[[学习路线-清洗版]]` 等 wikilink；所有表格前都有空行，Obsidian 应能正常渲染。git 当前显示 `Pandas基础/Pandas.md` 是未跟踪文件。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:35:37.882Z"
+    },
+    {
+      "id": "c0a7a03e-fa7d-4bbf-aca4-40ce3a2313ea",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "AI 学习知识库 - 个人版\n\n\n本项目旨在短时间内掌握人工智能的发展脉络，包括但不限于技术原理、工程项目、产品见解等。由于本人之前已有一定的学习基础，因此部分内容采用AI总结生成，但链接来源准确，也可以提供一部分参考。\n\n起始是较为抽象的宏观笔记\n\n核心原则——知道一项技术要做什么，能够产出什么，能力边界是什么，如何指导现实场景【请按照这里的语言风格，为我优化README】",
+          "autoMentionContext": {
+            "noteName": "README",
+            "notePath": "README.md",
+            "selection": {
+              "fromLine": 3,
+              "toLine": 10
+            }
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:36:48.572Z"
+    },
+    {
+      "id": "4ff00bf4-117d-4133-9bd9-ee48949fa1cc",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Inspecting full README for optimization**"
+        },
+        {
+          "type": "text",
+          "text": "我会先读取完整 README，确认它现在只有这段还是还有其他结构；然后按你选中段落的“个人知识库、短时间掌握、原则导向”的语气重写，不引入过度正式的项目文档风格。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:36:55.562Z"
+    },
+    {
+      "id": "56d1f892-7ebf-4939-9c75-3b1fce7ebf48",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_4hAoZMQtNKPvv06V55VSKGHk",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_4hAoZMQtNKPvv06V55VSKGHk",
+            "turn_id": "019fa7a7-a0c2-7ba3-8c18-730bba5fe8bf",
+            "started_at_ms": 1785224218932,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "README 当前结构不复杂。我会保留已有目录说明和工具链，把开头重写得更清楚，同时统一中文空格、标题和列表表达。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:36:58.944Z"
+    },
+    {
+      "id": "3bce5b4c-42a9-49f1-9a2c-ffae340b4039",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_XRTzbIcNCjwdcst0JiDqjzO8",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md",
+              "newText": "\nAI 学习知识库 - 个人版。\n\n本仓库用于在相对短的时间内梳理人工智能的整体发展脉络，内容包括但不限于技术原理、工程项目、产品理解、学习路线和实践资料。由于我此前已有一定基础，部分笔记会借助 AI 做初步总结和结构化整理；但我会尽量保留明确来源，优先保证链接准确、脉络清楚、后续可复查。\n\n这个知识库不是单纯收集资料，也不是追求把每个细节一次性写满。它更偏向个人学习过程中的“索引和判断系统”：先从较抽象的宏观笔记出发，建立对技术版图的整体认识，再逐步深入到具体模型、工具、项目和应用场景。\n\n核心原则：知道一项技术要做什么，能够产出什么，能力边界是什么，以及它如何指导现实场景中的判断和行动。\n\n",
+              "oldText": "\nAI 学习知识库 - 个人版\n\n\n本项目旨在短时间内掌握人工智能的发展脉络，包括但不限于技术原理、工程项目、产品见解等。由于本人之前已有一定的学习基础，因此部分内容采用AI总结生成，但链接来源准确，也可以提供一部分参考。\n\n起始是较为抽象的宏观笔记\n\n核心原则——知道一项技术要做什么，能够产出什么，能力边界是什么，如何指导现实场景\n\n"
+            },
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md",
+              "newText": "### AI大模型面试题\n\n按知识领域编号分章（01-12），涵盖基础理论、预训练与微调、RAG、推理部署、分布式训练、强化学习、模型评测、多模态与 Agent、经典模型、工程实践、传统 ML 基础和计算机基础。\n\n### AI开发实战\n\nK1-K6 分层知识体系：\n\n- K1 基础理论与概念\n",
+              "oldText": "### AI大模型面试题\n按知识领域编号分章（01-12），涵盖基础理论、预训练与微调、RAG、推理部署、分布式训练、强化学习、模型评测、多模态与Agent、经典模型、工程实践、传统ML基础、计算机基础。\n\n### AI开发实战\nK1-K6 分层知识体系：\n- K1 基础理论与概念\n"
+            },
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md",
+              "newText": "### 其他\n\n- `Document/`：参考文档\n- `Excalidraw/`：手绘图表\n- `Templates/`：笔记模板\n- `Archive_学长残留/`：原作者遗留文件\n\n## 工具链\n",
+              "oldText": "### 其他\n- Document/ - 参考文档\n- Excalidraw/ - 手绘图表\n- Templates/ - 笔记模板\n- Archive_学长残留/ - 原作者遗留文件\n\n## 工具链\n"
+            },
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md",
+              "newText": "- Dataview / Templater / QuickAdd / Excalidraw\n- Codex (AI 辅助)\n",
+              "oldText": "- Dataview / Templater / QuickAdd / Excalidraw\n- Codex (AI 辅助)"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_XRTzbIcNCjwdcst0JiDqjzO8",
+            "turn_id": "019fa7a7-a0c2-7ba3-8c18-730bba5fe8bf",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md": {
+                "type": "update",
+                "unified_diff": "@@ -2,10 +2,9 @@\n \n-AI 学习知识库 - 个人版\n+AI 学习知识库 - 个人版。\n \n-\n-本项目旨在短时间内掌握人工智能的发展脉络，包括但不限于技术原理、工程项目、产品见解等。由于本人之前已有一定的学习基础，因此部分内容采用AI总结生成，但链接来源准确，也可以提供一部分参考。\n+本仓库用于在相对短的时间内梳理人工智能的整体发展脉络，内容包括但不限于技术原理、工程项目、产品理解、学习路线和实践资料。由于我此前已有一定基础，部分笔记会借助 AI 做初步总结和结构化整理；但我会尽量保留明确来源，优先保证链接准确、脉络清楚、后续可复查。\n \n-起始是较为抽象的宏观笔记\n+这个知识库不是单纯收集资料，也不是追求把每个细节一次性写满。它更偏向个人学习过程中的“索引和判断系统”：先从较抽象的宏观笔记出发，建立对技术版图的整体认识，再逐步深入到具体模型、工具、项目和应用场景。\n \n-核心原则——知道一项技术要做什么，能够产出什么，能力边界是什么，如何指导现实场景\n+核心原则：知道一项技术要做什么，能够产出什么，能力边界是什么，以及它如何指导现实场景中的判断和行动。\n \n@@ -15,6 +14,9 @@\n ### AI大模型面试题\n-按知识领域编号分章（01-12），涵盖基础理论、预训练与微调、RAG、推理部署、分布式训练、强化学习、模型评测、多模态与Agent、经典模型、工程实践、传统ML基础、计算机基础。\n \n+按知识领域编号分章（01-12），涵盖基础理论、预训练与微调、RAG、推理部署、分布式训练、强化学习、模型评测、多模态与 Agent、经典模型、工程实践、传统 ML 基础和计算机基础。\n+\n ### AI开发实战\n+\n K1-K6 分层知识体系：\n+\n - K1 基础理论与概念\n@@ -27,7 +29,8 @@\n ### 其他\n-- Document/ - 参考文档\n-- Excalidraw/ - 手绘图表\n-- Templates/ - 笔记模板\n-- Archive_学长残留/ - 原作者遗留文件\n \n+- `Document/`：参考文档\n+- `Excalidraw/`：手绘图表\n+- `Templates/`：笔记模板\n+- `Archive_学长残留/`：原作者遗留文件\n+\n ## 工具链\n@@ -36,2 +39,2 @@\n - Dataview / Templater / QuickAdd / Excalidraw\n-- Codex (AI 辅助)\n\\ No newline at end of file\n+- Codex (AI 辅助)\n",
+                "move_path": null
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "README 已优化完成。我会快速检查一下最终内容，确认语气和 Markdown 结构没有问题。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:37:48.900Z"
+    },
+    {
+      "id": "50085da8-9203-4530-90ec-c86bee11fc8d",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_OgtkpIm6qhMPBOZFH4PNhwLy",
+          "title": "git diff -- README.md",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_OgtkpIm6qhMPBOZFH4PNhwLy",
+            "turn_id": "019fa7a7-a0c2-7ba3-8c18-730bba5fe8bf",
+            "started_at_ms": 1785224252106,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git diff -- README.md"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git diff -- README.md"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:37:48.900Z"
+    },
+    {
+      "id": "9e8365fd-8e76-4e5b-8db7-8f8bdad813b7",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_mWbVILlRbD9C6CpmG34RSZXJ",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_mWbVILlRbD9C6CpmG34RSZXJ",
+            "turn_id": "019fa7a7-a0c2-7ba3-8c18-730bba5fe8bf",
+            "started_at_ms": 1785224252121,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Finalizing README optimization with wikilink**"
+        },
+        {
+          "type": "text",
+          "text": "已按你选中段落的语言风格优化 [[README]]：  \n[README.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/README.md:1)\n\n我保留了“个人版 AI 学习知识库”的定位，把开头改得更清楚：强调短时间梳理 AI 脉络、AI 辅助总结但保留来源、知识库作为“索引和判断系统”，并把核心原则改成更完整的一句话。后面的知识库结构和工具链也顺手统一了格式，比如 `Agent`、`ML` 的空格，以及目录列表的 Markdown 表达。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:37:48.900Z"
+    },
+    {
+      "id": "a1fe6c5a-e398-4852-b7fd-ab6630a4ea8c",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "请更新整个README",
+          "autoMentionContext": {
+            "noteName": "README",
+            "notePath": "README.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:13.978Z"
+    },
+    {
+      "id": "35bb97bd-21de-4cc1-bc86-31794fd4b961",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Inspecting repository structure for README update****Clarifying markdown formatting and note referencing**"
+        },
+        {
+          "type": "text",
+          "text": "我会先看一下当前 README 和仓库顶层目录，把它更新成能说明“这个知识库是什么、怎么用、有哪些模块、后续怎么维护”的完整入口页。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:25.220Z"
+    },
+    {
+      "id": "c879be03-d711-496a-a1e3-16647161e73b",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_MCCwNpB8b1ZF5hL6PEsPEnwe",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_MCCwNpB8b1ZF5hL6PEsPEnwe",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224313569,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:33.584Z"
+    },
+    {
+      "id": "6ba38f06-4ac2-4d14-b071-e5391cfe036f",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_aCP7sE9Fu4Kwda1by1h5PLpG",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Directory -Force | ForEach-Object { $_.FullName }",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_aCP7sE9Fu4Kwda1by1h5PLpG",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224313791,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Directory -Force | ForEach-Object { $_.FullName }"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Directory -Force | ForEach-Object { $_.FullName }"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:33.817Z"
+    },
+    {
+      "id": "474ba3e3-c28e-49b6-8eb7-bee93c3f6157",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_XuNfU5XAhYwXwTEKA65NUdGe",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Force | Select-Object Mode,LastWriteTime,Length,Name",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_XuNfU5XAhYwXwTEKA65NUdGe",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224313815,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Force | Select-Object Mode,LastWriteTime,Length,Name"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes' -Force | Select-Object Mode,LastWriteTime,Length,Name"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Inspecting note names and directories**"
+        },
+        {
+          "type": "text",
+          "text": "我已经看到顶层模块比现有 README 更丰富：除了面试题和 AI 开发实战，还有 Datawhale 课程、Python/Numpy/Pandas 基础、机器学习实践、产品调研和 Clippings。接下来我会抽样查看各模块入口文件，让 README 的结构说明和实际目录一致。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:33.836Z"
+    },
+    {
+      "id": "6afd5c56-f42b-45b4-b68f-f1a5b8303684",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_2o5466YRrpkS7E2O0T7f69Ly",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\00_HOME.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_2o5466YRrpkS7E2O0T7f69Ly",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224331298,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\00_HOME.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\00_HOME.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:51.313Z"
+    },
+    {
+      "id": "13cb7755-6963-4943-9b0d-41bef2b3770c",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_XH0uKtjErXvxPgYKdZeLx42l",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI大模型面试题' -Force | Select-Object -First 20 Name,Length,LastWriteTime",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_XH0uKtjErXvxPgYKdZeLx42l",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224331298,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI大模型面试题' -Force | Select-Object -First 20 Name,Length,LastWriteTime"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI大模型面试题' -Force | Select-Object -First 20 Name,Length,LastWriteTime"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:51.313Z"
+    },
+    {
+      "id": "bfe9a05e-0996-4427-bb63-ae7744ccfa3c",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_VbKpL9Yk6JWYujKrOZ7YzRkr",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI开发实战' -Force | Select-Object -First 30 Name,Length,LastWriteTime",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_VbKpL9Yk6JWYujKrOZ7YzRkr",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224331319,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI开发实战' -Force | Select-Object -First 30 Name,Length,LastWriteTime"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI开发实战' -Force | Select-Object -First 30 Name,Length,LastWriteTime"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:51.329Z"
+    },
+    {
+      "id": "481e9d85-f7a3-4a2c-a672-13cfc4534937",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_UwkpdfgZYmHfdGc0ZQzA1rgY",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程' -Force | Select-Object Name,Length,LastWriteTime",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_UwkpdfgZYmHfdGc0ZQzA1rgY",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224331380,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程' -Force | Select-Object Name,Length,LastWriteTime"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Datawhale课程' -Force | Select-Object Name,Length,LastWriteTime"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Planning comprehensive README update****Identifying key note links for README**"
+        },
+        {
+          "type": "text",
+          "text": "README 会承担“仓库入口”的作用，我会把它和 [[00_HOME]] 区分开：README 面向项目说明与维护，[[00_HOME]] 面向 Obsidian 内部导航。接下来补充机器学习实践、产品调研等模块说明。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:38:51.397Z"
+    },
+    {
+      "id": "a3a225ff-894d-4adf-8dc4-fc0fb06744dc",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_5j9LGOFX571GDhRP5NoKUxvR",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\字节跳动AI产品调研' -Force | Select-Object -First 30 Name,Length,LastWriteTime",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_5j9LGOFX571GDhRP5NoKUxvR",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224351474,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\字节跳动AI产品调研' -Force | Select-Object -First 30 Name,Length,LastWriteTime"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\字节跳动AI产品调研' -Force | Select-Object -First 30 Name,Length,LastWriteTime"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:39:11.491Z"
+    },
+    {
+      "id": "379643d9-c68f-40d1-91d5-18da8ab11f16",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_SAzZEpm0R7dKwnKky2jixW5n",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Force | Select-Object -First 30 Name,Length,LastWriteTime",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_SAzZEpm0R7dKwnKky2jixW5n",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224351502,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Force | Select-Object -First 30 Name,Length,LastWriteTime"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Force | Select-Object -First 30 Name,Length,LastWriteTime"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:39:11.524Z"
+    },
+    {
+      "id": "d3e66977-9a26-4809-a44a-b7d48161aca2",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_VcKcnLyG5iHgtQKD8nkFyQVr",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Recurse -Filter '*.md' | Select-Object -First 20 -ExpandProperty FullName",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_VcKcnLyG5iHgtQKD8nkFyQVr",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224351631,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Recurse -Filter '*.md' | Select-Object -First 20 -ExpandProperty FullName"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Recurse -Filter '*.md' | Select-Object -First 20 -ExpandProperty FullName"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:39:11.641Z"
+    },
+    {
+      "id": "edf24c65-5073-4fa5-bf35-34399f379625",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_rhxCrqbz0idxn4o10i5WNN6m",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Clippings' -Force | Select-Object -First 20 Name,Length,LastWriteTime",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_rhxCrqbz0idxn4o10i5WNN6m",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224351662,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Clippings' -Force | Select-Object -First 20 Name,Length,LastWriteTime"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Clippings' -Force | Select-Object -First 20 Name,Length,LastWriteTime"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "机器学习实践目前只有一个入口笔记，产品调研和 Clippings 目录暂时为空或无可见文件。我会在 README 中把这些标为“建设中/素材入口”，避免夸大已有内容。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:39:11.675Z"
+    },
+    {
+      "id": "20ebd350-08e1-4848-b10a-0082250061c1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_MMHOtxT6VIBvmht76Sqh2kIk",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\字节跳动AI产品调研' -Force -Recurse | Select-Object -First 20 FullName,Length",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_MMHOtxT6VIBvmht76Sqh2kIk",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224365500,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\字节跳动AI产品调研' -Force -Recurse | Select-Object -First 20 FullName,Length"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\字节跳动AI产品调研' -Force -Recurse | Select-Object -First 20 FullName,Length"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:39:25.731Z"
+    },
+    {
+      "id": "57d6056a-b820-4fef-be23-afb3c369c9a0",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_A5Z8p4xgLGWWCydO0HcGQTxe",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Clippings' -Force -Recurse | Select-Object -First 20 FullName,Length",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_A5Z8p4xgLGWWCydO0HcGQTxe",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224365501,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Clippings' -Force -Recurse | Select-Object -First 20 FullName,Length"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Clippings' -Force -Recurse | Select-Object -First 20 FullName,Length"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:39:25.731Z"
+    },
+    {
+      "id": "85f0c8d2-9b50-4ce6-8661-46a083e769d9",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_OdZrrQ8PSp7uwC8uzymaLecw",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_OdZrrQ8PSp7uwC8uzymaLecw",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224365526,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "信息足够了。我会重写整个 README：保留你的个人语气，但补上项目定位、使用方式、目录说明、笔记标准、维护原则和工具链。涉及内部笔记会用 Obsidian `[[Note Name]]` 链接。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:39:25.731Z"
+    },
+    {
+      "id": "b6a5f20b-2d92-4e61-b3a2-0baf765da203",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_nnmhAcGKUEEQ48d6gTq6h9Px",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md",
+              "newText": "# Awesome-AI-Tutorials-Notes\n\nAI 学习知识库 - 个人版。\n\n本仓库用于在相对短的时间内梳理人工智能的整体发展脉络，内容包括但不限于技术原理、工程项目、产品理解、学习路线、实践资料和面试准备。由于我此前已有一定基础，部分笔记会借助 AI 做初步总结和结构化整理；但我会尽量保留明确来源，优先保证链接准确、脉络清楚、后续可复查。\n\n这个知识库不是单纯收集资料，也不是追求把每个细节一次性写满。它更偏向个人学习过程中的“索引和判断系统”：先从较抽象的宏观笔记出发，建立对技术版图的整体认识，再逐步深入到具体模型、工具、项目和应用场景。\n\n核心原则：知道一项技术要做什么，能够产出什么，能力边界是什么，以及它如何指导现实场景中的判断和行动。\n\n## 如何使用\n\n如果在 Obsidian 中阅读，建议先从 [[00_HOME]] 进入，它更适合作为知识库内部导航页；如果在 GitHub 或文件系统中阅读，README 用来说明仓库结构、整理原则和维护方式。\n\n推荐阅读顺序：\n\n1. 先看 [[00_HOME]]，了解当前知识库的主要入口。\n2. 再看 [[学习路线-清洗版]]，确定 AI 学习路线和阶段目标。\n3. 如果补基础，按 [[Python]]、[[Numpy]]、[[Pandas]] 的顺序推进。\n4. 如果准备面试，进入 [[AI大模型面试题/README]]。\n5. 如果关注工程和产品落地，进入 [[AI开发实战/🗺️ AI技术知识地图]] 和 [[AI开发实战/Index]]。\n\n## 知识库结构\n\n| 模块 | 作用 | 当前状态 |\n|---|---|---|\n| [[00_HOME]] | Obsidian 内部首页和快速导航 | 已建立 |\n| [[Datawhale课程/学习路线-清洗版]] | AI 学习路线、方向选择和阶段任务 | 已整理 |\n| [[Python]] | Python 编程基础 | 已扩充 |\n| [[Numpy]] | Numpy 数值计算基础 | 已扩充 |\n| [[Pandas]] | Pandas 数据处理基础 | 已扩充 |\n| [[AI开发实战/🗺️ AI技术知识地图]] | AI 技术知识地图和工程能力导航 | 已建立 |\n| [[AI大模型面试题/README]] | 大模型与机器学习面试题库入口 | 已建立 |\n| [[机器学习]] | 机器学习实践入口 | 建设中 |\n| `字节跳动AI产品调研/` | AI 产品调研材料 | 建设中 |\n| `Clippings/` | 外部网页和资料剪藏 | 素材入口 |\n| `Document/` | 参考文档 | 持续补充 |\n| `Templates/` | 笔记模板 | 已建立 |\n\n### AI 大模型面试题\n\n该模块按知识领域编号分章，适合用于面试复习、知识查漏和专题回顾。\n\n| 编号 | 专题 |\n|---|---|\n| 01 | 基础理论 |\n| 02 | 预训练与微调 |\n| 03 | RAG 检索增强 |\n| 04 | 推理与部署 |\n| 05 | 分布式训练 |\n| 06 | 强化学习 |\n| 07 | 模型评测 |\n| 08 | 多模态与 Agent |\n| 09 | 经典模型 |\n| 10 | 工程实践 |\n| 11 | 传统 ML 基础 |\n| 12 | 计算机基础 |\n\n### AI 开发实战\n\n该模块采用 K1-K6 分层知识体系，适合从概念、方法、工具、趋势、路径和观点几个层面组织 AI 工程能力。\n\n| 层级 | 内容 |\n|---|---|\n| K1 | 基础理论与概念 |\n| K2 | 技术方法与实现 |\n| K3 | 工具平台与生态 |\n| K4 | 行业趋势与前沿 |\n| K5 | 学习路径与实践 |\n| K6 | 前沿观点与思考 |\n\n推荐入口：\n\n- [[AI开发实战/🗺️ AI技术知识地图]]\n- [[AI开发实战/Index]]\n- [[AI开发实战/KB README]]\n\n### Datawhale 课程\n\n该模块用于整理 Datawhale 相关课程和学习路线。目前重点是从人工智能培养方案中抽取可执行路线，并逐步补齐 Python、Numpy、Pandas 等通用基础。\n\n当前入口：\n\n- [[Datawhale课程/学习路线-清洗版]]\n- [[Datawhale课程/Datawhale人工智能培养方案-课程摘要]]\n\n### 编程与数据基础\n\n这一部分服务于后续数据分析、机器学习、推荐系统、NLP、CV 和大模型工程实践。\n\n| 笔记 | 重点 |\n|---|---|\n| [[Python]] | 脚本能力、函数、文件处理、项目入门 |\n| [[Numpy]] | 多维数组、广播、向量化、数值计算 |\n| [[Pandas]] | 表格数据读取、清洗、分组、合并和分析流程 |\n\n### 机器学习实践\n\n该模块用于沉淀机器学习项目、实验记录和模型实践。目前入口笔记仍处于草稿阶段，后续会逐步补充数据集、特征工程、模型训练、评估指标和复盘内容。\n\n当前入口：\n\n- [[机器学习]]\n\n## 笔记标准\n\n普通学习笔记默认使用 [[学习笔记模板]]，结构保持简单：\n\n```markdown\n---\ntitle: \"笔记标题\"\ndate: \"YYYY-MM-DD\"\ntags: []\nstatus: draft\n---\n\n# 笔记标题\n\n## 摘要\n\n## 正文\n\n## 相关链接\n```\n\n整理笔记时遵循以下规则：\n\n- 标题要直接说明主题，不用过度包装。\n- 摘要先回答“这是什么、为什么学、学到什么程度”。\n- 正文尽量写成可执行路线，而不是单纯摘抄资料。\n- 外部链接保留来源，内部笔记使用 `[[Note Name]]` wikilink。\n- 表格前保留空行，避免 Obsidian 渲染成纯文本。\n- 对 AI 生成内容保留人工判断，优先检查事实、链接和适用边界。\n\n## 维护原则\n\n这个仓库的维护目标不是追求数量，而是让笔记逐步变成能指导学习和实践的系统。\n\n- 先建立地图，再补细节。\n- 先记录判断，再堆资料。\n- 先完成最小可执行版本，再扩展专题。\n- 每个主题尽量留下学习目标、关键概念、练习任务和参考资料。\n- 对尚未核实或资料不完整的内容，明确标记为待补充。\n- 定期清理低价值摘录，把有用内容沉淀进正式笔记。\n\n## 工具链\n\n- Obsidian + AnuPpuccin 主题\n- Dataview / Templater / QuickAdd / Excalidraw\n- Codex：辅助整理、扩写、检查格式和生成学习路线\n\n## 当前重点\n\n- 完善 Datawhale AI 学习路线。\n- 补齐 Python、Numpy、Pandas 等数据基础笔记。\n- 建立机器学习实践模块。\n- 将 AI 大模型面试题与 AI 开发实战知识地图逐步打通。\n- 形成“学习路线 - 基础知识 - 项目实践 - 复盘总结”的闭环。\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_nnmhAcGKUEEQ48d6gTq6h9Px",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md": {
+                "type": "add",
+                "content": "# Awesome-AI-Tutorials-Notes\n\nAI 学习知识库 - 个人版。\n\n本仓库用于在相对短的时间内梳理人工智能的整体发展脉络，内容包括但不限于技术原理、工程项目、产品理解、学习路线、实践资料和面试准备。由于我此前已有一定基础，部分笔记会借助 AI 做初步总结和结构化整理；但我会尽量保留明确来源，优先保证链接准确、脉络清楚、后续可复查。\n\n这个知识库不是单纯收集资料，也不是追求把每个细节一次性写满。它更偏向个人学习过程中的“索引和判断系统”：先从较抽象的宏观笔记出发，建立对技术版图的整体认识，再逐步深入到具体模型、工具、项目和应用场景。\n\n核心原则：知道一项技术要做什么，能够产出什么，能力边界是什么，以及它如何指导现实场景中的判断和行动。\n\n## 如何使用\n\n如果在 Obsidian 中阅读，建议先从 [[00_HOME]] 进入，它更适合作为知识库内部导航页；如果在 GitHub 或文件系统中阅读，README 用来说明仓库结构、整理原则和维护方式。\n\n推荐阅读顺序：\n\n1. 先看 [[00_HOME]]，了解当前知识库的主要入口。\n2. 再看 [[学习路线-清洗版]]，确定 AI 学习路线和阶段目标。\n3. 如果补基础，按 [[Python]]、[[Numpy]]、[[Pandas]] 的顺序推进。\n4. 如果准备面试，进入 [[AI大模型面试题/README]]。\n5. 如果关注工程和产品落地，进入 [[AI开发实战/🗺️ AI技术知识地图]] 和 [[AI开发实战/Index]]。\n\n## 知识库结构\n\n| 模块 | 作用 | 当前状态 |\n|---|---|---|\n| [[00_HOME]] | Obsidian 内部首页和快速导航 | 已建立 |\n| [[Datawhale课程/学习路线-清洗版]] | AI 学习路线、方向选择和阶段任务 | 已整理 |\n| [[Python]] | Python 编程基础 | 已扩充 |\n| [[Numpy]] | Numpy 数值计算基础 | 已扩充 |\n| [[Pandas]] | Pandas 数据处理基础 | 已扩充 |\n| [[AI开发实战/🗺️ AI技术知识地图]] | AI 技术知识地图和工程能力导航 | 已建立 |\n| [[AI大模型面试题/README]] | 大模型与机器学习面试题库入口 | 已建立 |\n| [[机器学习]] | 机器学习实践入口 | 建设中 |\n| `字节跳动AI产品调研/` | AI 产品调研材料 | 建设中 |\n| `Clippings/` | 外部网页和资料剪藏 | 素材入口 |\n| `Document/` | 参考文档 | 持续补充 |\n| `Templates/` | 笔记模板 | 已建立 |\n\n### AI 大模型面试题\n\n该模块按知识领域编号分章，适合用于面试复习、知识查漏和专题回顾。\n\n| 编号 | 专题 |\n|---|---|\n| 01 | 基础理论 |\n| 02 | 预训练与微调 |\n| 03 | RAG 检索增强 |\n| 04 | 推理与部署 |\n| 05 | 分布式训练 |\n| 06 | 强化学习 |\n| 07 | 模型评测 |\n| 08 | 多模态与 Agent |\n| 09 | 经典模型 |\n| 10 | 工程实践 |\n| 11 | 传统 ML 基础 |\n| 12 | 计算机基础 |\n\n### AI 开发实战\n\n该模块采用 K1-K6 分层知识体系，适合从概念、方法、工具、趋势、路径和观点几个层面组织 AI 工程能力。\n\n| 层级 | 内容 |\n|---|---|\n| K1 | 基础理论与概念 |\n| K2 | 技术方法与实现 |\n| K3 | 工具平台与生态 |\n| K4 | 行业趋势与前沿 |\n| K5 | 学习路径与实践 |\n| K6 | 前沿观点与思考 |\n\n推荐入口：\n\n- [[AI开发实战/🗺️ AI技术知识地图]]\n- [[AI开发实战/Index]]\n- [[AI开发实战/KB README]]\n\n### Datawhale 课程\n\n该模块用于整理 Datawhale 相关课程和学习路线。目前重点是从人工智能培养方案中抽取可执行路线，并逐步补齐 Python、Numpy、Pandas 等通用基础。\n\n当前入口：\n\n- [[Datawhale课程/学习路线-清洗版]]\n- [[Datawhale课程/Datawhale人工智能培养方案-课程摘要]]\n\n### 编程与数据基础\n\n这一部分服务于后续数据分析、机器学习、推荐系统、NLP、CV 和大模型工程实践。\n\n| 笔记 | 重点 |\n|---|---|\n| [[Python]] | 脚本能力、函数、文件处理、项目入门 |\n| [[Numpy]] | 多维数组、广播、向量化、数值计算 |\n| [[Pandas]] | 表格数据读取、清洗、分组、合并和分析流程 |\n\n### 机器学习实践\n\n该模块用于沉淀机器学习项目、实验记录和模型实践。目前入口笔记仍处于草稿阶段，后续会逐步补充数据集、特征工程、模型训练、评估指标和复盘内容。\n\n当前入口：\n\n- [[机器学习]]\n\n## 笔记标准\n\n普通学习笔记默认使用 [[学习笔记模板]]，结构保持简单：\n\n```markdown\n---\ntitle: \"笔记标题\"\ndate: \"YYYY-MM-DD\"\ntags: []\nstatus: draft\n---\n\n# 笔记标题\n\n## 摘要\n\n## 正文\n\n## 相关链接\n```\n\n整理笔记时遵循以下规则：\n\n- 标题要直接说明主题，不用过度包装。\n- 摘要先回答“这是什么、为什么学、学到什么程度”。\n- 正文尽量写成可执行路线，而不是单纯摘抄资料。\n- 外部链接保留来源，内部笔记使用 `[[Note Name]]` wikilink。\n- 表格前保留空行，避免 Obsidian 渲染成纯文本。\n- 对 AI 生成内容保留人工判断，优先检查事实、链接和适用边界。\n\n## 维护原则\n\n这个仓库的维护目标不是追求数量，而是让笔记逐步变成能指导学习和实践的系统。\n\n- 先建立地图，再补细节。\n- 先记录判断，再堆资料。\n- 先完成最小可执行版本，再扩展专题。\n- 每个主题尽量留下学习目标、关键概念、练习任务和参考资料。\n- 对尚未核实或资料不完整的内容，明确标记为待补充。\n- 定期清理低价值摘录，把有用内容沉淀进正式笔记。\n\n## 工具链\n\n- Obsidian + AnuPpuccin 主题\n- Dataview / Templater / QuickAdd / Excalidraw\n- Codex：辅助整理、扩写、检查格式和生成学习路线\n\n## 当前重点\n\n- 完善 Datawhale AI 学习路线。\n- 补齐 Python、Numpy、Pandas 等数据基础笔记。\n- 建立机器学习实践模块。\n- 将 AI 大模型面试题与 AI 开发实战知识地图逐步打通。\n- 形成“学习路线 - 基础知识 - 项目实践 - 复盘总结”的闭环。\n"
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "README 已整体重写。接下来我会检查表格空行、wikilink 和最终 diff，确保它符合 Obsidian 渲染规范。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:40:30.739Z"
+    },
+    {
+      "id": "615050c1-9bec-4ec8-aa56-6ecdc43ef51d",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_k3hxFqdGaaAPhiAyza4eRhos",
+          "title": "git status --short -- README.md",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_k3hxFqdGaaAPhiAyza4eRhos",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224431012,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git status --short -- README.md"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git status --short -- README.md"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:40:31.037Z"
+    },
+    {
+      "id": "cfbbd251-8c8b-49fa-9109-0e49af1602e8",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_j3RZzog2dxntbxBntOM12L8w",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md' -TotalCount 80",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_j3RZzog2dxntbxBntOM12L8w",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224431012,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md' -TotalCount 80"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md' -TotalCount 80"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T07:40:31.037Z"
+    },
+    {
+      "id": "e90038ec-2e3b-427f-9a19-c25c00a71415",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_KuXkSfhhYKd7rfZzUrJNuE2Q",
+          "title": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md' -Pattern '^# |^## |^### |\\[\\['",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_KuXkSfhhYKd7rfZzUrJNuE2Q",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224431040,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md' -Pattern '^# |^## |^### |\\[\\['"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md' -Pattern '^# |^## |^### |\\[\\['"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Evaluating README wikilink compatibility****Checking table formatting with blank lines**"
+        },
+        {
+          "type": "text",
+          "text": "检查结果显示结构正常；有几处匹配到代码块里的模板标题，这是预期情况。最后我检查表格前空行，避免 Obsidian 渲染问题。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:40:31.056Z"
+    },
+    {
+      "id": "056b5cb8-a29b-4754-9d01-8712e79560e0",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_XH7CKxYJXT9Dels2aZV8K3O2",
+          "title": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_XH7CKxYJXT9Dels2aZV8K3O2",
+            "turn_id": "019fa7a8-ee5e-73c2-b043-7a47206d8333",
+            "started_at_ms": 1785224446352,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\README.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "已更新整个 [[README]]：  \n[README.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/README.md:1)\n\n这版 README 现在更像完整的仓库入口页，包含项目定位、使用方式、知识库结构、AI 大模型面试题、AI 开发实战、Datawhale 课程、编程与数据基础、机器学习实践、笔记标准、维护原则、工具链和当前重点。内部笔记都按你的要求使用了 `[[Note Name]]` wikilink，表格前空行也检查过，Obsidian 可以正常渲染。\n\ngit 状态显示：`README.md` 已修改。"
+        }
+      ],
+      "timestamp": "2026-07-28T07:40:46.371Z"
+    }
+  ],
+  "savedAt": "2026-07-28T07:40:57.298Z"
+}

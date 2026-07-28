@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "4509724f8bf84da7",
+        "id": "1422b3c95a6c047c",
         "type": "tabs",
         "children": [
           {
-            "id": "e7a7b303c61786dc",
+            "id": "2eb306fdedff503c",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -83,12 +83,36 @@
               "icon": "lucide-bookmark",
               "title": "书签"
             }
+          },
+          {
+            "id": "56f49ec8d9f32e3d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_HOME.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "00_HOME"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 221.5
+    "width": 309.5
   },
   "right": {
     "id": "aa9b0a70b40686fa",
@@ -97,7 +121,7 @@
       {
         "id": "1418836b4f2efff3",
         "type": "tabs",
-        "dimension": 63.65313653136532,
+        "dimension": 80.3729146221786,
         "children": [
           {
             "id": "c278e612fd59a97b",
@@ -105,8 +129,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "calendar"
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
             }
           },
           {
@@ -115,8 +139,8 @@
             "state": {
               "type": "DICE_ROLLER_VIEW",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "DICE_ROLLER_VIEW"
+              "icon": "dices",
+              "title": "Dice Tray"
             }
           },
           {
@@ -125,18 +149,8 @@
             "state": {
               "type": "DICE_ROLLER_VIEW",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "DICE_ROLLER_VIEW"
-            }
-          },
-          {
-            "id": "4b746505d9ed760e",
-            "type": "leaf",
-            "state": {
-              "type": "claudian-view",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "claudian-view"
+              "icon": "dices",
+              "title": "Dice Tray"
             }
           },
           {
@@ -145,8 +159,8 @@
             "state": {
               "type": "DICE_ROLLER_VIEW",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "DICE_ROLLER_VIEW"
+              "icon": "dices",
+              "title": "Dice Tray"
             }
           },
           {
@@ -168,14 +182,26 @@
               "icon": "file-digit",
               "title": "Strange New Worlds"
             }
+          },
+          {
+            "id": "b5bf312cbc0d21c5",
+            "type": "leaf",
+            "state": {
+              "type": "agent-client-chat-view",
+              "state": {
+                "initialAgentId": "codex-acp"
+              },
+              "icon": "bot-message-square",
+              "title": "您好"
+            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 6
       },
       {
         "id": "e35f597c09b73a6d",
         "type": "tabs",
-        "dimension": 36.34686346863469,
+        "dimension": 19.627085377821395,
         "children": [
           {
             "id": "b49215805a0f881b",
@@ -230,23 +256,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_INBOX/Litopia应用分发资料/iOS证书配置指南.md",
+                "file": "README.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "iOS证书配置指南 的大纲"
-            }
-          },
-          {
-            "id": "1fd0538db064caf1",
-            "type": "leaf",
-            "state": {
-              "type": "advanced-tables-toolbar",
-              "state": {},
-              "icon": "lucide-ghost",
-              "title": "advanced-tables-toolbar"
+              "title": "README 的大纲"
             }
           },
           {
@@ -255,19 +271,18 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "00_INBOX/dxw简历.md"
+                "file": "README.md"
               },
               "icon": "lucide-file-signature",
               "title": "脚注"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 543.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -291,57 +306,59 @@
       "pdf-plus:PDF++: Toggle auto-focus": false,
       "pdf-plus:PDF++: Toggle auto-paste": false,
       "homepage:Open homepage": false,
-      "templater-obsidian:Templater": false
+      "templater-obsidian:Templater": false,
+      "copilot:Open Copilot Chat": false,
+      "agent-client:Open agent client": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "2eb306fdedff503c",
   "lastOpenFiles": [
+    "机器学习实践/机器学习.md",
+    "README.md",
     "Inbox.md",
     "00_HOME.md",
+    "Pandas基础/Pandas.md",
     "Templates/学习笔记模板.md",
+    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
+    "机器学习实践/未命名.md",
+    "机器学习实践",
+    "Datawhale课程/学习路线-清洗版.md",
+    "Numpy基础/Numpy.md",
+    "Numpy基础/生命游戏代码说明.md",
+    "Pandas基础/未命名.md",
+    "Numpy基础/__pycache__/life_game.cpython-311.pyc",
+    "Numpy基础/__pycache__",
+    "Pandas基础",
+    "字节跳动AI产品调研",
+    "Numpy基础/life_game.py",
+    "Python基础/Python.md",
     "Templates/面试题笔记模板.md",
     "Templates/技术专题模板.md",
-    "Excalidraw/Drawing 2026-07-13 17.01.28.excalidraw.md",
-    "Archive_学长残留/工作总结_知识库优化_2026-06-11.md",
-    "Archive_学长残留/双链完善方案.md",
-    "AI开发实战/K2-技术方法与实现/语言智能体/姚顺雨研究成果/SWE-agent工具.md",
-    "AI开发实战/K3-工具平台与生态/Codex/Codex使用笔记.md",
-    "AI开发实战/K3-工具平台与生态/Codex",
-    "Archive_学长残留/02_AREAS/AI开发",
-    "Archive_学长残留/02_AREAS",
-    "Archive_学长残留/双链完善执行报告_AREAS.md",
-    "Templates",
-    "Archive_学长残留/文档创建与双链维护规范.md",
-    "Archive_学长残留/CLAWDBOT_PROXY_SETUP.md",
-    "Archive_学长残留/智能记账AI产品方案.md",
-    "Archive_学长残留/双链完善执行报告.md",
-    "Archive_学长残留",
-    "AI开发实战/K2-技术方法与实现/语言智能体/姚顺雨研究成果/React框架.md",
-    "AI开发实战/K2-技术方法与实现/语言智能体/姚顺雨研究成果/语言智能体认知架构.md",
-    "AI开发实战/K2-技术方法与实现/语言智能体/姚顺雨研究成果/思维树.md",
-    "AI开发实战/K1-基础理论与概念/核心概念/术语词典/AI技术术语详解词典.md",
-    "AI开发实战/KB README.md",
-    "AI开发实战/Index.md",
-    "AI开发实战/CLAWDBOT_PROXY_SETUP.md",
-    "AI开发实战/智能记账AI产品方案.md",
-    "AI开发实战/双链完善执行报告.md",
-    "AI开发实战/🗺️ AI技术知识地图.md",
-    "Document/北京大学计算机入门.pdf",
-    "README.md",
-    "Excalidraw",
-    "AI开发/DeepSeek-OCR/DeepSeek_OCR_paper.pdf",
-    "AI开发/DeepSeek-OCR/assets/show2.jpg",
-    "AI开发/DeepSeek-OCR/assets/show1.jpg",
-    "AI开发/DeepSeek-OCR/assets/logo.svg",
-    "AI开发/DeepSeek-OCR/assets/fig1.png",
-    "AI开发/DeepSeek-OCR/assets/badge.svg",
-    "AI大模型面试题/00_原始文件备份/大模型_重复PDF/大模型（LLMs）分布式训练面.pdf",
-    "AI大模型面试题/00_原始文件备份/大模型_重复PDF/大模型（LLMs）参数高效微调(PEFT) 面.pdf",
-    "00_INBOX/简单作业/F9P_RTK_Project/results/plots/rtk_imu_trajectory_nagoya_run1_aligned_summary.png",
-    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-5.jpg",
-    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-3.jpg",
-    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-4.jpg",
-    "00_INBOX/简单作业/gtsam_custom/build/python/gtsam/Data/Balbianello/BalbianelloMedium-1.jpg",
+    "Numpy基础",
+    "copilot/copilot-conversations/Datawhale课程整理@20260728_112257.md",
+    "copilot/copilot-custom-prompts/Generate table of contents.md",
+    "copilot/copilot-custom-prompts/Fix grammar and spelling.md",
+    "copilot/copilot-custom-prompts/Explain like I am 5.md",
+    "copilot/copilot-custom-prompts/Emojify.md",
+    "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
+    "copilot/copilot-custom-prompts/Clip Web Page.md",
+    "Python基础/未命名.md",
+    "Python基础/Datawhale项目.md",
+    "Python基础/learn-python-the-smart-way-v2/docs/Notes/note.md",
+    "Python基础/learn-python-the-smart-way-v2/docs/Method/method.md",
+    "Python基础/learn-python-the-smart-way-v2/docs/javascript/mathjax.js",
+    "Python基础/learn-python-the-smart-way-v2/docs/javascript",
+    "Python基础/learn-python-the-smart-way-v2/docs/images/poster/ChatGPT文本检测Baseline逐行精讲.jpg",
+    "Python基础/learn-python-the-smart-way-v2/docs/images/poster/AI4Sci竞赛Python语法复习.png",
+    "Python基础/learn-python-the-smart-way-v2/docs/images/notes/moriko森林子.jpg",
+    "Python基础/learn-python-the-smart-way-v2/docs/images/contribute/markdown_link.png",
+    "Python基础/learn-python-the-smart-way-v2/docs/images/contribute/create_problem.png",
+    "Python基础/learn-python-the-smart-way-v2/talks/AI4Sci竞赛Python语法复习/datawhale_logo.png",
+    "Python基础/learn-python-the-smart-way-v2/slides/datawhale_logo.png",
+    "Python基础/learn-python-the-smart-way-v2/resources/slides/chap1/pic/chap1_1_AIMaster.jpg",
+    "Python基础/learn-python-the-smart-way-v2/resources/slides/chap1/pic/chap1_1_464px-Brian-Kernighan-2017.png",
+    "Python基础/learn-python-the-smart-way-v2/resources/slides/chap0/pic/CUDA_info.png",
+    "Python基础/learn-python-the-smart-way-v2/docs/pdf/Talk_1_代码风格.pdf",
     "01_PROJECTS/奇绩潜在空间S9/04-其他/obsidian/未命名.canvas",
     "01_PROJECTS/Qiji_LatentSpace_S9/04-其他/obsidian/未命名.canvas",
     "00_INBOX/未命名.canvas",
