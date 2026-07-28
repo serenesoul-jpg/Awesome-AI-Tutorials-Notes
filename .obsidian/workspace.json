@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "深度学习实践/深度学习.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "深度学习"
             }
           }
         ]
@@ -63,7 +63,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#分类问题",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -256,13 +256,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "深度学习实践/深度学习.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "README 的大纲"
+              "title": "深度学习 的大纲"
             }
           },
           {
@@ -271,7 +271,7 @@
             "state": {
               "type": "footnotes",
               "state": {
-                "file": "README.md"
+                "file": "深度学习实践/深度学习.md"
               },
               "icon": "lucide-file-signature",
               "title": "脚注"
@@ -282,7 +282,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 543.5
+    "width": 507.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -313,16 +313,30 @@
   },
   "active": "2eb306fdedff503c",
   "lastOpenFiles": [
+    "Datawhale课程/有关链接.md",
+    "Datawhale课程/学习路线-清洗版.md",
+    "深度学习实践/深度学习.md",
     "机器学习实践/机器学习.md",
+    "机器学习实践/西瓜书代码实战.md",
+    "深度学习实践/LeeDL_Tutorial_v.1.2.4.pdf",
+    "Templates/学习笔记模板.md",
+    "深度学习实践/未命名.md",
+    "深度学习实践",
+    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
+    "机器学习实践/src/de17622c-0887-46d8-a32a-ee8da80a7c54.png",
+    "机器学习实践/src/cd28bdb3dab6a33f137ceb4fde2527b14e4e6a41f8ef0bc8a6957dcd2324c840.jpg",
+    "机器学习实践/src/82a1f7c37889cc9d03a7ca97b56db6c796fed916d2e2576577d97586c52c80ed.jpg",
+    "机器学习实践/src/b167b1042d0a59ae8a0c68c6fb9915e49f9e16f30e645adef405cca797607778.jpg",
+    "机器学习实践/src/88dcdba0d98766b40896dfbf1809ed4456b85dc1e17a6e5b9ac952830760ab1d.jpg",
+    "机器学习实践/src/80b58c8d6044a0f0a6c38b32de319994a570a5f40400a2bc30046f7fcb339fcb.jpg",
+    "机器学习实践/src/1f9174e32387cd4dbc0212efbde06eada8173c937666927d4287155d8cc6f988.jpg",
+    "机器学习实践/src",
     "README.md",
     "Inbox.md",
     "00_HOME.md",
     "Pandas基础/Pandas.md",
-    "Templates/学习笔记模板.md",
-    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
     "机器学习实践/未命名.md",
     "机器学习实践",
-    "Datawhale课程/学习路线-清洗版.md",
     "Numpy基础/Numpy.md",
     "Numpy基础/生命游戏代码说明.md",
     "Pandas基础/未命名.md",
@@ -342,23 +356,9 @@
     "copilot/copilot-custom-prompts/Emojify.md",
     "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
     "copilot/copilot-custom-prompts/Clip Web Page.md",
-    "Python基础/未命名.md",
-    "Python基础/Datawhale项目.md",
-    "Python基础/learn-python-the-smart-way-v2/docs/Notes/note.md",
-    "Python基础/learn-python-the-smart-way-v2/docs/Method/method.md",
-    "Python基础/learn-python-the-smart-way-v2/docs/javascript/mathjax.js",
-    "Python基础/learn-python-the-smart-way-v2/docs/javascript",
     "Python基础/learn-python-the-smart-way-v2/docs/images/poster/ChatGPT文本检测Baseline逐行精讲.jpg",
     "Python基础/learn-python-the-smart-way-v2/docs/images/poster/AI4Sci竞赛Python语法复习.png",
     "Python基础/learn-python-the-smart-way-v2/docs/images/notes/moriko森林子.jpg",
-    "Python基础/learn-python-the-smart-way-v2/docs/images/contribute/markdown_link.png",
-    "Python基础/learn-python-the-smart-way-v2/docs/images/contribute/create_problem.png",
-    "Python基础/learn-python-the-smart-way-v2/talks/AI4Sci竞赛Python语法复习/datawhale_logo.png",
-    "Python基础/learn-python-the-smart-way-v2/slides/datawhale_logo.png",
-    "Python基础/learn-python-the-smart-way-v2/resources/slides/chap1/pic/chap1_1_AIMaster.jpg",
-    "Python基础/learn-python-the-smart-way-v2/resources/slides/chap1/pic/chap1_1_464px-Brian-Kernighan-2017.png",
-    "Python基础/learn-python-the-smart-way-v2/resources/slides/chap0/pic/CUDA_info.png",
-    "Python基础/learn-python-the-smart-way-v2/docs/pdf/Talk_1_代码风格.pdf",
     "01_PROJECTS/奇绩潜在空间S9/04-其他/obsidian/未命名.canvas",
     "01_PROJECTS/Qiji_LatentSpace_S9/04-其他/obsidian/未命名.canvas",
     "00_INBOX/未命名.canvas",

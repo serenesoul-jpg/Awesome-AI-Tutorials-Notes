@@ -3074,7 +3074,500 @@
         }
       ],
       "timestamp": "2026-07-28T07:40:46.371Z"
+    },
+    {
+      "id": "0f47a580-f0fc-48e1-b7dd-8a8f04c97426",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "请完善这份机器学习的笔记，请按照笔记标准格式为我扩充写完这部分的内容，也可以附上一些你认为好的学习资料，请先计划后行动",
+          "autoMentionContext": {
+            "noteName": "机器学习",
+            "notePath": "机器学习实践/机器学习.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T08:31:18.172Z"
+    },
+    {
+      "id": "e1f53a0e-74eb-446c-9354-e530d518a453",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "agent_thought",
+          "text": "\n\n**Planning response structure**"
+        },
+        {
+          "type": "text",
+          "text": "我会先读取 [[机器学习]] 和标准模板，再参考现有基础笔记的结构，把它扩成“从概念到实践”的机器学习入口笔记；写入前会先明确章节计划，写完后检查 Obsidian 表格和 wikilink。先看目标文件和模板，确认当前内容量与需要保留的信息。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[机器学习]]、学习笔记模板和相关基础笔记结构",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "规划机器学习笔记结构：定位、知识地图、学习路线、实践流程、资料链接",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[机器学习]]",
+              "priority": "medium",
+              "status": "pending"
+            },
+            {
+              "content": "检查 Markdown 表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T08:31:27.972Z"
+    },
+    {
+      "id": "ec07062c-d982-41a6-b9d2-3a3cf37429bb",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_CPSpd3Yj2Gp8eLiyg6QcFIqv",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Force",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_CPSpd3Yj2Gp8eLiyg6QcFIqv",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227504063,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Force"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践' -Force"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T08:31:44.119Z"
+    },
+    {
+      "id": "4d02d248-2b02-4fc8-bb05-7b3efcb57e16",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_eOXkAOAcOQwqdSolaZ2XYvmS",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_eOXkAOAcOQwqdSolaZ2XYvmS",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227504063,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T08:31:44.119Z"
+    },
+    {
+      "id": "f77d1f18-a975-4c89-ba9b-158e29dd6fcb",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_pg5IQtlmathPMBpIPBQaANOa",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_pg5IQtlmathPMBpIPBQaANOa",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227504099,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\Templates\\学习笔记模板.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "目录里除了入口笔记，还有 [[西瓜书代码实战]] 和 `src/`。我会把 [[机器学习]] 做成实践入口页：保留 Datawhale toy-code 资源，并链接到 [[西瓜书代码实战]]，不重复展开每个代码文件。"
+        }
+      ],
+      "timestamp": "2026-07-28T08:31:44.119Z"
+    },
+    {
+      "id": "4949261e-56af-4fdf-be8a-d29b9d652f23",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_brC4oSm3Mu721l3fcBtgk1nt",
+          "title": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\src' -Force | Select-Object -First 40 Name,Length,LastWriteTime",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_brC4oSm3Mu721l3fcBtgk1nt",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227519984,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\src' -Force | Select-Object -First 40 Name,Length,LastWriteTime"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -Path 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\src' -Force | Select-Object -First 40 Name,Length,LastWriteTime"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T08:31:59.998Z"
+    },
+    {
+      "id": "d3e61ca8-a610-4a80-9d81-835cdab2c730",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_263yvQC7DKeDtcxzgf8vw0lT",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\西瓜书代码实战.md' -TotalCount 80",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_263yvQC7DKeDtcxzgf8vw0lT",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227520035,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\西瓜书代码实战.md' -TotalCount 80"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\西瓜书代码实战.md' -TotalCount 80"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "我已确认 [[西瓜书代码实战]] 是较长的配套材料，[[机器学习]] 应该作为总览和执行路线，而不是复制内容。扩充计划：机器学习定位、知识地图、监督/无监督/评估/特征工程路线、sklearn 实践流程、项目清单、与前置笔记衔接和资料链接。现在开始改写 [[机器学习]]。我会保留原 Datawhale 仓库链接，并补充西瓜书、南瓜书、scikit-learn、Kaggle Learn 等适合实践的资料。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[机器学习]]、学习笔记模板和相关基础笔记结构",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划机器学习笔记结构：定位、知识地图、学习路线、实践流程、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[机器学习]]",
+              "priority": "medium",
+              "status": "in_progress"
+            },
+            {
+              "content": "检查 Markdown 表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "pending"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T08:32:00.049Z"
+    },
+    {
+      "id": "e87887da-9733-4da4-bd82-01a7a2d8bf1a",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Yr3yWuyRbRo6arY2AVpRxgaj",
+          "title": "Edit D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md",
+          "status": "completed",
+          "kind": "edit",
+          "content": [
+            {
+              "type": "diff",
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md",
+              "newText": "---\ntitle: \"机器学习\"\ndate: \"2026-07-28\"\ntags:\n  - 机器学习\n  - sklearn\n  - Datawhale\n  - AI基础\n  - 实践\nstatus: draft\n---\n\n# 机器学习\n\n## 摘要\n\n机器学习研究如何让模型从数据中学习规律，并用这些规律完成预测、分类、排序、聚类、降维或异常检测等任务。它是传统数据建模、推荐系统、NLP、CV 和大模型应用理解的重要基础。\n\n在 [[学习路线-清洗版]] 中，机器学习位于 Python、Numpy、Pandas 等通用基础之后，是从“会处理数据”走向“能训练和评估模型”的关键阶段。学习时不应只背算法名称，而要理解一套完整流程：明确任务、准备数据、构造特征、选择模型、训练验证、评估误差、调参优化、复盘模型边界。\n\n本笔记作为机器学习实践入口，适合配合 [[西瓜书代码实战]]、周志华《机器学习》、南瓜书和 scikit-learn 文档使用。当前阶段建议以 sklearn 为主线，先完成经典小数据集和基础模型实验，再逐步进入更复杂的深度学习或业务项目。\n\n## 正文\n\n### 学习定位\n\n机器学习基础阶段要解决三个问题：\n\n- 知道常见任务是什么：分类、回归、聚类、降维、异常检测。\n- 知道模型如何被训练和评估：训练集、验证集、测试集、损失函数、指标、交叉验证。\n- 知道如何完成一个最小实验：读取数据、切分数据、训练模型、评估结果、解释误差。\n\n这一阶段的最低完成标准：\n\n- 能区分监督学习、无监督学习和强化学习的基本含义。\n- 能区分分类任务和回归任务。\n- 能理解训练集、验证集、测试集的作用。\n- 能使用 scikit-learn 完成一个分类模型和一个回归模型。\n- 能解释准确率、精确率、召回率、F1、AUC、MSE、MAE、RMSE 等常见指标。\n- 能处理基础特征工程：缺失值、标准化、类别编码、特征选择。\n- 能判断过拟合和欠拟合，并尝试正则化、调参或换模型。\n- 能写一篇完整的机器学习实验复盘。\n\n### 前置基础\n\n机器学习实践依赖较强的编程和数据处理能力。建议先补齐以下笔记：\n\n| 前置笔记 | 需要掌握的内容 | 用途 |\n|---|---|---|\n| [[Python]] | 函数、文件处理、模块导入、调试 | 能写完整实验脚本 |\n| [[Numpy]] | 数组、矩阵、广播、向量化、随机数 | 理解特征矩阵和模型参数 |\n| [[Pandas]] | 数据读取、清洗、分组、合并、类型转换 | 构造训练数据和分析结果 |\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见实践 |\n|---|---|---|---|\n| 任务类型 | 分类、回归、聚类、降维、异常检测 | 能根据问题选择任务形式 | 判断房价预测、垃圾邮件分类属于什么任务 |\n| 数据划分 | 训练集、验证集、测试集、交叉验证 | 能避免用测试集调参 | 使用 `train_test_split` 和 `KFold` |\n| 特征工程 | 缺失值、标准化、归一化、编码、特征选择 | 能把原始数据转成模型可用格式 | 处理表格数据并生成特征矩阵 |\n| 线性模型 | 线性回归、逻辑回归、岭回归、Lasso | 理解基线模型和正则化 | 房价预测、二分类实验 |\n| 树模型 | 决策树、随机森林、GBDT | 理解非线性建模和特征重要性 | 鸢尾花分类、用户流失预测 |\n| 支持向量机 | 间隔、核函数、分类边界 | 理解小样本分类模型 | 二维数据分类可视化 |\n| 贝叶斯方法 | 朴素贝叶斯、条件概率 | 理解概率分类思路 | 文本分类入门 |\n| 聚类 | KMeans、层次聚类、DBSCAN | 能发现无标签数据结构 | 用户分群、样本聚类 |\n| 降维 | PCA、t-SNE、UMAP 基本思想 | 能压缩特征和可视化高维数据 | 手写数字降维可视化 |\n| 模型评估 | 准确率、召回率、F1、AUC、MSE、MAE、混淆矩阵 | 能判断模型是否有效 | 输出分类报告和回归误差 |\n| 模型选择 | 网格搜索、随机搜索、交叉验证 | 能系统调参 | 使用 `GridSearchCV` |\n| 实验复盘 | 数据、特征、模型、指标、误差分析 | 能沉淀可复现经验 | 写项目 README 和复盘笔记 |\n\n### 推荐学习顺序\n\n#### 第一阶段：建立机器学习基本概念\n\n目标是先看清机器学习问题的结构。\n\n- 理解样本、特征、标签、模型、参数、损失函数。\n- 区分分类、回归、聚类和降维。\n- 理解训练、预测、评估三个动作。\n- 学会用一个简单数据集跑通 sklearn 流程。\n\n阶段成果：\n\n- 能解释 `X` 和 `y` 分别代表什么。\n- 能说明分类和回归的区别。\n- 能用鸢尾花数据集完成一次分类实验。\n\n#### 第二阶段：掌握模型评估与选择\n\n目标是避免“模型能跑但不知道好不好”。\n\n- 学习留出法、交叉验证和分层抽样。\n- 学习分类指标：accuracy、precision、recall、F1、ROC-AUC。\n- 学习回归指标：MSE、RMSE、MAE、$R^2$。\n- 学习混淆矩阵和分类报告。\n- 理解过拟合、欠拟合、偏差和方差。\n\n阶段成果：\n\n- 能写出训练集和测试集划分代码。\n- 能选择适合任务的评估指标。\n- 能根据训练集和测试集表现判断模型问题。\n\n#### 第三阶段：学习基础监督模型\n\n目标是掌握最常用的分类和回归模型。\n\n- 线性回归：理解连续值预测和最小二乘思想。\n- 逻辑回归：理解二分类和概率输出。\n- 决策树：理解特征划分和树结构。\n- 随机森林：理解集成学习和特征重要性。\n- SVM：理解间隔最大化和核函数的基本直觉。\n- 朴素贝叶斯：理解概率分类，尤其适合文本分类入门。\n\n阶段成果：\n\n- 能为同一数据集训练多个模型并比较指标。\n- 能解释模型的基本优缺点。\n- 能输出一份模型对比表。\n\n#### 第四阶段：补齐特征工程\n\n目标是理解模型效果往往取决于数据和特征。\n\n- 处理缺失值、异常值和重复数据。\n- 对数值特征做标准化或归一化。\n- 对类别特征做独热编码或标签编码。\n- 构造业务特征，例如时间差、频次、比例、分组统计。\n- 使用 Pipeline 组织预处理和模型训练。\n\n阶段成果：\n\n- 能把原始表格数据转换成训练特征。\n- 能使用 `Pipeline` 避免训练和预测流程不一致。\n- 能说明哪些特征对模型更有帮助。\n\n#### 第五阶段：学习无监督学习\n\n目标是理解没有标签时如何发现数据结构。\n\n- KMeans：理解聚类中心和簇内距离。\n- DBSCAN：理解基于密度的聚类。\n- PCA：理解降维、主成分和方差解释率。\n- 使用降维结果做可视化分析。\n\n阶段成果：\n\n- 能对用户、商品或样本做简单分群。\n- 能用 PCA 将高维特征降到二维可视化。\n- 能解释聚类结果只是辅助分析，不等于天然真理。\n\n#### 第六阶段：完成一个完整项目\n\n目标是从算法练习进入实践闭环。\n\n- 选择一个小型公开数据集。\n- 写清楚任务目标和评价指标。\n- 完成数据清洗和特征工程。\n- 至少训练两个模型进行对比。\n- 输出结果、误差分析和改进方向。\n- 写项目 README 和 Obsidian 复盘笔记。\n\n阶段成果：\n\n- 一个可运行的 notebook 或 Python 项目。\n- 一份模型实验记录表。\n- 一篇项目复盘笔记。\n\n### sklearn 标准实践流程\n\n建议先熟悉 sklearn 的统一 API：\n\n1. 准备数据：得到特征矩阵 `X` 和标签 `y`。\n2. 划分数据：使用 `train_test_split` 划分训练集和测试集。\n3. 选择模型：实例化模型对象，例如 `LogisticRegression()`。\n4. 训练模型：调用 `model.fit(X_train, y_train)`。\n5. 预测结果：调用 `model.predict(X_test)` 或 `model.predict_proba(X_test)`。\n6. 评估模型：使用指标函数或 `classification_report`。\n7. 调整参数：通过手动调参、交叉验证或 `GridSearchCV` 改进模型。\n8. 记录实验：保存数据版本、特征、模型参数、指标和结论。\n\n基础分类示例：\n\n```python\nfrom sklearn.datasets import load_iris\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.metrics import accuracy_score, classification_report\n\niris = load_iris()\nX = iris.data\ny = iris.target\n\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42, stratify=y\n)\n\nmodel = LogisticRegression(max_iter=1000)\nmodel.fit(X_train, y_train)\n\ny_pred = model.predict(X_test)\n\nprint(\"accuracy:\", accuracy_score(y_test, y_pred))\nprint(classification_report(y_test, y_pred))\n```\n\n基础回归示例：\n\n```python\nfrom sklearn.datasets import fetch_california_housing\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.ensemble import RandomForestRegressor\nfrom sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score\n\ndata = fetch_california_housing()\nX = data.data\ny = data.target\n\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42\n)\n\nmodel = RandomForestRegressor(random_state=42)\nmodel.fit(X_train, y_train)\n\ny_pred = model.predict(X_test)\n\nprint(\"MAE:\", mean_absolute_error(y_test, y_pred))\nprint(\"MSE:\", mean_squared_error(y_test, y_pred))\nprint(\"R2:\", r2_score(y_test, y_pred))\n```\n\n### 实验记录模板\n\n每次训练模型时，建议记录以下信息：\n\n| 项目 | 记录内容 |\n|---|---|\n| 任务 | 分类 / 回归 / 聚类 / 降维 |\n| 数据 | 数据来源、样本量、字段数、标签含义 |\n| 特征 | 使用了哪些原始特征和构造特征 |\n| 划分 | 训练集、验证集、测试集比例和随机种子 |\n| 模型 | 模型名称、关键参数、是否使用 Pipeline |\n| 指标 | 主要指标和辅助指标 |\n| 结果 | 训练集表现、测试集表现、最好模型 |\n| 误差 | 哪些样本预测错了，可能原因是什么 |\n| 改进 | 下一步尝试的数据、特征或模型 |\n\n### 练习清单\n\n- [ ] 跑通 sklearn 鸢尾花分类示例。\n- [ ] 使用 `train_test_split` 划分训练集和测试集。\n- [ ] 对一个分类任务输出混淆矩阵和分类报告。\n- [ ] 对一个回归任务计算 MAE、MSE、RMSE 和 $R^2$。\n- [ ] 比较逻辑回归、决策树、随机森林在同一分类数据集上的效果。\n- [ ] 使用标准化处理数值特征。\n- [ ] 使用独热编码处理类别特征。\n- [ ] 使用 `Pipeline` 串联预处理和模型。\n- [ ] 使用 `GridSearchCV` 做一次简单调参。\n- [ ] 使用 KMeans 完成一次聚类实验。\n- [ ] 使用 PCA 做一次二维可视化。\n- [ ] 阅读并运行 [[西瓜书代码实战]] 中至少 3 个章节的代码。\n- [ ] 完成一个完整机器学习项目，并写复盘笔记。\n\n### 项目建议\n\n#### 鸢尾花分类\n\n适合第一个分类项目。重点不是追求高分，而是熟悉完整流程：加载数据、划分数据、训练模型、评估指标、可视化分类结果。\n\n#### 泰坦尼克生存预测\n\n适合练习表格数据清洗和分类建模。重点关注缺失值、类别编码、特征构造和模型对比。\n\n#### 房价预测\n\n适合练习回归任务。重点关注连续变量、类别变量、异常值、回归指标和误差分析。\n\n#### 用户流失预测\n\n适合连接业务场景。重点关注样本不平衡、召回率、精确率、业务解释和干预策略。\n\n#### 用户分群\n\n适合练习无监督学习。重点关注特征选择、标准化、聚类数选择和分群解释。\n\n### 常见误区\n\n- 只追求模型分数，不分析数据质量和错误样本。\n- 用测试集反复调参，导致测试结果失真。\n- 忽略特征泄漏，例如把未来信息放进训练特征。\n- 只记算法名称，不理解适用场景和边界。\n- 不记录随机种子、特征版本和参数，导致实验不可复现。\n- 把复杂模型当成默认答案，忽视线性模型和树模型这类强基线。\n\n### 与后续方向的衔接\n\n| 后续方向 | 机器学习中最需要掌握的部分 | 原因 |\n|---|---|---|\n| 数据分析 | 指标、回归、分类、特征解释 | 可用于预测、分群和业务归因 |\n| 推荐系统 | 特征工程、排序模型、评估指标、A/B 实验意识 | 推荐系统大量依赖机器学习建模流程 |\n| NLP | 文本分类、朴素贝叶斯、逻辑回归、评估指标 | 深度学习前的文本任务通常从传统模型入门 |\n| CV | 分类、损失函数、评估指标、过拟合 | 图像模型训练仍需机器学习基本概念 |\n| 大模型应用 | RAG 评估、分类器、排序器、实验设计 | 很多 LLM 应用仍需要传统 ML 的评估和判断方法 |\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| 西瓜书代码实战 | Datawhale 代码教程 | 配合周志华《机器学习》做 sklearn 实践 | [GitHub](https://github.com/datawhalechina/machine-learning-toy-code) |\n| [[西瓜书代码实战]] | 本地笔记 | 查看已整理的代码实战内容 | [[西瓜书代码实战]] |\n| 机器学习公式详解 / 南瓜书 | 公式推导 | 补齐西瓜书公式细节 | [GitHub](https://github.com/datawhalechina/pumpkin-book) |\n| 周志华《机器学习》 | 教材 | 建立系统理论框架 | ISBN：9787302423287 |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| scikit-learn 官方文档 | 官方文档 | sklearn API 和示例最权威来源 | [scikit-learn](https://scikit-learn.org/stable/) |\n| scikit-learn User Guide | 官方指南 | 系统学习模型、预处理、评估和调参 | [User Guide](https://scikit-learn.org/stable/user_guide.html) |\n| Kaggle Learn - Intro to Machine Learning | 实战课程 | 适合快速完成第一个机器学习流程 | [Kaggle Learn](https://www.kaggle.com/learn/intro-to-machine-learning) |\n| Kaggle Learn - Intermediate Machine Learning | 实战课程 | 适合练习缺失值、类别变量、Pipeline | [Kaggle Learn](https://www.kaggle.com/learn/intermediate-machine-learning) |\n| StatQuest Machine Learning | 视频教程 | 用直观方式解释模型和指标 | [YouTube](https://www.youtube.com/@statquest) |\n| Google Machine Learning Crash Course | 系统课程 | 适合补模型评估、泛化和特征工程 | [Google MLCC](https://developers.google.com/machine-learning/crash-course) |\n\n### 相关笔记\n\n- [[Python]]\n- [[Numpy]]\n- [[Pandas]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+            }
+          ],
+          "locations": [
+            {
+              "path": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md"
+            }
+          ],
+          "rawInput": {
+            "call_id": "call_Yr3yWuyRbRo6arY2AVpRxgaj",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "auto_approved": true,
+            "changes": {
+              "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md": {
+                "type": "add",
+                "content": "---\ntitle: \"机器学习\"\ndate: \"2026-07-28\"\ntags:\n  - 机器学习\n  - sklearn\n  - Datawhale\n  - AI基础\n  - 实践\nstatus: draft\n---\n\n# 机器学习\n\n## 摘要\n\n机器学习研究如何让模型从数据中学习规律，并用这些规律完成预测、分类、排序、聚类、降维或异常检测等任务。它是传统数据建模、推荐系统、NLP、CV 和大模型应用理解的重要基础。\n\n在 [[学习路线-清洗版]] 中，机器学习位于 Python、Numpy、Pandas 等通用基础之后，是从“会处理数据”走向“能训练和评估模型”的关键阶段。学习时不应只背算法名称，而要理解一套完整流程：明确任务、准备数据、构造特征、选择模型、训练验证、评估误差、调参优化、复盘模型边界。\n\n本笔记作为机器学习实践入口，适合配合 [[西瓜书代码实战]]、周志华《机器学习》、南瓜书和 scikit-learn 文档使用。当前阶段建议以 sklearn 为主线，先完成经典小数据集和基础模型实验，再逐步进入更复杂的深度学习或业务项目。\n\n## 正文\n\n### 学习定位\n\n机器学习基础阶段要解决三个问题：\n\n- 知道常见任务是什么：分类、回归、聚类、降维、异常检测。\n- 知道模型如何被训练和评估：训练集、验证集、测试集、损失函数、指标、交叉验证。\n- 知道如何完成一个最小实验：读取数据、切分数据、训练模型、评估结果、解释误差。\n\n这一阶段的最低完成标准：\n\n- 能区分监督学习、无监督学习和强化学习的基本含义。\n- 能区分分类任务和回归任务。\n- 能理解训练集、验证集、测试集的作用。\n- 能使用 scikit-learn 完成一个分类模型和一个回归模型。\n- 能解释准确率、精确率、召回率、F1、AUC、MSE、MAE、RMSE 等常见指标。\n- 能处理基础特征工程：缺失值、标准化、类别编码、特征选择。\n- 能判断过拟合和欠拟合，并尝试正则化、调参或换模型。\n- 能写一篇完整的机器学习实验复盘。\n\n### 前置基础\n\n机器学习实践依赖较强的编程和数据处理能力。建议先补齐以下笔记：\n\n| 前置笔记 | 需要掌握的内容 | 用途 |\n|---|---|---|\n| [[Python]] | 函数、文件处理、模块导入、调试 | 能写完整实验脚本 |\n| [[Numpy]] | 数组、矩阵、广播、向量化、随机数 | 理解特征矩阵和模型参数 |\n| [[Pandas]] | 数据读取、清洗、分组、合并、类型转换 | 构造训练数据和分析结果 |\n\n### 知识地图\n\n| 模块 | 重点内容 | 学习目标 | 常见实践 |\n|---|---|---|---|\n| 任务类型 | 分类、回归、聚类、降维、异常检测 | 能根据问题选择任务形式 | 判断房价预测、垃圾邮件分类属于什么任务 |\n| 数据划分 | 训练集、验证集、测试集、交叉验证 | 能避免用测试集调参 | 使用 `train_test_split` 和 `KFold` |\n| 特征工程 | 缺失值、标准化、归一化、编码、特征选择 | 能把原始数据转成模型可用格式 | 处理表格数据并生成特征矩阵 |\n| 线性模型 | 线性回归、逻辑回归、岭回归、Lasso | 理解基线模型和正则化 | 房价预测、二分类实验 |\n| 树模型 | 决策树、随机森林、GBDT | 理解非线性建模和特征重要性 | 鸢尾花分类、用户流失预测 |\n| 支持向量机 | 间隔、核函数、分类边界 | 理解小样本分类模型 | 二维数据分类可视化 |\n| 贝叶斯方法 | 朴素贝叶斯、条件概率 | 理解概率分类思路 | 文本分类入门 |\n| 聚类 | KMeans、层次聚类、DBSCAN | 能发现无标签数据结构 | 用户分群、样本聚类 |\n| 降维 | PCA、t-SNE、UMAP 基本思想 | 能压缩特征和可视化高维数据 | 手写数字降维可视化 |\n| 模型评估 | 准确率、召回率、F1、AUC、MSE、MAE、混淆矩阵 | 能判断模型是否有效 | 输出分类报告和回归误差 |\n| 模型选择 | 网格搜索、随机搜索、交叉验证 | 能系统调参 | 使用 `GridSearchCV` |\n| 实验复盘 | 数据、特征、模型、指标、误差分析 | 能沉淀可复现经验 | 写项目 README 和复盘笔记 |\n\n### 推荐学习顺序\n\n#### 第一阶段：建立机器学习基本概念\n\n目标是先看清机器学习问题的结构。\n\n- 理解样本、特征、标签、模型、参数、损失函数。\n- 区分分类、回归、聚类和降维。\n- 理解训练、预测、评估三个动作。\n- 学会用一个简单数据集跑通 sklearn 流程。\n\n阶段成果：\n\n- 能解释 `X` 和 `y` 分别代表什么。\n- 能说明分类和回归的区别。\n- 能用鸢尾花数据集完成一次分类实验。\n\n#### 第二阶段：掌握模型评估与选择\n\n目标是避免“模型能跑但不知道好不好”。\n\n- 学习留出法、交叉验证和分层抽样。\n- 学习分类指标：accuracy、precision、recall、F1、ROC-AUC。\n- 学习回归指标：MSE、RMSE、MAE、$R^2$。\n- 学习混淆矩阵和分类报告。\n- 理解过拟合、欠拟合、偏差和方差。\n\n阶段成果：\n\n- 能写出训练集和测试集划分代码。\n- 能选择适合任务的评估指标。\n- 能根据训练集和测试集表现判断模型问题。\n\n#### 第三阶段：学习基础监督模型\n\n目标是掌握最常用的分类和回归模型。\n\n- 线性回归：理解连续值预测和最小二乘思想。\n- 逻辑回归：理解二分类和概率输出。\n- 决策树：理解特征划分和树结构。\n- 随机森林：理解集成学习和特征重要性。\n- SVM：理解间隔最大化和核函数的基本直觉。\n- 朴素贝叶斯：理解概率分类，尤其适合文本分类入门。\n\n阶段成果：\n\n- 能为同一数据集训练多个模型并比较指标。\n- 能解释模型的基本优缺点。\n- 能输出一份模型对比表。\n\n#### 第四阶段：补齐特征工程\n\n目标是理解模型效果往往取决于数据和特征。\n\n- 处理缺失值、异常值和重复数据。\n- 对数值特征做标准化或归一化。\n- 对类别特征做独热编码或标签编码。\n- 构造业务特征，例如时间差、频次、比例、分组统计。\n- 使用 Pipeline 组织预处理和模型训练。\n\n阶段成果：\n\n- 能把原始表格数据转换成训练特征。\n- 能使用 `Pipeline` 避免训练和预测流程不一致。\n- 能说明哪些特征对模型更有帮助。\n\n#### 第五阶段：学习无监督学习\n\n目标是理解没有标签时如何发现数据结构。\n\n- KMeans：理解聚类中心和簇内距离。\n- DBSCAN：理解基于密度的聚类。\n- PCA：理解降维、主成分和方差解释率。\n- 使用降维结果做可视化分析。\n\n阶段成果：\n\n- 能对用户、商品或样本做简单分群。\n- 能用 PCA 将高维特征降到二维可视化。\n- 能解释聚类结果只是辅助分析，不等于天然真理。\n\n#### 第六阶段：完成一个完整项目\n\n目标是从算法练习进入实践闭环。\n\n- 选择一个小型公开数据集。\n- 写清楚任务目标和评价指标。\n- 完成数据清洗和特征工程。\n- 至少训练两个模型进行对比。\n- 输出结果、误差分析和改进方向。\n- 写项目 README 和 Obsidian 复盘笔记。\n\n阶段成果：\n\n- 一个可运行的 notebook 或 Python 项目。\n- 一份模型实验记录表。\n- 一篇项目复盘笔记。\n\n### sklearn 标准实践流程\n\n建议先熟悉 sklearn 的统一 API：\n\n1. 准备数据：得到特征矩阵 `X` 和标签 `y`。\n2. 划分数据：使用 `train_test_split` 划分训练集和测试集。\n3. 选择模型：实例化模型对象，例如 `LogisticRegression()`。\n4. 训练模型：调用 `model.fit(X_train, y_train)`。\n5. 预测结果：调用 `model.predict(X_test)` 或 `model.predict_proba(X_test)`。\n6. 评估模型：使用指标函数或 `classification_report`。\n7. 调整参数：通过手动调参、交叉验证或 `GridSearchCV` 改进模型。\n8. 记录实验：保存数据版本、特征、模型参数、指标和结论。\n\n基础分类示例：\n\n```python\nfrom sklearn.datasets import load_iris\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.metrics import accuracy_score, classification_report\n\niris = load_iris()\nX = iris.data\ny = iris.target\n\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42, stratify=y\n)\n\nmodel = LogisticRegression(max_iter=1000)\nmodel.fit(X_train, y_train)\n\ny_pred = model.predict(X_test)\n\nprint(\"accuracy:\", accuracy_score(y_test, y_pred))\nprint(classification_report(y_test, y_pred))\n```\n\n基础回归示例：\n\n```python\nfrom sklearn.datasets import fetch_california_housing\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.ensemble import RandomForestRegressor\nfrom sklearn.metrics import mean_absolute_error, mean_squared_error, r2_score\n\ndata = fetch_california_housing()\nX = data.data\ny = data.target\n\nX_train, X_test, y_train, y_test = train_test_split(\n    X, y, test_size=0.2, random_state=42\n)\n\nmodel = RandomForestRegressor(random_state=42)\nmodel.fit(X_train, y_train)\n\ny_pred = model.predict(X_test)\n\nprint(\"MAE:\", mean_absolute_error(y_test, y_pred))\nprint(\"MSE:\", mean_squared_error(y_test, y_pred))\nprint(\"R2:\", r2_score(y_test, y_pred))\n```\n\n### 实验记录模板\n\n每次训练模型时，建议记录以下信息：\n\n| 项目 | 记录内容 |\n|---|---|\n| 任务 | 分类 / 回归 / 聚类 / 降维 |\n| 数据 | 数据来源、样本量、字段数、标签含义 |\n| 特征 | 使用了哪些原始特征和构造特征 |\n| 划分 | 训练集、验证集、测试集比例和随机种子 |\n| 模型 | 模型名称、关键参数、是否使用 Pipeline |\n| 指标 | 主要指标和辅助指标 |\n| 结果 | 训练集表现、测试集表现、最好模型 |\n| 误差 | 哪些样本预测错了，可能原因是什么 |\n| 改进 | 下一步尝试的数据、特征或模型 |\n\n### 练习清单\n\n- [ ] 跑通 sklearn 鸢尾花分类示例。\n- [ ] 使用 `train_test_split` 划分训练集和测试集。\n- [ ] 对一个分类任务输出混淆矩阵和分类报告。\n- [ ] 对一个回归任务计算 MAE、MSE、RMSE 和 $R^2$。\n- [ ] 比较逻辑回归、决策树、随机森林在同一分类数据集上的效果。\n- [ ] 使用标准化处理数值特征。\n- [ ] 使用独热编码处理类别特征。\n- [ ] 使用 `Pipeline` 串联预处理和模型。\n- [ ] 使用 `GridSearchCV` 做一次简单调参。\n- [ ] 使用 KMeans 完成一次聚类实验。\n- [ ] 使用 PCA 做一次二维可视化。\n- [ ] 阅读并运行 [[西瓜书代码实战]] 中至少 3 个章节的代码。\n- [ ] 完成一个完整机器学习项目，并写复盘笔记。\n\n### 项目建议\n\n#### 鸢尾花分类\n\n适合第一个分类项目。重点不是追求高分，而是熟悉完整流程：加载数据、划分数据、训练模型、评估指标、可视化分类结果。\n\n#### 泰坦尼克生存预测\n\n适合练习表格数据清洗和分类建模。重点关注缺失值、类别编码、特征构造和模型对比。\n\n#### 房价预测\n\n适合练习回归任务。重点关注连续变量、类别变量、异常值、回归指标和误差分析。\n\n#### 用户流失预测\n\n适合连接业务场景。重点关注样本不平衡、召回率、精确率、业务解释和干预策略。\n\n#### 用户分群\n\n适合练习无监督学习。重点关注特征选择、标准化、聚类数选择和分群解释。\n\n### 常见误区\n\n- 只追求模型分数，不分析数据质量和错误样本。\n- 用测试集反复调参，导致测试结果失真。\n- 忽略特征泄漏，例如把未来信息放进训练特征。\n- 只记算法名称，不理解适用场景和边界。\n- 不记录随机种子、特征版本和参数，导致实验不可复现。\n- 把复杂模型当成默认答案，忽视线性模型和树模型这类强基线。\n\n### 与后续方向的衔接\n\n| 后续方向 | 机器学习中最需要掌握的部分 | 原因 |\n|---|---|---|\n| 数据分析 | 指标、回归、分类、特征解释 | 可用于预测、分群和业务归因 |\n| 推荐系统 | 特征工程、排序模型、评估指标、A/B 实验意识 | 推荐系统大量依赖机器学习建模流程 |\n| NLP | 文本分类、朴素贝叶斯、逻辑回归、评估指标 | 深度学习前的文本任务通常从传统模型入门 |\n| CV | 分类、损失函数、评估指标、过拟合 | 图像模型训练仍需机器学习基本概念 |\n| 大模型应用 | RAG 评估、分类器、排序器、实验设计 | 很多 LLM 应用仍需要传统 ML 的评估和判断方法 |\n\n## 相关链接\n\n### 主要课程\n\n| 资料 | 类型 | 适合用途 | 链接 |\n|---|---|---|---|\n| 西瓜书代码实战 | Datawhale 代码教程 | 配合周志华《机器学习》做 sklearn 实践 | [GitHub](https://github.com/datawhalechina/machine-learning-toy-code) |\n| [[西瓜书代码实战]] | 本地笔记 | 查看已整理的代码实战内容 | [[西瓜书代码实战]] |\n| 机器学习公式详解 / 南瓜书 | 公式推导 | 补齐西瓜书公式细节 | [GitHub](https://github.com/datawhalechina/pumpkin-book) |\n| 周志华《机器学习》 | 教材 | 建立系统理论框架 | ISBN：9787302423287 |\n\n### 补充资料\n\n| 资料 | 类型 | 推荐理由 | 链接 |\n|---|---|---|---|\n| scikit-learn 官方文档 | 官方文档 | sklearn API 和示例最权威来源 | [scikit-learn](https://scikit-learn.org/stable/) |\n| scikit-learn User Guide | 官方指南 | 系统学习模型、预处理、评估和调参 | [User Guide](https://scikit-learn.org/stable/user_guide.html) |\n| Kaggle Learn - Intro to Machine Learning | 实战课程 | 适合快速完成第一个机器学习流程 | [Kaggle Learn](https://www.kaggle.com/learn/intro-to-machine-learning) |\n| Kaggle Learn - Intermediate Machine Learning | 实战课程 | 适合练习缺失值、类别变量、Pipeline | [Kaggle Learn](https://www.kaggle.com/learn/intermediate-machine-learning) |\n| StatQuest Machine Learning | 视频教程 | 用直观方式解释模型和指标 | [YouTube](https://www.youtube.com/@statquest) |\n| Google Machine Learning Crash Course | 系统课程 | 适合补模型评估、泛化和特征工程 | [Google MLCC](https://developers.google.com/machine-learning/crash-course) |\n\n### 相关笔记\n\n- [[Python]]\n- [[Numpy]]\n- [[Pandas]]\n- [[学习路线-清洗版]]\n- [[Datawhale人工智能培养方案-课程摘要]]\n"
+              }
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "[[机器学习]] 已写入。现在我会检查标题层级、wikilink、表格空行和 git 状态，确认没有破坏 Obsidian 渲染。先做结构检查和文件状态检查；随后单独验证表格前空行。"
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[机器学习]]、学习笔记模板和相关基础笔记结构",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划机器学习笔记结构：定位、知识地图、学习路线、实践流程、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[机器学习]]",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查 Markdown 表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "in_progress"
+            }
+          ]
+        }
+      ],
+      "timestamp": "2026-07-28T08:33:44.776Z"
+    },
+    {
+      "id": "14137ca5-0c50-493d-a1c8-94b9e4e645cb",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_GelEGvS9FjdmKOBdb9iBhRJL",
+          "title": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md' -Pattern '^# |^## |^### |\\[\\['",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_GelEGvS9FjdmKOBdb9iBhRJL",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227649032,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md' -Pattern '^# |^## |^### |\\[\\['"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Select-String -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md' -Pattern '^# |^## |^### |\\[\\['"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T08:34:40.652Z"
+    },
+    {
+      "id": "b73d546e-b929-48ea-8c91-366c38b87dc1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Ga1MN6nOadRYzkFiy8Coh1qI",
+          "title": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md' -TotalCount 60",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_Ga1MN6nOadRYzkFiy8Coh1qI",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227649037,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md' -TotalCount 60"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md' -TotalCount 60"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-28T08:34:40.652Z"
+    },
+    {
+      "id": "f7b677e6-0041-463a-b003-008ac96c7f49",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_cPK8XWdIrFVejmIwC90LgeTZ",
+          "title": "git status --short -- '机器学习实践/机器学习.md' '机器学习实践/西瓜书代码实战.md' '机器学习实践/src'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_cPK8XWdIrFVejmIwC90LgeTZ",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227649040,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "git status --short -- '机器学习实践/机器学习.md' '机器学习实践/西瓜书代码实战.md' '机器学习实践/src'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "git status --short -- '机器学习实践/机器学习.md' '机器学习实践/西瓜书代码实战.md' '机器学习实践/src'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "结构检查正常；目录里 [[西瓜书代码实战]] 和 `src/` 是未跟踪资源，我没有改动它们。现在检查表格前空行。"
+        }
+      ],
+      "timestamp": "2026-07-28T08:34:40.652Z"
+    },
+    {
+      "id": "ae934464-2bcc-4064-a0d2-949ab0b2492a",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_GWLd4BohFOgc8kHk9Guz5RFP",
+          "title": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_GWLd4BohFOgc8kHk9Guz5RFP",
+            "turn_id": "019fa7d9-84c8-7ed1-b08c-f8c26b2ca9a6",
+            "started_at_ms": 1785227661880,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$lines = Get-Content -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\机器学习实践\\机器学习.md'; $bad = @(); for ($i = 0; $i -lt $lines.Count; $i++) { if ($lines[$i] -match '^\\|') { if ($i -eq 0 -or (($lines[$i-1] -notmatch '^\\|' ) -and ($lines[$i-1].Trim() -ne ''))) { $bad += ($i + 1) } } }; if ($bad.Count -eq 0) { 'OK: all Markdown tables have a blank line before them.' } else { 'Missing blank line before table at lines: ' + ($bad -join ', ') }"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "plan",
+          "entries": [
+            {
+              "content": "读取 [[机器学习]]、学习笔记模板和相关基础笔记结构",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "规划机器学习笔记结构：定位、知识地图、学习路线、实践流程、资料链接",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "按标准格式改写并扩充 [[机器学习]]",
+              "priority": "medium",
+              "status": "completed"
+            },
+            {
+              "content": "检查 Markdown 表格空行、wikilink、标题结构和 git 状态",
+              "priority": "medium",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "text": "已按 [[学习笔记模板]] 完善 [[机器学习]]：  \n[机器学习.md](D:/Users/liuch/Desktop/2026暑/Awesome-AI-Tutorials-Notes/机器学习实践/机器学习.md:1)\n\n这版把它整理成了机器学习实践入口笔记，包含：学习定位、前置基础、知识地图、阶段学习顺序、sklearn 标准实践流程、分类/回归代码示例、实验记录模板、练习清单、项目建议、常见误区、与后续方向的衔接，以及相关资料。原来的 Datawhale `machine-learning-toy-code` 链接已保留，并补充了 [[西瓜书代码实战]]、南瓜书、scikit-learn 官方文档、Kaggle Learn、StatQuest 和 Google ML Crash Course。\n\n检查结果：内部笔记已使用 `[[Python]]`、`[[Numpy]]`、`[[Pandas]]`、`[[西瓜书代码实战]]` 等 wikilink；表格前空行检查通过，Obsidian 应能正常渲染。git 状态里 `机器学习实践/机器学习.md` 是已修改，`机器学习实践/西瓜书代码实战.md` 和 `机器学习实践/src/` 是未跟踪资源，我没有改动它们。"
+        }
+      ],
+      "timestamp": "2026-07-28T08:34:40.652Z"
     }
   ],
-  "savedAt": "2026-07-28T07:40:57.298Z"
+  "savedAt": "2026-07-28T08:34:42.569Z"
 }
