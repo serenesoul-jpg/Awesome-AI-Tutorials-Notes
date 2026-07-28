@@ -1,7 +1,7 @@
-{
+﻿{
   "userName": "",
-  "permissionMode": "yolo",
-  "model": "opus",
+  "permissionMode": "default",
+  "model": "o3",
   "thinkingBudget": "medium",
   "effortLevel": "high",
   "serviceTier": "default",
@@ -37,7 +37,7 @@
       "environmentHash": ""
     },
     "codex": {
-      "enabled": false,
+      "enabled": true,
       "safeMode": "workspace-write",
       "cliPath": "",
       "cliPathsByHost": {},
@@ -64,19 +64,19 @@
       "visibleModels": []
     }
   },
-  "settingsProvider": "claude",
+  "settingsProvider": "codex",
   "savedProviderModel": {
-    "claude": "opus"
+    "codex": "o3"
   },
   "savedProviderEffort": {
-    "claude": "high"
+    "codex": "high"
   },
   "savedProviderServiceTier": {},
   "savedProviderThinkingBudget": {
-    "claude": "medium"
+    "codex": "medium"
   },
   "savedProviderPermissionMode": {
-    "claude": "yolo"
+    "codex": "default"
   },
   "lastCustomModel": "",
   "maxTabs": 5,

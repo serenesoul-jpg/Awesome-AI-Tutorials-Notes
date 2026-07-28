@@ -1,14 +1,137 @@
 {
-  "choices": [],
+  "choices": [
+    {
+      "id": "qa-inbox-capture",
+      "name": "快速捕获到 Inbox",
+      "type": "Capture",
+      "command": true,
+      "captureTo": "Inbox.md",
+      "captureToActiveFile": false,
+      "createFileIfItDoesntExist": {
+        "enabled": true,
+        "createWithTemplate": false,
+        "template": ""
+      },
+      "format": "- {{DATE:YYYY-MM-DD HH:mm}} {{VALUE:content}}\n",
+      "prepend": false,
+      "task": false,
+      "appendLink": false,
+      "insertAfter": {
+        "enabled": true,
+        "after": "## 待整理",
+        "insertAtEnd": true,
+        "insertAfterEveryLine": false
+      },
+      "openFile": false,
+      "openFileInMode": "default",
+      "fileOpening": {
+        "location": "same-tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "onePageInputOverride": "always"
+    },
+    {
+      "id": "qa-new-learning-note",
+      "name": "新建学习笔记",
+      "type": "Template",
+      "command": true,
+      "templatePath": "Templates/学习笔记模板.md",
+      "fileNameFormat": {
+        "enabled": true,
+        "format": "AI开发实战/K5-学习路径与实践/实战案例/{{VALUE:title}}"
+      },
+      "folder": {
+        "enabled": false,
+        "folders": [],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "appendLink": false,
+      "openFile": true,
+      "openFileInMode": "default",
+      "fileExistsMode": "Increment the file name",
+      "setFileExistsBehavior": true,
+      "fileOpening": {
+        "location": "same-tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "onePageInputOverride": "always"
+    },
+    {
+      "id": "qa-new-interview-note",
+      "name": "新建面试题笔记",
+      "type": "Template",
+      "command": true,
+      "templatePath": "Templates/面试题笔记模板.md",
+      "fileNameFormat": {
+        "enabled": true,
+        "format": "AI大模型面试题/01_基础理论/{{VALUE:title}}"
+      },
+      "folder": {
+        "enabled": false,
+        "folders": [],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "appendLink": false,
+      "openFile": true,
+      "openFileInMode": "default",
+      "fileExistsMode": "Increment the file name",
+      "setFileExistsBehavior": true,
+      "fileOpening": {
+        "location": "same-tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "onePageInputOverride": "always"
+    },
+    {
+      "id": "qa-new-technical-topic",
+      "name": "新建技术专题",
+      "type": "Template",
+      "command": true,
+      "templatePath": "Templates/技术专题模板.md",
+      "fileNameFormat": {
+        "enabled": true,
+        "format": "AI开发实战/K2-技术方法与实现/应用技术/{{VALUE:title}}"
+      },
+      "folder": {
+        "enabled": false,
+        "folders": [],
+        "chooseWhenCreatingNote": false,
+        "createInSameFolderAsActiveFile": false,
+        "chooseFromSubfolders": false
+      },
+      "appendLink": false,
+      "openFile": true,
+      "openFileInMode": "default",
+      "fileExistsMode": "Increment the file name",
+      "setFileExistsBehavior": true,
+      "fileOpening": {
+        "location": "same-tab",
+        "direction": "vertical",
+        "mode": "default",
+        "focus": true
+      },
+      "onePageInputOverride": "always"
+    }
+  ],
   "inputPrompt": "single-line",
   "devMode": false,
-  "templateFolderPath": "90_SYSTEM/Templates",
+  "templateFolderPath": "Templates",
   "announceUpdates": "all",
   "version": "2.8.0",
   "globalVariables": {},
-  "onePageInputEnabled": false,
+  "onePageInputEnabled": true,
   "disableOnlineFeatures": true,
-  "enableRibbonIcon": false,
+  "enableRibbonIcon": true,
   "showCaptureNotification": true,
   "showInputCancellationNotification": false,
   "enableTemplatePropertyTypes": false,

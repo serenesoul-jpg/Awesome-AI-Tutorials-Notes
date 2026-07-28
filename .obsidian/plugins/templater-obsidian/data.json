@@ -1,6 +1,6 @@
 {
   "command_timeout": 5,
-  "templates_folder": "90_SYSTEM/Templates",
+  "templates_folder": "Templates",
   "templates_pairs": [
     [
       "",
@@ -15,8 +15,12 @@
   "enable_folder_templates": true,
   "folder_templates": [
     {
-      "folder": "90_SYSTEM/Templates",
-      "template": "90_SYSTEM/Templates/案例分析模板.md"
+      "folder": "AI大模型面试题",
+      "template": "Templates/面试题笔记模板.md"
+    },
+    {
+      "folder": "AI开发实战",
+      "template": "Templates/学习笔记模板.md"
     },
     {
       "folder": "",
