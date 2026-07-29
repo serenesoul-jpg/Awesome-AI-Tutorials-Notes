@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "1422b3c95a6c047c",
+        "id": "4509724f8bf84da7",
         "type": "tabs",
         "children": [
           {
-            "id": "2eb306fdedff503c",
+            "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Numpy基础/生命游戏代码说明.md",
+                "file": "AI Agent相关/我瞥见了AI 智能体的下一个形态：自组织的蜂群.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "生命游戏代码说明"
+              "title": "我瞥见了AI 智能体的下一个形态：自组织的蜂群"
             }
           }
         ]
@@ -112,7 +112,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 309.5
+    "width": 259.5
   },
   "right": {
     "id": "aa9b0a70b40686fa",
@@ -192,7 +192,7 @@
                 "initialAgentId": "codex-acp"
               },
               "icon": "bot-message-square",
-              "title": "您好"
+              "title": "请问你觉得我适合做什么方向的岗位呢"
             }
           }
         ],
@@ -256,13 +256,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Numpy基础/生命游戏代码说明.md",
+                "file": "AI Agent相关/我瞥见了AI 智能体的下一个形态：自组织的蜂群.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "生命游戏代码说明 的大纲"
+              "title": "我瞥见了AI 智能体的下一个形态：自组织的蜂群 的大纲"
             }
           },
           {
@@ -282,7 +282,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 507.5
+    "width": 590.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -307,22 +307,46 @@
       "pdf-plus:PDF++: Toggle auto-paste": false,
       "homepage:Open homepage": false,
       "templater-obsidian:Templater": false,
-      "copilot:Open Copilot Chat": false,
       "agent-client:Open agent client": false
     }
   },
-  "active": "2eb306fdedff503c",
+  "active": "b33aa1754478bb4f",
   "lastOpenFiles": [
-    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
-    "Datawhale课程/有关链接.md",
-    "深度学习实践/深度学习.md",
-    "机器学习实践/西瓜书代码实战.md",
+    "AI Agent相关/很久没读过这么通透的Agent的文章了。.md",
+    "行业研究/2026-top-tech-trends.pdf",
+    "AI Agent相关/我瞥见了AI 智能体的下一个形态：自组织的蜂群.md",
+    "行业研究/招聘岗位/字节跳动/字节跳动AI相关岗位整理_2026-07-29.md",
+    "Linxdo好文/【拯救 5.6 Sol（1）】开箱即用、快速高效、减少上下文腐烂的Codex子代理实践.md",
+    "Linxdo好文/【拯救 5.6 Sol（2）】让 Codex 又快又准的原生模型工具.md",
     "机器学习实践/机器学习.md",
-    "深度学习实践/LeeDL_Tutorial_v.1.2.4.pdf",
-    "Datawhale课程/学习路线-清洗版.md",
-    "Templates/学习笔记模板.md",
-    "深度学习实践/未命名.md",
-    "深度学习实践",
+    "英语/英语《常用词根词缀》.pdf",
+    "英语/新托福核心必备10000词.pdf",
+    "英语",
+    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
+    "行业研究/招聘岗位/字节跳动/字节跳动顶尖人才专项研究_2026-07-29.md",
+    "行业研究/招聘岗位/顶尖人才计划研究/国内大厂顶尖AI人才计划与岗位需求研究报告_2026-07-29.md",
+    "行业研究/招聘岗位/顶尖人才计划研究/00_国内大厂顶尖人才计划研究索引_2026-07-29.md",
+    "行业研究/招聘岗位/顶尖人才计划研究.zip",
+    "AI Agent相关",
+    "行业研究/招聘岗位/顶尖人才计划研究/10_字节跳动_AI相关岗位_2026-07-29.raw.json",
+    "行业研究/招聘岗位/顶尖人才计划研究/10_字节跳动_AI相关岗位_2026-07-29.csv",
+    "行业研究/招聘岗位/顶尖人才计划研究/10_字节跳动_AI相关岗位整理_2026-07-29.md",
+    "行业研究/招聘岗位/顶尖人才计划研究/10_字节跳动_顶尖人才与Seed相关岗位_2026-07-29.raw.json",
+    "行业研究/招聘岗位/顶尖人才计划研究/10_字节跳动_顶尖人才与Seed相关岗位_2026-07-29.csv",
+    "行业研究/招聘岗位/顶尖人才计划研究/10_字节跳动_顶尖人才专项研究_2026-07-29.md",
+    "行业研究/字节跳动AI产品调研/时隔四年，字节跳动CEO梁汝波再发全员信.md",
+    "行业研究/字节跳动AI产品调研/互联网行业研究：字节全面进军Coding和Agent，多模态seedance2.5提质增效-证券之星.md",
+    "行业研究/字节跳动AI产品调研/字节AI深度：矢志登万仞 厚积起风云__新浪财经_新浪网.md",
+    "Github/有关链接.md",
+    "Linxdo好文/AI 时代的思维框架.md",
+    "云顶周例会/周例会链接.md",
+    "深度学习实践/深度学习.md",
+    "Linxdo好文/未命名.md",
+    "Templates/技术专题模板.md",
+    "Templates/面试题笔记模板.md",
+    "机器学习实践/西瓜书代码实战.md",
+    "Numpy基础/生命游戏代码说明.md",
+    "Pandas基础/Pandas.md",
     "机器学习实践/src/de17622c-0887-46d8-a32a-ee8da80a7c54.png",
     "机器学习实践/src/cd28bdb3dab6a33f137ceb4fde2527b14e4e6a41f8ef0bc8a6957dcd2324c840.jpg",
     "机器学习实践/src/82a1f7c37889cc9d03a7ca97b56db6c796fed916d2e2576577d97586c52c80ed.jpg",
@@ -330,31 +354,6 @@
     "机器学习实践/src/88dcdba0d98766b40896dfbf1809ed4456b85dc1e17a6e5b9ac952830760ab1d.jpg",
     "机器学习实践/src/80b58c8d6044a0f0a6c38b32de319994a570a5f40400a2bc30046f7fcb339fcb.jpg",
     "机器学习实践/src/1f9174e32387cd4dbc0212efbde06eada8173c937666927d4287155d8cc6f988.jpg",
-    "机器学习实践/src",
-    "README.md",
-    "Inbox.md",
-    "00_HOME.md",
-    "Pandas基础/Pandas.md",
-    "机器学习实践/未命名.md",
-    "机器学习实践",
-    "Numpy基础/Numpy.md",
-    "Numpy基础/生命游戏代码说明.md",
-    "Pandas基础/未命名.md",
-    "Numpy基础/__pycache__/life_game.cpython-311.pyc",
-    "Numpy基础/__pycache__",
-    "Pandas基础",
-    "字节跳动AI产品调研",
-    "Numpy基础/life_game.py",
-    "Python基础/Python.md",
-    "Templates/面试题笔记模板.md",
-    "Templates/技术专题模板.md",
-    "Numpy基础",
-    "copilot/copilot-conversations/Datawhale课程整理@20260728_112257.md",
-    "copilot/copilot-custom-prompts/Generate table of contents.md",
-    "copilot/copilot-custom-prompts/Fix grammar and spelling.md",
-    "copilot/copilot-custom-prompts/Explain like I am 5.md",
-    "copilot/copilot-custom-prompts/Emojify.md",
-    "copilot/copilot-custom-prompts/Clip YouTube Transcript.md",
     "Python基础/learn-python-the-smart-way-v2/docs/images/poster/ChatGPT文本检测Baseline逐行精讲.jpg",
     "Python基础/learn-python-the-smart-way-v2/docs/images/poster/AI4Sci竞赛Python语法复习.png",
     "Python基础/learn-python-the-smart-way-v2/docs/images/notes/moriko森林子.jpg",

@@ -1,0 +1,1145 @@
+{
+  "version": 1,
+  "sessionId": "019fab74-485b-7162-b51b-60501dbf3870",
+  "agentId": "codex-acp",
+  "messages": [
+    {
+      "id": "8947e033-c20f-479e-b9dc-9d994485dfbd",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "请问你觉得我适合做什么方向的岗位呢",
+          "autoMentionContext": {
+            "noteName": "字节跳动AI相关岗位整理_2026-07-29",
+            "notePath": "行业研究/招聘岗位/字节跳动/字节跳动AI相关岗位整理_2026-07-29.md"
+          }
+        },
+        {
+          "type": "resource_link",
+          "uri": "file:///D:/Users/liuch/Desktop/大二下/武汉大学-刘畅-奇绩简历-创业者关系方向.pdf",
+          "name": "武汉大学-刘畅-奇绩简历-创业者关系方向.pdf",
+          "mimeType": "application/pdf",
+          "size": 201647
+        },
+        {
+          "type": "resource_link",
+          "uri": "file:///D:/Users/liuch/Desktop/大二上/武汉大学-刘畅-产品经理简历.docx",
+          "name": "武汉大学-刘畅-产品经理简历.docx",
+          "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+          "size": 23228
+        }
+      ],
+      "timestamp": "2026-07-29T09:44:44.476Z"
+    },
+    {
+      "id": "968fac44-b74e-4158-bfee-97a7e1a31e55",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "我会先读取你提到的岗位整理笔记和两份简历内容，再基于“岗位要求 × 你的经历证据”给出更适合的方向判断。这里会用 PDF 和 Documents 技能来抽取简历信息。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:46:01.738Z"
+    },
+    {
+      "id": "2bf3c88c-5418-4848-a683-baa9320f7400",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_clKhqOnKizZtMiYde1sjxrxh",
+          "title": "Get-Content -Raw 'C:\\Users\\liuch\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.727.11326\\skills\\documents\\SKILL.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_clKhqOnKizZtMiYde1sjxrxh",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318366217,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-Command",
+              "Get-Content -Raw 'C:\\Users\\liuch\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.727.11326\\skills\\documents\\SKILL.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -Raw 'C:\\Users\\liuch\\.codex\\plugins\\cache\\openai-primary-runtime\\documents\\26.727.11326\\skills\\documents\\SKILL.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:46:06.619Z"
+    },
+    {
+      "id": "f296d61a-9dc7-4e5a-9f0f-88f81e69dbe9",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_1fepryCfDrUDYXEFKmdCB88J",
+          "title": "Get-Content -Raw 'C:\\Users\\liuch\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.727.11326\\skills\\pdf\\SKILL.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_1fepryCfDrUDYXEFKmdCB88J",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318366236,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-Command",
+              "Get-Content -Raw 'C:\\Users\\liuch\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.727.11326\\skills\\pdf\\SKILL.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -Raw 'C:\\Users\\liuch\\.codex\\plugins\\cache\\openai-primary-runtime\\pdf\\26.727.11326\\skills\\pdf\\SKILL.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "我已经确认需要的技能流程；接下来直接抽取文本，不做任何文件修改。刚才 PowerShell 启动时触发了本机 conda profile 的编码报错，但读取本身可继续，我会用非登录 shell 绕开它。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:46:06.619Z"
+    },
+    {
+      "id": "535e501f-21cd-4059-911a-4e04b989eea8",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_MBGPlAhf50e41x86m3cLYPBh",
+          "title": "Get-Content -Raw 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位整理_2026-07-29.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_MBGPlAhf50e41x86m3cLYPBh",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318481206,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -Raw 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位整理_2026-07-29.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -Raw 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位整理_2026-07-29.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:48:01.228Z"
+    },
+    {
+      "id": "0a408d0d-5fc0-4af2-b00a-2657ab20f42c",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_coH96Qd0J77NSKpgLr30pRrc",
+          "title": "$doc='D:\\Users\\liuch\\Desktop\\大二上\\武汉大学-刘畅-产品经理简历.docx'; $tmp=Join-Path $env:TEMP ('docx_extract_'+[guid]::NewGuid().ToString()); New-Item -ItemType Directory -Path $tmp | Out-Null; Expand-Archive -LiteralPath $doc -DestinationPath $tmp; [xml]$x=Get-Content -Raw (Join-Path $tmp 'word\\document.xml'); $ns=New-Object System.Xml.XmlNamespaceManager($x.NameTable); $ns.AddNamespace('w','http://schemas.openxmlformats.org/wordprocessingml/2006/main'); $paras=$x.SelectNodes('//w:p',$ns); foreach($p in $paras){ $texts=$p.SelectNodes('.//w:t',$ns) | ForEach-Object { $_.'#text' }; if($texts){ ($texts -join '') } }; Remove-Item -Recurse -Force $tmp",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_coH96Qd0J77NSKpgLr30pRrc",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318481215,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$doc='D:\\Users\\liuch\\Desktop\\大二上\\武汉大学-刘畅-产品经理简历.docx'; $tmp=Join-Path $env:TEMP ('docx_extract_'+[guid]::NewGuid().ToString()); New-Item -ItemType Directory -Path $tmp | Out-Null; Expand-Archive -LiteralPath $doc -DestinationPath $tmp; [xml]$x=Get-Content -Raw (Join-Path $tmp 'word\\document.xml'); $ns=New-Object System.Xml.XmlNamespaceManager($x.NameTable); $ns.AddNamespace('w','http://schemas.openxmlformats.org/wordprocessingml/2006/main'); $paras=$x.SelectNodes('//w:p',$ns); foreach($p in $paras){ $texts=$p.SelectNodes('.//w:t',$ns) | ForEach-Object { $_.'#text' }; if($texts){ ($texts -join '') } }; Remove-Item -Recurse -Force $tmp"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$doc='D:\\Users\\liuch\\Desktop\\大二上\\武汉大学-刘畅-产品经理简历.docx'; $tmp=Join-Path $env:TEMP ('docx_extract_'+[guid]::NewGuid().ToString()); New-Item -ItemType Directory -Path $tmp | Out-Null; Expand-Archive -LiteralPath $doc -DestinationPath $tmp; [xml]$x=Get-Content -Raw (Join-Path $tmp 'word\\document.xml'); $ns=New-Object System.Xml.XmlNamespaceManager($x.NameTable); $ns.AddNamespace('w','http://schemas.openxmlformats.org/wordprocessingml/2006/main'); $paras=$x.SelectNodes('//w:p',$ns); foreach($p in $paras){ $texts=$p.SelectNodes('.//w:t',$ns) | ForEach-Object { $_.'#text' }; if($texts){ ($texts -join '') } }; Remove-Item -Recurse -Force $tmp"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:48:01.228Z"
+    },
+    {
+      "id": "e8dd4e30-9f33-43bd-b66c-7e573b57dfc0",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Ul5QmH6klmqs1gewtCQyEviF",
+          "title": "pdftotext -layout 'D:\\Users\\liuch\\Desktop\\大二下\\武汉大学-刘畅-奇绩简历-创业者关系方向.pdf' -",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_Ul5QmH6klmqs1gewtCQyEviF",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318481237,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "pdftotext -layout 'D:\\Users\\liuch\\Desktop\\大二下\\武汉大学-刘畅-奇绩简历-创业者关系方向.pdf' -"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "pdftotext -layout 'D:\\Users\\liuch\\Desktop\\大二下\\武汉大学-刘畅-奇绩简历-创业者关系方向.pdf' -"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "简历里最强的共同线索已经很明显：AI 产品理解、Agent/RAG 项目落地、赛事/社群/生态运营、以及一定工程实现能力。为了把建议落到字节岗位上，我再从完整 CSV 里筛出与你更相关的产品、解决方案、运营、FDE/开发者生态类岗位。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:48:01.262Z"
+    },
+    {
+      "id": "455fdffc-ae7a-45c9-bd26-25e840c31204",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_V48EkAMxn8oDo2Aw9jN7cSMj",
+          "title": "Get-ChildItem -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动' | Select-Object Name,Length,LastWriteTime | Format-Table -AutoSize",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_V48EkAMxn8oDo2Aw9jN7cSMj",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318622026,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-ChildItem -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动' | Select-Object Name,Length,LastWriteTime | Format-Table -AutoSize"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-ChildItem -LiteralPath 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动' | Select-Object Name,Length,LastWriteTime | Format-Table -AutoSize"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:50:22.051Z"
+    },
+    {
+      "id": "9f58c6b9-100d-4170-8f55-b86423dbbb8d",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_ZyZg26co5L8ZSedp6qiv8MAM",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.title -match '产品|解决方案|运营|FDE|Field|开发者|MaaS|方舟|Agent' -or $_.description -match '开发者|客户|解决方案|落地|生态|Agent|RAG' -or $_.requirement -match '产品|解决方案|运营|客户|开发者|Agent|RAG' } | Select-Object -First 80 title,category,city,job_type,publish_time,position_id,url | Format-List",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_ZyZg26co5L8ZSedp6qiv8MAM",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318622064,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.title -match '产品|解决方案|运营|FDE|Field|开发者|MaaS|方舟|Agent' -or $_.description -match '开发者|客户|解决方案|落地|生态|Agent|RAG' -or $_.requirement -match '产品|解决方案|运营|客户|开发者|Agent|RAG' } | Select-Object -First 80 title,category,city,job_type,publish_time,position_id,url | Format-List"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.title -match '产品|解决方案|运营|FDE|Field|开发者|MaaS|方舟|Agent' -or $_.description -match '开发者|客户|解决方案|落地|生态|Agent|RAG' -or $_.requirement -match '产品|解决方案|运营|客户|开发者|Agent|RAG' } | Select-Object -First 80 title,category,city,job_type,publish_time,position_id,url | Format-List"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "CSV 的字段名和我预想不一样，刚才筛选没有命中。我会先看表头，再按真实字段做一次岗位匹配。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:50:22.086Z"
+    },
+    {
+      "id": "081bff3d-e26e-4411-9031-56c134f0ca59",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Rw3h3mUQ28IKHblJsiUtah97",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; $row=Import-Csv -LiteralPath $csv | Select-Object -First 1; $row.PSObject.Properties.Name",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_Rw3h3mUQ28IKHblJsiUtah97",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318638053,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; $row=Import-Csv -LiteralPath $csv | Select-Object -First 1; $row.PSObject.Properties.Name"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; $row=Import-Csv -LiteralPath $csv | Select-Object -First 1; $row.PSObject.Properties.Name"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:50:38.062Z"
+    },
+    {
+      "id": "18b6698e-18b5-4a21-9396-bb0f1907a41c",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Mr4soyNfOW2ihvWXKkmbfAr1",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; $row=Import-Csv -LiteralPath $csv | Select-Object -First 1; $row.PSObject.Properties.Name",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_Mr4soyNfOW2ihvWXKkmbfAr1",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318638100,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; $row=Import-Csv -LiteralPath $csv | Select-Object -First 1; $row.PSObject.Properties.Name"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; $row=Import-Csv -LiteralPath $csv | Select-Object -First 1; $row.PSObject.Properties.Name"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "岗位表的确是中文字段，而且你打开的 AI 岗位清单大量是社招正式岗。我的判断会区分“长期方向适配”和“现在投实习/校招该怎么包装”，避免把 3-5 年经验的 JD 直接当成当前可投门槛。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:50:38.114Z"
+    },
+    {
+      "id": "050bd9a2-c473-45e4-8b9d-759967e71e59",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_5B3ioOF2v3RhQ1FMquaiKFgS",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品经理|产品解决方案|解决方案架构师|应用策略|训练平台|MaaS|火山方舟|豆包|Agent' -or $_.'岗位职责' -match '开发者|客户|解决方案|RAG|Agent|评测|知识库|工作流|生态' } | Select-Object -First 40 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_5B3ioOF2v3RhQ1FMquaiKFgS",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318661233,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品经理|产品解决方案|解决方案架构师|应用策略|训练平台|MaaS|火山方舟|豆包|Agent' -or $_.'岗位职责' -match '开发者|客户|解决方案|RAG|Agent|评测|知识库|工作流|生态' } | Select-Object -First 40 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品经理|产品解决方案|解决方案架构师|应用策略|训练平台|MaaS|火山方舟|豆包|Agent' -or $_.'岗位职责' -match '开发者|客户|解决方案|RAG|Agent|评测|知识库|工作流|生态' } | Select-Object -First 40 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:51:01.256Z"
+    },
+    {
+      "id": "00b7596d-3cf2-49b1-8701-3a91a6423b53",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_Ez4D1T4czpEAKuWAhGjhbKEk",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'招聘类型' -match '实习|校招' -or $_.'岗位名称' -match '实习|校招' } | Select-Object -First 60 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_Ez4D1T4czpEAKuWAhGjhbKEk",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318661340,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'招聘类型' -match '实习|校招' -or $_.'岗位名称' -match '实习|校招' } | Select-Object -First 60 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'招聘类型' -match '实习|校招' -or $_.'岗位名称' -match '实习|校招' } | Select-Object -First 60 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:51:01.356Z"
+    },
+    {
+      "id": "6a06b206-160c-49b5-8ec7-dd87b0743c00",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_U02I6YAjtnf4uZAc7IQzpja0",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品|创业|生态|运营|Agent|AI|大模型|解决方案|研究|PM' -or $_.'岗位职责' -match '创业|生态|开发者|Agent|产品|解决方案|大模型|AI' } | Select-Object -First 40 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_U02I6YAjtnf4uZAc7IQzpja0",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318661482,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品|创业|生态|运营|Agent|AI|大模型|解决方案|研究|PM' -or $_.'岗位职责' -match '创业|生态|开发者|Agent|产品|解决方案|大模型|AI' } | Select-Object -First 40 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品|创业|生态|运营|Agent|AI|大模型|解决方案|研究|PM' -or $_.'岗位职责' -match '创业|生态|开发者|Agent|产品|解决方案|大模型|AI' } | Select-Object -First 40 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "我现在会看几类“最可能匹配”的 JD 细节：火山方舟产品、评测/策略产品、开发者/生态运营、解决方案。这样最后不会只给抽象方向，而是能说清楚每类岗位为什么适合或不适合。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:51:01.493Z"
+    },
+    {
+      "id": "076aec09-adf4-4398-a824-8abebd14e917",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_2isFZvugj3XwGHIYFsepMtpS",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; $names=@('大模型专家社区运营 - AI数据与安全','大语言模型评测产品经理-Seed','大模型数据产品/分析师-AI数据与安全','策略运营专家-AI数据服务平台','大模型培训-CQC'); Import-Csv -LiteralPath $csv | Where-Object { $names -contains $_.'岗位名称' } | Select-Object '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_2isFZvugj3XwGHIYFsepMtpS",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318690749,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; $names=@('大模型专家社区运营 - AI数据与安全','大语言模型评测产品经理-Seed','大模型数据产品/分析师-AI数据与安全','策略运营专家-AI数据服务平台','大模型培训-CQC'); Import-Csv -LiteralPath $csv | Where-Object { $names -contains $_.'岗位名称' } | Select-Object '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动顶尖人才与Seed相关岗位_2026-07-29.csv'; $names=@('大模型专家社区运营 - AI数据与安全','大语言模型评测产品经理-Seed','大模型数据产品/分析师-AI数据与安全','策略运营专家-AI数据服务平台','大模型培训-CQC'); Import-Csv -LiteralPath $csv | Where-Object { $names -contains $_.'岗位名称' } | Select-Object '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:51:30.765Z"
+    },
+    {
+      "id": "598de928-5fd4-42c9-b5ea-44980a5dd3cf",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_W8GQCro53mcuPRKDtzuuWGrM",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; $names=@('豆包AI大模型训练平台产品经理-火山方舟MaaS','豆包AI大模型应用策略产品经理-火山方舟MaaS','豆包AI大模型产品经理（评测方向）-火山方舟MaaS','豆包AI大模型产品经理-火山方舟MaaS','研发平台AI产品经理-Dev Infra','AI产品经理-Dev Infra','校企合作解决方案架构师-火山引擎'); Import-Csv -LiteralPath $csv | Where-Object { $names -contains $_.'岗位名称' } | Select-Object '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_W8GQCro53mcuPRKDtzuuWGrM",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318690769,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; $names=@('豆包AI大模型训练平台产品经理-火山方舟MaaS','豆包AI大模型应用策略产品经理-火山方舟MaaS','豆包AI大模型产品经理（评测方向）-火山方舟MaaS','豆包AI大模型产品经理-火山方舟MaaS','研发平台AI产品经理-Dev Infra','AI产品经理-Dev Infra','校企合作解决方案架构师-火山引擎'); Import-Csv -LiteralPath $csv | Where-Object { $names -contains $_.'岗位名称' } | Select-Object '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; $names=@('豆包AI大模型训练平台产品经理-火山方舟MaaS','豆包AI大模型应用策略产品经理-火山方舟MaaS','豆包AI大模型产品经理（评测方向）-火山方舟MaaS','豆包AI大模型产品经理-火山方舟MaaS','研发平台AI产品经理-Dev Infra','AI产品经理-Dev Infra','校企合作解决方案架构师-火山引擎'); Import-Csv -LiteralPath $csv | Where-Object { $names -contains $_.'岗位名称' } | Select-Object '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "从 JD 细节看，你最有竞争力的不是纯算法岗，而是“懂 AI 技术的产品/策略/生态复合型岗位”。我再补一眼产品运营、数据产品、FDE 相关项，确认有没有更容易从实习切入的入口。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:51:30.782Z"
+    },
+    {
+      "id": "b6d757ec-7b65-44fd-b5d5-12b2c719d989",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_ckDr0rSoRcryH6xDAtYNLm8m",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'类别' -match '运营|产品运营|销售支持' -or $_.'岗位名称' -match '运营|社区|生态|开发者|FDE|客户成功|产品专家|培训' -or $_.'命中关键词' -match 'FDE' } | Select-Object -First 80 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_ckDr0rSoRcryH6xDAtYNLm8m",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318707235,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'类别' -match '运营|产品运营|销售支持' -or $_.'岗位名称' -match '运营|社区|生态|开发者|FDE|客户成功|产品专家|培训' -or $_.'命中关键词' -match 'FDE' } | Select-Object -First 80 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'类别' -match '运营|产品运营|销售支持' -or $_.'岗位名称' -match '运营|社区|生态|开发者|FDE|客户成功|产品专家|培训' -or $_.'命中关键词' -match 'FDE' } | Select-Object -First 80 '岗位名称','类别','招聘类型','Base城市','发布时间','命中关键词','官方链接' | Format-Table -Wrap -AutoSize"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:51:47.251Z"
+    },
+    {
+      "id": "c2822efb-e14c-4056-ba63-5cbd678d3e50",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_ftYE0QWBkRa7jeQlLTTB0de9",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品专家|FDE|培训|生态|开发者|社区|客户成功' -or $_.'岗位职责' -match '社区|开发者|生态|培训|客户成功|客户侧|工具|插件|Skill' } | Select-Object -First 30 '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_ftYE0QWBkRa7jeQlLTTB0de9",
+            "turn_id": "019fad43-1d0b-71d2-805a-90d2e34d3544",
+            "started_at_ms": 1785318707263,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品专家|FDE|培训|生态|开发者|社区|客户成功' -or $_.'岗位职责' -match '社区|开发者|生态|培训|客户成功|客户侧|工具|插件|Skill' } | Select-Object -First 30 '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Where-Object { $_.'岗位名称' -match '产品专家|FDE|培训|生态|开发者|社区|客户成功' -or $_.'岗位职责' -match '社区|开发者|生态|培训|客户成功|客户侧|工具|插件|Skill' } | Select-Object -First 30 '岗位名称','Base城市','岗位职责','任职要求','官方链接' | Format-List"
+              }
+            ],
+            "source": "agent"
+          }
+        },
+        {
+          "type": "text",
+          "text": "基于你打开的 [[字节跳动AI相关岗位整理_2026-07-29]] 和两份简历，我的判断是：\n\n你最适合的主方向是 **AI 技术产品经理 / Agent & RAG 平台产品 / 开发者工具产品**。  \n不是纯算法，也不是纯运营。你的优势在“能理解技术、能做产品定义、能自己推进 MVP、还能组织生态和培训”，这很适合大模型平台、Agent 工具、AI 应用平台、AI 评测产品这类岗位。\n\n**推荐排序**\n\n| 优先级 | 方向 | 适配度 | 原因 |\n|---|---:|---:|---|\n| 1 | AI 技术产品经理 / Agent 产品经理 | 很高 | 你有 GraphRAG、Agent 培训、AI 智能体赛事、全栈 MVP，经验证据完整 |\n| 2 | 大模型评测 / 应用策略产品经理 | 高 | 你的知识图谱、RAG、AI for Science、论文经历能支撑“评测体系、Benchmark、效果分析” |\n| 3 | AI 开发者生态 / 专家社区 / 培训运营 | 高 | 你运营 800+ AI 创业者社群、火山杯 1000+ 学生、WaytoAGI 合作，很有生态资源能力 |\n| 4 | AI 解决方案 / FDE / 校企合作方案 | 中高 | 你有校企合作、医疗 RAG、AI 教育资源，但 ToB 商业项目经验还不够深 |\n| 5 | 纯算法 / AI Infra 后端研发 | 中低 | 你有技术理解和项目，但还没体现足够强的算法论文、系统工程、分布式/训练平台深度 |\n\n我会建议你把职业定位写成：\n\n> **AI 技术产品经理方向，聚焦 Agent/RAG/大模型评测/开发者工具，兼具产品定义、工程落地和开发者生态运营能力。**\n\n如果投字节，优先看这些 JD 类型：**豆包AI大模型产品经理-火山方舟MaaS、豆包AI大模型应用策略产品经理、豆包AI大模型产品经理（评测方向）、AI产品经理-Dev Infra、大语言模型评测产品经理-Seed、大模型专家社区运营**。\n\n你现在最大的短板不是“经历不够”，而是简历叙事容易分散：一会儿创业者关系，一会儿产品经理，一会儿全栈开发。建议准备两个版本：\n\n1. **主投产品版**：标题写“AI 技术产品经理实习生”，突出 GraphRAG、Agent 赛事、NewsPulse、产品文档、MVP、评测指标。\n2. **备投生态版**：标题写“AI 开发者生态/创业者关系/产品运营”，突出武汉 AI 圈、WaytoAGI、火山杯、校企合作、社群增长。\n\n一句话结论：**你最该走“AI 产品 + Agent/RAG + 开发者生态”的复合路线，而不是把自己包装成纯产品、纯运营或纯算法。**"
+        }
+      ],
+      "timestamp": "2026-07-29T09:51:47.288Z"
+    },
+    {
+      "id": "d71d04e8-a474-45c5-96fc-70a2bc48e4ab",
+      "role": "user",
+      "content": [
+        {
+          "type": "text_with_context",
+          "text": "如何规划，考虑到岗位变动行业发展，之后的胜率更大？",
+          "autoMentionContext": {
+            "noteName": "我瞥见了AI 智能体的下一个形态：自组织的蜂群",
+            "notePath": "AI Agent相关/我瞥见了AI 智能体的下一个形态：自组织的蜂群.md"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:54:13.240Z"
+    },
+    {
+      "id": "bcecfd01-c694-4a04-ad8c-a57ac106d0dd",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "我会先看你提到的智能体“自组织蜂群”笔记，再结合现有字节岗位表和当前行业信号，给你一套面向 1-2 年胜率的路线，而不是只给静态岗位建议。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:54:25.385Z"
+    },
+    {
+      "id": "e387b03a-7300-47bf-afc8-e761b978e86e",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_0iU9PBmVXIjdCM5pbHzq1Jyu",
+          "title": "Get-Content -Raw 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI Agent相关\\我瞥见了AI 智能体的下一个形态：自组织的蜂群.md'",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_0iU9PBmVXIjdCM5pbHzq1Jyu",
+            "turn_id": "019fad4b-ca7d-7473-b64e-4af63cebf0d7",
+            "started_at_ms": 1785318872365,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "Get-Content -Raw 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI Agent相关\\我瞥见了AI 智能体的下一个形态：自组织的蜂群.md'"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "Get-Content -Raw 'D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\AI Agent相关\\我瞥见了AI 智能体的下一个形态：自组织的蜂群.md'"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:54:49.734Z"
+    },
+    {
+      "id": "64022b1f-7933-4897-b9ce-14656834d6d5",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "call_YrZn6Lh04Lj4BwYQEp0isk7U",
+          "title": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Group-Object '类别' | Sort-Object Count -Descending | Select-Object Name,Count | Format-Table -AutoSize",
+          "status": "completed",
+          "kind": "execute",
+          "content": [],
+          "rawInput": {
+            "call_id": "call_YrZn6Lh04Lj4BwYQEp0isk7U",
+            "turn_id": "019fad4b-ca7d-7473-b64e-4af63cebf0d7",
+            "started_at_ms": 1785318872403,
+            "command": [
+              "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+              "-NoProfile",
+              "-Command",
+              "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Group-Object '类别' | Sort-Object Count -Descending | Select-Object Name,Count | Format-Table -AutoSize"
+            ],
+            "cwd": "D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes",
+            "parsed_cmd": [
+              {
+                "type": "unknown",
+                "cmd": "$csv='D:\\Users\\liuch\\Desktop\\2026暑\\Awesome-AI-Tutorials-Notes\\行业研究\\招聘岗位\\字节跳动\\字节跳动AI相关岗位_2026-07-29.csv'; Import-Csv -LiteralPath $csv | Group-Object '类别' | Sort-Object Count -Descending | Select-Object Name,Count | Format-Table -AutoSize"
+              }
+            ],
+            "source": "agent"
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:54:49.734Z"
+    },
+    {
+      "id": "2a786ddd-7729-4684-b3a5-694e011fd654",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0ff269726cafd6c8016a69cddec87881909e0f43260e6030a5",
+          "title": "Searching for: Anthropic how we built our multi-agent research system 2025, OpenAI Agents SDK responses API tools MCP 2025 official, Gartner agentic AI 2025 2026 top strategic technology trends",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "Anthropic how we built our multi-agent research system 2025",
+            "action": {
+              "type": "search",
+              "query": "Anthropic how we built our multi-agent research system 2025",
+              "queries": [
+                "Anthropic how we built our multi-agent research system 2025",
+                "OpenAI Agents SDK responses API tools MCP 2025 official",
+                "Gartner agentic AI 2025 2026 top strategic technology trends"
+              ]
+            }
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:54:49.734Z"
+    },
+    {
+      "id": "6f5fad2b-0476-4c40-8d24-3b5f4a965072",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0ff269726cafd6c8016a69cde780ec8190b28f294357971e7b",
+          "title": "Opening: https://www.anthropic.com/engineering/multi-agent-research-system",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "https://www.anthropic.com/engineering/multi-agent-research-system",
+            "action": {
+              "type": "open_page",
+              "url": "https://www.anthropic.com/engineering/multi-agent-research-system"
+            }
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T09:54:49.734Z"
+    },
+    {
+      "id": "69ec2e69-9052-4409-9b89-3d4ccdca8604",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0ff269726cafd6c8016a69cdeb8f988190b2bf9a515f85fa07",
+          "title": "Searching for: Model Context Protocol official Anthropic introduced November 2024 MCP, OpenAI MCP support responses API official 2025",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "Model Context Protocol official Anthropic introduced November 2024 MCP",
+            "action": {
+              "type": "search",
+              "query": "Model Context Protocol official Anthropic introduced November 2024 MCP",
+              "queries": [
+                "Model Context Protocol official Anthropic introduced November 2024 MCP",
+                "OpenAI MCP support responses API official 2025"
+              ]
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "我的建议：**把自己规划成“AI Agent 产品/平台型人才”，而不是押注某一个具体岗位名。** 岗位名会变，真正抗变的是这组能力：懂 Agent/RAG/评测/工具调用，能把复杂业务拆成可执行流程，还能连接用户、开发者、算法和工程团队。\n\n[[我瞥见了AI 智能体的下一个形态：自组织的蜂群]] 里最值得你吃透的不是“蜂群”这个概念，而是三个工程化关键词：**任务拆解、结构化汇合、协作评测**。这正好对应未来更稀缺的岗位。\n\n| 时间 | 主攻目标 | 你要形成的证据 |\n|---|---|---|\n| 未来 3 个月 | AI Agent/RAG 产品实习入口 | 1 个可演示 Agent 产品、1 份 PRD、1 份评测报告 |\n| 未来 6-12 个月 | Agent 平台/评测/开发者工具方向 | 做出“任务拆解-工具调用-评测-复盘”的完整项目 |\n| 未来 1-2 年 | AI 技术产品经理 / 解决方案 / FDE 复合岗 | 有真实客户/社群/高校/企业场景落地案例 |\n\n**岗位选择上，我建议你这样押注：**\n\n第一优先级：**AI Agent 产品经理 / AI 技术产品经理**  \n对应字节里的火山方舟 MaaS、Dev Infra、Agent 产品、RAG/Tools/开发者工具类岗位。Gartner 已把 Multiagent Systems 列入 2026 战略技术趋势，企业应用也在从 AI assistant 往 task-specific agents 和 agent ecosystems 迁移。  \n来源：Gartner 2026 技术趋势提到 Multiagent Systems；Gartner 也预测 2026 年 40% 企业应用会集成任务型 AI Agent。  \nhttps://www.gartner.com/en/articles/top-technology-trends-2026  \nhttps://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025\n\n第二优先级：**大模型评测 / 应用策略产品**  \n这类岗位未来会更重要，因为 Agent 真正上线后，企业最关心的不是“能不能 demo”，而是稳定性、成本、可解释、召回质量、工具调用成功率、任务完成率。你的 GraphRAG、知识图谱、AI for Science、论文经历能包装成这条线。\n\n第三优先级：**开发者生态 / AI 社区 / 技术型运营**  \n这是你的低风险入口。你已经有武汉 AI 圈、火山杯、WaytoAGI、校企合作这些资源型经历。它不一定是终局，但很适合帮你进入大模型平台团队，再转产品或解决方案。\n\n**不建议你主押：纯算法、纯后端 AI Infra、泛运营。**  \n纯算法需要更强论文/竞赛/模型训练硬实力；AI Infra 需要分布式、K8s、GPU 调度等深工程背景；泛运营容易被 AI 工具提效后压缩。你最强的是中间层：**技术理解 + 产品抽象 + 生态推进 + 可落地项目**。\n\n接下来你要补的不是更多“AI 热情”，而是 3 个硬证据：\n\n1. **Agent 系统作品**：做一个多 Agent/RAG 项目，包含任务拆解、工具调用、Memory、失败重试、结构化输出。\n2. **评测能力**：给项目做一套指标，比如任务完成率、引用准确率、召回率、人工验收通过率、单任务 token 成本。\n3. **行业场景**：选一个垂直方向深挖，建议优先“教育/科研/医疗知识管理/开发者工具”。你已有履历最容易支撑这些方向。\n\n一句话路线图：\n\n> **用开发者生态和 AI 项目进入场内，用 Agent/RAG/评测产品能力拉开差距，最终定位成懂技术、懂场景、能落地的 AI Agent 平台产品经理。**\n\n你现在最该做的是把简历和作品集统一成这个叙事，而不是同时讲“创业者关系、产品经理、全栈开发、社群运营”四条线。"
+        }
+      ],
+      "timestamp": "2026-07-29T09:54:58.042Z"
+    },
+    {
+      "id": "9abc362f-1b8c-42e6-9b1b-29c317c6d4e8",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "能进的概率大吗"
+        }
+      ],
+      "timestamp": "2026-07-29T10:01:37.507Z"
+    },
+    {
+      "id": "5f0afce4-9f9c-4955-83d5-b0961ff8a3ef",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "坦率说：**如果目标是字节 AI 相关正式社招岗，概率不大；如果目标是字节/火山/飞书 AI 产品或运营类实习，概率是有机会的，而且不是低概率乱投。**\n\n我会这样估：\n\n| 目标 | 当前胜率判断 | 主要原因 |\n|---|---:|---|\n| 字节 AI 产品/Agent 产品实习 | 中等偏高 | 你的项目、火山杯、Agent/RAG、产品经历匹配度不错 |\n| 字节 AI 产品运营/开发者生态实习 | 高一些 | 你有社群、赛事、校企合作、AI 教育生态资源，证据强 |\n| 火山方舟/Seed 评测产品实习 | 中等 | 方向很适合，但需要更硬的评测作品和数据分析证据 |\n| FDE/解决方案实习 | 中等偏低到中等 | 你适合，但 ToB 客户交付和云产品深度还不够 |\n| 社招正式 AI 产品经理 | 低 | JD 多要求 1-5 年正式经验，你现在还是本科阶段 |\n| 纯算法/AI Infra 研发 | 低 | 技术理解有，但还没到岗位要求的工程/算法深度 |\n\n如果只问“能不能进字节”，我觉得你**不是没戏**。你有几个明显加分点：武大、计算机/信管交叉、火山杯、字节训练营、Agent 培训、GraphRAG 项目、AI 社群运营。这些比普通产品实习生简历强不少。\n\n但你现在最大的问题是：**强点分散，缺一个让面试官一眼记住你的主标签。**\n\n你现在应该把自己包装成：\n\n> **AI Agent/RAG 产品实习生，具备产品定义、工程落地、评测意识和开发者生态运营经验。**\n\n如果你接下来 1-2 个月补出一个“可演示 + 有评测报告 + 有真实用户反馈”的 Agent/RAG 作品，投 **AI 产品实习、AI 产品运营、开发者生态、模型评测产品**，我认为胜率会明显上升。\n\n我的判断：  \n**裸投普通通道：有机会但不稳。**  \n**找内推 + 简历聚焦 + 作品集补强：胜率可以到值得重点冲的程度。**  \n**如果能借火山杯/抖音 AI 社/校企合作找到内部团队连接，概率会比海投高很多。**"
+        }
+      ],
+      "timestamp": "2026-07-29T10:01:46.514Z"
+    },
+    {
+      "id": "46ae6cdd-d5a7-4135-a77f-2bd4da4733a4",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "你知道我现在的年龄吗"
+        }
+      ],
+      "timestamp": "2026-07-29T10:02:30.051Z"
+    },
+    {
+      "id": "2b843386-07bd-471b-83ce-5dbfd8b22776",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "不知道你的准确年龄。\n\n我只能从简历里的时间推断：你是 **2024 级本科生**，目前在读大二/大三阶段附近；如果按中国本科常见入学年龄推算，你现在大概率 **19-21 岁**。但这只是推测，不是确定信息。"
+        }
+      ],
+      "timestamp": "2026-07-29T10:02:36.450Z"
+    },
+    {
+      "id": "a433a510-0c9b-46cc-85b1-7c7de1214957",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "那我可能经过一年的努力再进到字节吗"
+        }
+      ],
+      "timestamp": "2026-07-29T10:02:56.687Z"
+    },
+    {
+      "id": "11430977-a3f4-427d-8b06-eac1d4c6ffa9",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "可以，而且**一年后进字节的概率会比现在明显大**，但前提是你这一年不要泛泛“努力”，而是围绕一个明确标签打穿：\n\n> **AI Agent / RAG / 大模型评测方向的技术产品实习生**\n\n你现在的问题不是起点差，而是履历还偏“潜力型”：项目多、组织力强、AI 相关度高，但还缺一个足够硬的代表作证明你能在真实业务里把 AI 产品做深。\n\n一年内最有效的规划是：\n\n| 阶段 | 目标 | 产出 |\n|---|---|---|\n| 0-3 个月 | 补硬作品 | 做 1 个完整 Agent/RAG 产品，带 PRD、Demo、技术架构、评测报告 |\n| 3-6 个月 | 找真实场景 | 在学校/社群/实习公司拿真实用户或业务场景试用，沉淀数据 |\n| 6-9 个月 | 拿相关实习 | 优先 AI 产品、AI 产品运营、开发者生态、模型评测、解决方案实习 |\n| 9-12 个月 | 冲字节 | 用内推 + 作品集 + 业务复盘去投火山方舟、飞书 AI、Dev Infra、Seed 数据/评测 |\n\n你一年后最有希望的入口不是“正式 AI 产品经理”，而是：\n\n1. **AI 产品实习生**\n2. **大模型评测/策略产品实习生**\n3. **AI 产品运营/开发者生态实习生**\n4. **火山/飞书/Seed 相关校招实习转正链路**\n5. **FDE/解决方案助理类实习**\n\n你要特别补三块：\n\n1. **评测能力**：不要只说“做了 Agent”，要能说任务完成率、召回准确率、幻觉率、成本、延迟、失败 case。\n2. **工程可信度**：至少熟悉 RAG、Embedding、向量库、Tool Calling、Workflow、多 Agent 编排、API 调用。\n3. **真实用户反馈**：哪怕是 50 个学生、10 个老师、1 个实验室，只要有真实使用和迭代记录，就比空项目强很多。\n\n我的真实判断：  \n**如果这一年你能拿出 1 个强 AI 产品作品 + 1 段相关实习/真实落地经历 + 找到内推，进字节实习是有现实可能的。**  \n**如果只是继续做很多分散项目，概率不会明显提升。**\n\n你现在最应该做的不是焦虑“能不能进”，而是把一年后的自己塑造成面试官能一句话记住的人：\n\n> “这个同学是做 Agent/RAG 产品落地的，既懂技术，也能做增长和生态。”"
+        }
+      ],
+      "timestamp": "2026-07-29T10:03:04.193Z"
+    },
+    {
+      "id": "d68585a5-6952-475a-a4f0-06f60f1d4988",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "1 个强 AI 产品作品是什么"
+        }
+      ],
+      "timestamp": "2026-07-29T10:03:43.204Z"
+    },
+    {
+      "id": "b03c8411-602a-406b-9d14-8f36c21a5963",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "**1 个强 AI 产品作品**不是“我接了个 API 做了个聊天机器人”，而是：\n\n> 有明确用户场景、有可用 Demo、有产品文档、有技术架构、有评测指标、有真实反馈和迭代记录的 AI 产品。\n\n对你来说，最适合做的强作品应该围绕 **Agent / RAG / 评测 / 教育科研场景**，能承接你已有的 [[我瞥见了AI 智能体的下一个形态：自组织的蜂群]]、GraphRAG、火山杯、AI 社群经历。\n\n我建议你做这个：\n\n## AI Agent 作品方向\n\n**项目名可以是：高校科研 Agent 工作台 / Research Swarm Agent**\n\n目标用户：本科生、研究生、老师、实验室成员。  \n核心场景：帮用户完成“选题调研、论文阅读、资料整理、实验计划、报告生成”。\n\n它不是一个普通问答 Bot，而是一个多 Agent 工作流：\n\n| 模块 | 功能 | 对应能力 |\n|---|---|---|\n| 任务拆解 Agent | 把“我要调研某方向”拆成文献检索、观点聚类、方法对比、风险分析 | Agent Planning |\n| 检索 Agent | 联网/本地文献库/RAG 检索资料 | RAG + Search |\n| 阅读 Agent | 摘要论文、抽取方法、数据集、结论、局限 | LLM 信息抽取 |\n| 评测 Agent | 检查引用是否真实、观点是否有来源、是否遗漏关键论文 | AI Eval |\n| 汇总 Agent | 输出调研报告、选题建议、PPT 大纲 | 产品化交付 |\n| 记忆模块 | 记住用户研究方向、已有项目、偏好 | Memory |\n\n你最后要交付的不是代码仓库本身，而是一套“产品证据包”：\n\n| 交付物 | 面试价值 |\n|---|---|\n| 可访问 Demo | 证明你真的做出来了 |\n| 1 页产品说明 | 证明你能讲清用户、场景、价值 |\n| PRD | 证明你有产品基本功 |\n| 技术架构图 | 证明你不是只会画原型 |\n| 评测报告 | 证明你理解 AI 产品和普通产品的差别 |\n| 用户反馈记录 | 证明它不是自嗨项目 |\n| 迭代日志 | 证明你能持续优化 |\n\n最关键的是评测报告。比如你可以设计这些指标：\n\n| 指标 | 示例 |\n|---|---|\n| 任务完成率 | 20 个调研任务中，成功产出可用报告 16 个 |\n| 引用准确率 | 抽样 100 条引用，真实可追溯 92 条 |\n| RAG 命中率 | Top-5 检索结果覆盖关键资料比例 |\n| 幻觉率 | 无来源断言占比 |\n| 用户节省时间 | 原本 3 小时调研压缩到 40 分钟 |\n| 人工满意度 | 10 位用户打分，平均 4.2/5 |\n\n这个作品为什么强？因为它同时打中字节 AI 岗位最关心的几件事：**Agent、RAG、评测、工作流、真实场景、产品落地、开发者/高校生态**。\n\n你也可以做备选方向：\n\n| 方向 | 适合岗位 |\n|---|---|\n| AI 简历/求职 Agent | C 端 AI 产品、Agent 应用产品 |\n| AI 课程/社群运营 Agent | AI 产品运营、开发者生态 |\n| 企业知识库 RAG 评测平台 | 火山方舟、飞书 AI、ToB 产品 |\n| Agent Benchmark 小平台 | Seed 评测产品、模型策略产品 |\n\n但我最推荐你做 **高校科研 Agent 工作台**。它最贴你的履历，也最容易拿到真实用户反馈。"
+        }
+      ],
+      "timestamp": "2026-07-29T10:03:51.697Z"
+    },
+    {
+      "id": "d9f5aa5f-9d45-436d-8dc6-6e3dca4761ca",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "现在进字节的门槛很高吗"
+        }
+      ],
+      "timestamp": "2026-07-29T10:05:07.961Z"
+    },
+    {
+      "id": "3c4d8df2-e92f-4a7b-ae8e-23f990ccc547",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0125945d8e598473016a69d05ce284819499ff014e5741e88c",
+          "title": "Searching for: site:jobs.bytedance.com campus internship AI product ByteDance 2026, 字节跳动 校招 实习 AI 产品 2026 jobs.bytedance.com",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "site:jobs.bytedance.com campus internship AI product ByteDance 2026",
+            "action": {
+              "type": "search",
+              "query": "site:jobs.bytedance.com campus internship AI product ByteDance 2026",
+              "queries": [
+                "site:jobs.bytedance.com campus internship AI product ByteDance 2026",
+                "字节跳动 校招 实习 AI 产品 2026 jobs.bytedance.com"
+              ]
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "**高，但不是高到你完全没机会。**\n\n要分清楚两种门槛：\n\n| 类型 | 门槛 | 你现在的机会 |\n|---|---:|---:|\n| 社招正式 AI 产品/算法/Infra | 很高 | 不适合现在硬冲 |\n| 校招/实习 AI 产品、运营、生态、评测 | 高但可冲 | 你有现实机会 |\n| 普通产品实习 | 高 | 竞争大，容易被同质化 |\n| AI 产品运营/开发者生态实习 | 中高 | 你相对更有优势 |\n\n从公开招聘信息看，字节 2026 实习生招聘有大量 AI 工程、AI 产品类岗位，产品、运营等非研发岗位也在招；校招/实习机会通常集中在每年 8 月到次年 5 月，但项目实习会全年开放。来源：字节校园招聘页和高校就业网转发的 ByteIntern 信息。  \nhttps://jobs.bytedance.com/campus  \nhttps://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=62887d89d46a4be99b7067ee46a17cd6\n\n对你来说，门槛主要卡在这几处：\n\n1. **岗位匹配度**：不能让面试官觉得你“什么都做过一点”。你要明确成 AI Agent/RAG 产品方向。\n2. **实习经验**：你现在有派呦、火山杯、字节训练营，但还缺一段更标准的大厂/AI 产品实习。\n3. **作品硬度**：GraphRAG 和火山杯不错，但还需要一个更完整、可演示、有评测、有用户反馈的 AI 产品作品。\n4. **面试表达**：字节很看重结构化思考、项目 owner 意识、数据意识、结果导向。你经历有，但要讲得更像业务复盘。\n5. **内推和时机**：裸投会被池子淹没，内推、团队连接、校企合作入口会明显提高胜率。\n\n我的判断是：\n\n**现在直接投字节 AI 产品实习：可以投，但不稳。**  \n**准备 2-3 个月后，带着聚焦简历 + Agent 作品集 + 内推去投，胜率会明显更好。**  \n**一年后如果你补齐作品和相关实习，进字节实习是完全有可能的。**"
+        }
+      ],
+      "timestamp": "2026-07-29T10:05:17.124Z"
+    },
+    {
+      "id": "f7e58902-cdb0-4694-b407-5d42e14efd18",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "字节到底在招什么人，好难，我目前是校园大使的中南地区负责人"
+        }
+      ],
+      "timestamp": "2026-07-29T10:09:50.034Z"
+    },
+    {
+      "id": "af9dd559-876a-4566-8e74-3e9c163847c1",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "你这个“校园大使中南地区负责人”其实很关键，我会把它放进判断里：它说明你不是普通校内活动经历，而是已经和字节招聘/校园生态有一层组织连接。接下来我用公开校招信息和你本地岗位表合起来拆解“字节到底在筛什么人”。"
+        }
+      ],
+      "timestamp": "2026-07-29T10:09:58.615Z"
+    },
+    {
+      "id": "c9bd3211-11a7-4bf8-b5de-749aa10e9bed",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0969fb0cf0e51350016a69d17872e88194bb6aaa8a82d175c7",
+          "title": "Searching for: site:jobs.bytedance.com/campus 字节跳动 2026 校园招聘 AI 产品 运营 实习生, site:jobs.bytedance.com/campus ByteDance campus AI product operations internship 2026",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "site:jobs.bytedance.com/campus 字节跳动 2026 校园招聘 AI 产品 运营 实习生",
+            "action": {
+              "type": "search",
+              "query": "site:jobs.bytedance.com/campus 字节跳动 2026 校园招聘 AI 产品 运营 实习生",
+              "queries": [
+                "site:jobs.bytedance.com/campus 字节跳动 2026 校园招聘 AI 产品 运营 实习生",
+                "site:jobs.bytedance.com/campus ByteDance campus AI product operations internship 2026"
+              ]
+            }
+          }
+        }
+      ],
+      "timestamp": "2026-07-29T10:10:00.698Z"
+    },
+    {
+      "id": "2a95231d-4e87-421d-b228-e495c7fb69ca",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0969fb0cf0e51350016a69d17c78888194b5f2b4821b4af7af",
+          "title": "Opening: https://jobs.bytedance.com/campus",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "https://jobs.bytedance.com/campus",
+            "action": {
+              "type": "open_page",
+              "url": "https://jobs.bytedance.com/campus"
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "是的，字节门槛高，但它不是在招“完美的人”，而是在招这几类人：\n\n1. **极强技术型**：算法、AI Infra、Seed、大模型训练/推理/系统。\n2. **AI 落地型产品**：懂 Agent、RAG、评测、开发者工具，能把技术变成产品。\n3. **强业务推进型**：解决方案、FDE、ToB 客户交付、行业方案。\n4. **生态增长型**：开发者生态、校园生态、专家社区、AI 产品运营、内容/活动/社群增长。\n\n你现在是**校园大使中南地区负责人**，这件事很有价值，但要用对。它对“纯算法/纯研发”帮助有限，但对下面这些方向帮助很大：\n\n| 方向 | 你的匹配点 | 胜率 |\n|---|---|---:|\n| AI 产品运营 / 开发者生态 | 校园大使负责人 + 火山杯 + AI 社群 + WaytoAGI 合作 | 高 |\n| AI 技术产品实习 | Agent/RAG 项目 + 字节训练营 + 产品经历 | 中高 |\n| 校园招聘 / 雇主品牌 / 项目运营 | 中南区域负责人天然匹配 | 高 |\n| AI 解决方案 / 校企合作 | 校企合作、教授资源、校园场景测试 | 中高 |\n| Seed/火山方舟评测产品 | AI for Science、GraphRAG、论文、评测潜力 | 中 |\n\n字节官方校招页里有几个信号很清楚：他们强调“用人看本质”、看潜力和能力；前沿技术领域覆盖大模型应用、AI Coding、AIGC、AI for Science、AI Safety 等方向；实习招聘全年开放，日常实习面向在校生，内推会获得优先筛选资格。来源：字节校园招聘官网。  \nhttps://jobs.bytedance.com/campus  \nhttps://jobs.bytedance.com/campus/m/page-6272Gc\n\n你现在不要把自己只包装成“校园大使”。这个标签太 HR/活动向，会限制你。你应该包装成：\n\n> **AI Agent/RAG 产品与开发者生态方向候选人，具备区域校园增长、AI 社群运营、产品定义和技术落地能力。**\n\n你真正的优势是“会组织人 + 会理解 AI + 会做产品 Demo + 已经连接字节校园体系”。这类人适合进 **AI 产品运营、开发者生态、AI 产品实习、校企合作解决方案**，再往产品经理转。\n\n接下来最现实的打法：\n\n1. **把校园大使经历数据化**：负责多少高校、多少场活动、触达多少学生、转化多少投递、沉淀什么 SOP。\n2. **把它和 AI 连接起来**：不是“我做招聘活动”，而是“我在中南区域推动 AI 技术内容、校园开发者、火山/字节品牌触达”。\n3. **做一个 Agent/RAG 强作品**：承接 [[我瞥见了AI 智能体的下一个形态：自组织的蜂群]]，做成“任务拆解、工具调用、评测、结构化汇合”的产品。\n4. **找内部团队连接**：你已经有校园大使身份，比普通同学更容易接触 HR、校招运营、业务分享嘉宾、内推人。这个资源要主动用。\n\n一句话：**字节在招能解决复杂问题的人。你现在最容易进的切口不是“我是产品经理”，而是“我是懂 AI 产品和校园开发者生态的人”。**"
+        }
+      ],
+      "timestamp": "2026-07-29T10:10:04.712Z"
+    },
+    {
+      "id": "31dbcae5-1e3f-4e03-8993-f8752902eff2",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "有类似的成功的例子吗"
+        }
+      ],
+      "timestamp": "2026-07-29T10:11:30.360Z"
+    },
+    {
+      "id": "742e4e12-44f5-4c75-9960-06c68a323db2",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "我会区分“公开可验证的具体案例”和“更常见但不一定公开署名的路径”。具体人名不能编，我先查公开材料，再给你提炼可复制的模式。"
+        }
+      ],
+      "timestamp": "2026-07-29T10:11:38.405Z"
+    },
+    {
+      "id": "26710f68-7a75-4986-b2a2-aea3af02aa5a",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0c653e538478821d016a69d1dbaf288195bd40c760cf94bc27",
+          "title": "Searching for: 字节跳动 校园大使 转正 实习 产品 经验, 字节跳动 校园大使 实习 offer 经验, 字节跳动 校园大使 进入字节 实习 成功案例, site:jobs.bytedance.com/campus 校园大使 字节跳动",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "字节跳动 校园大使 转正 实习 产品 经验",
+            "action": {
+              "type": "search",
+              "query": "字节跳动 校园大使 转正 实习 产品 经验",
+              "queries": [
+                "字节跳动 校园大使 转正 实习 产品 经验",
+                "字节跳动 校园大使 实习 offer 经验",
+                "字节跳动 校园大使 进入字节 实习 成功案例",
+                "site:jobs.bytedance.com/campus 校园大使 字节跳动"
+              ]
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "有，但**公开可验证的个人案例很少**，因为大多数实习/转正经历不会被官方详细披露。我能比较确定地说的是：字节官方机制本身支持这些路径，比如实习岗位全年开放、实习可以内推、ByteIntern 有转正机会，且官方写明“看重潜力、不看资历”“兴趣和能力是否匹配更重要”。来源：字节校园招聘官网 https://jobs.bytedance.com/campus/m/page-6272Gc\n\n更可复制的是这几类成功路径：\n\n| 成功路径 | 典型起点 | 后来进入的岗位 |\n|---|---|---|\n| 校园大使/校招运营负责人 | 做区域活动、校园触达、社群运营 | HR 项目运营、雇主品牌、产品运营 |\n| 技术社群负责人 | 运营开发者社群、办黑客松、做技术内容 | 开发者生态、AI 产品运营、增长运营 |\n| AI 项目型学生 | 有 Agent/RAG/Demo/论文/竞赛 | AI 产品实习、模型评测、策略产品 |\n| 校企合作接口人 | 对接企业、高校、老师、学生项目 | 解决方案、客户成功、FDE 助理类 |\n| 字节训练营/比赛获奖者 | 参加 Trae、火山、前端训练营等 | 研发、产品、AI 工具方向实习 |\n\n你现在最像的是第 2 + 第 3 + 第 4 类的组合：**校园大使中南负责人 + AI 社群/火山杯 + Agent/RAG 项目 + 校企合作**。这比单纯“校园大使”强很多。\n\n你可以参考的“成功模板”不是某个人名，而是这个叙事：\n\n> 我先通过校园大使/技术社群证明自己能触达和组织开发者，再通过 Agent/RAG 项目证明自己懂 AI 产品落地，最后用真实用户反馈和数据证明自己不是只会办活动，而是能把 AI 产品推到人群里使用。\n\n这条路径很适合你冲：\n\n**AI 产品运营 → 开发者生态 → AI 技术产品经理**\n\n或者：\n\n**校园/高校 AI 项目 → 校企解决方案 → 火山/飞书/方舟 ToB 产品**\n\n关键是不要把“校园大使”讲成杂活。要讲成：\n\n> 我负责中南区域校园开发者生态建设，围绕字节 AI 技术品牌、校园技术活动、开发者触达和候选人转化，形成可复用的区域增长和项目运营方法。\n\n再接上 [[我瞥见了AI 智能体的下一个形态：自组织的蜂群]] 里的 Agent 方向，你的故事就会更完整：**你懂人群组织，也懂 Agent 组织；懂校园生态，也懂 AI 产品落地。**"
+        }
+      ],
+      "timestamp": "2026-07-29T10:11:39.938Z"
+    },
+    {
+      "id": "8c68699e-ac86-455e-b1a6-15f66aa0d322",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "不同情况的胜率大概多少"
+        }
+      ],
+      "timestamp": "2026-07-29T10:14:08.832Z"
+    },
+    {
+      "id": "c902bc98-11b9-42f1-b712-d65d55b92dce",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "只能给**主观估计**，不是统计概率。前提是：你是 2024 级本科、已有字节校园大使中南负责人、AI 社群/火山杯/Agent/RAG/产品项目经历，但还没有一段强大厂 AI 产品实习。\n\n我会这样估：\n\n| 情况 | 目标岗位 | 胜率估计 | 判断 |\n|---|---|---:|---|\n| 现在裸投 | 字节 AI 产品实习 | 15%-25% | 有匹配点，但简历还不够聚焦，作品证据不够硬 |\n| 现在找内推投 | AI 产品/Agent/RAG 实习 | 25%-40% | 校园大使身份和字节相关经历会提高被看见概率 |\n| 现在投 AI 产品运营/开发者生态 | 产品运营、生态运营、校园技术运营 | 35%-55% | 这是你当前最强入口 |\n| 现在投校招/雇主品牌/校园运营 | HR 项目运营、校招运营 | 45%-65% | 校园大使中南负责人是强相关经历 |\n| 现在投 Seed/火山方舟评测产品 | 模型评测、策略产品 | 15%-30% | 方向对，但需要更硬的评测作品 |\n| 现在投 FDE/解决方案 | AI 解决方案、校企合作 | 15%-30% | 有潜力，但 ToB 客户交付经验不足 |\n| 现在投算法/AI Infra 研发 | 算法、后端、Infra | 5%-15% | 不是你当前最优路径 |\n\n如果你接下来 **3 个月补出一个强 Agent/RAG 产品作品 + 评测报告 + 用户反馈**，胜率会变成这样：\n\n| 情况 | 目标岗位 | 胜率估计 |\n|---|---|---:|\n| 内推投 AI 产品实习 | Agent/RAG/AI 产品 | 40%-60% |\n| 投 AI 产品运营/开发者生态 | 开发者生态、AI 工具运营 | 55%-75% |\n| 投大模型评测/策略产品 | 评测产品、数据产品 | 30%-50% |\n| 投 FDE/解决方案助理 | AI 解决方案、校企方向 | 30%-45% |\n\n如果你经过 **一年系统准备**，拿到一段相关 AI 实习，且有强作品集：\n\n| 一年后情况 | 目标 | 胜率估计 |\n|---|---|---:|\n| 字节 AI 产品实习 | 火山方舟/飞书/Dev Infra/Agent 产品 | 50%-70% |\n| 字节 AI 产品运营/开发者生态 | AI 工具运营、开发者生态 | 65%-80% |\n| Seed/模型评测产品 | 大模型评测、数据产品 | 40%-60% |\n| FDE/解决方案 | 火山/飞书 ToB AI 方向 | 40%-60% |\n| 正式校招产品岗 | AI 产品/平台产品 | 25%-45% |\n\n我的结论：**你现在最稳的入口是 AI 产品运营/开发者生态；中期最值得冲的是 AI 技术产品；不建议现在主投纯算法/AI Infra。**\n\n你要把胜率拉高，关键不是多投，而是把自己从“活动多、项目多的学生”变成：\n\n> **做过 Agent/RAG 产品落地、懂评测、能组织开发者生态的 AI 产品候选人。**\n\n这个标签一旦立住，你的胜率会比普通产品实习生高不少。"
+        }
+      ],
+      "timestamp": "2026-07-29T10:14:45.822Z"
+    },
+    {
+      "id": "f6a8a8df-a1bf-4f7d-89d9-b99ce977ee64",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "一段相关 AI 实习具体指什么"
+        }
+      ],
+      "timestamp": "2026-07-29T10:15:45.659Z"
+    },
+    {
+      "id": "f750b6e7-7430-4750-87b8-51e36a68999f",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "“一段相关 AI 实习”不是泛泛写“AI 公司实习”，而是能证明你在 **AI 产品真实链路** 里做过事。对你来说，优先级如下：\n\n| 实习类型 | 含金量 | 典型工作 | 对字节加成 |\n|---|---:|---|---:|\n| AI 产品经理实习 | 最高 | Agent/RAG/大模型平台需求分析、PRD、竞品、评测、上线迭代 | 很强 |\n| 大模型评测/策略产品实习 | 很高 | 设计评测集、分析 bad case、模型效果对比、输出优化建议 | 很强 |\n| AI 产品运营/开发者生态实习 | 高 | AI 工具推广、开发者社群、活动、用户反馈、案例沉淀 | 强 |\n| AI 解决方案/售前/FDE 助理 | 高 | 客户需求调研、方案文档、Demo 搭建、PoC 支持 | 强 |\n| AI 应用全栈/Agent 开发实习 | 中高 | 做 RAG、Workflow、Agent、API 接入、Demo 原型 | 强 |\n| 数据标注/模型运营 | 中 | 标注规范、质量审核、数据分析、模型反馈 | 中等，需包装 |\n| 普通互联网产品实习 | 中 | PRD、用户调研、数据分析、功能迭代 | 有用，但 AI 标签弱 |\n| 纯内容运营/行政类实习 | 低 | 发推文、做海报、拉群、执行活动 | 除非和 AI/开发者生态强绑定 |\n\n最适合你的有三类：\n\n**1. AI 产品经理实习**  \n比如做企业知识库、智能体平台、AI 工作流、AI 搜索、AI 助手、AIGC 工具、开发者平台。你要争取参与这些内容：需求调研、PRD、原型、效果指标、版本迭代。\n\n**2. 大模型评测/策略产品实习**  \n比如负责 Prompt 效果评估、RAG 答案准确性、Agent 任务完成率、模型 bad case 归因、Benchmark 设计。这类非常适合你未来投 Seed/火山方舟/飞书 AI。\n\n**3. AI 产品运营/开发者生态实习**  \n比如运营 AI 开发者社区、办黑客松、做 AI 工具增长、收集用户反馈、沉淀案例、推动开发者使用平台。这类和你“校园大使中南负责人 + AI 社群”最顺。\n\n一段好的相关 AI 实习，简历上应该能写成这样：\n\n> 在某 AI 产品团队实习，围绕 RAG/Agent 场景负责用户需求调研、竞品分析、PRD 输出与评测体系搭建；协同研发完成 Demo/功能上线，面向 X 类用户完成试点，收集 Y 条反馈，推动 Z 次迭代，使任务完成率/使用转化/召回准确率提升 X%。\n\n你要避开的实习是：**只贴 AI 标签，但实际只是整理资料、写公众号、做活动执行。** 这类可以作为补充，但不能作为主实习。"
+        }
+      ],
+      "timestamp": "2026-07-29T10:15:56.866Z"
+    },
+    {
+      "id": "82f5c9b4-513c-44e5-85ac-50ee8c3ad398",
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "那我进腾讯的概率大吗"
+        }
+      ],
+      "timestamp": "2026-07-29T10:17:52.944Z"
+    },
+    {
+      "id": "70c73a81-a8b9-483a-82bc-19b4a9a6e311",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "我会按“腾讯现在更偏好的岗位类型”和你的履历匹配来判断，不直接套用字节的结论。腾讯的 AI 岗位结构和字节不完全一样，尤其在微信、腾讯云、混元、游戏、内容生态、企业服务上切口不同。"
+        }
+      ],
+      "timestamp": "2026-07-29T10:18:00.750Z"
+    },
+    {
+      "id": "2f1d4423-4722-4b4a-a3e1-3a6ede98fda6",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_call",
+          "toolCallId": "ws_0fe62712363aafb3016a69d35b95ac819098b1ab9f25715cbe",
+          "title": "Searching for: 腾讯 2026 校园招聘 AI 产品 实习 混元 大模型 腾讯云, 腾讯 校园招聘 AI 产品 运营 实习 2026 腾讯云 混元, join.qq.com 腾讯 校园招聘 AI 大模型 产品 运营 实习",
+          "status": "completed",
+          "kind": "fetch",
+          "content": [],
+          "rawInput": {
+            "query": "腾讯 2026 校园招聘 AI 产品 实习 混元 大模型 腾讯云",
+            "action": {
+              "type": "search",
+              "query": "腾讯 2026 校园招聘 AI 产品 实习 混元 大模型 腾讯云",
+              "queries": [
+                "腾讯 2026 校园招聘 AI 产品 实习 混元 大模型 腾讯云",
+                "腾讯 校园招聘 AI 产品 运营 实习 2026 腾讯云 混元",
+                "join.qq.com 腾讯 校园招聘 AI 大模型 产品 运营 实习"
+              ]
+            }
+          }
+        },
+        {
+          "type": "text",
+          "text": "我觉得：**进腾讯的概率不低，某些方向可能比字节更适合你；但如果冲混元核心算法/青云顶尖技术专项，概率仍然不大。**\n\n腾讯现在明显在加码 AI。公开信息里，腾讯 2026 实习招聘提到 **AI 相关岗位扩招**，技术类、产品类都有增长；腾讯校招也有 **青云计划**，覆盖大语言模型、智能体、模型应用、AI Infra、AI 数据等方向；另外腾讯还推出了 **AI 产品经理培训生项目**。  \n来源：腾讯校招官网、腾讯青云计划、公开报道。  \nhttps://join.qq.com/index.html  \nhttps://join.qq.com/qingyun.html  \nhttps://finance.sina.com.cn/jjxw/2026-03-10/doc-inhqphnp6184257.shtml  \nhttps://www.news.cn/tech/20250806/b79cebfe203a4f36a82e41378d8c365f/c.html\n\n按你目前履历，我会这样估：\n\n| 方向 | 当前胜率 | 适配判断 |\n|---|---:|---|\n| 腾讯 AI 产品运营 / AI 技术型产品运营 | 40%-60% | 你有校园大使区域负责人、AI 社群、火山杯、开发者触达经验 |\n| 腾讯 AI 产品经理实习 | 25%-45% | 有 Agent/RAG/产品项目基础，但还需要更强作品集 |\n| 腾讯 AI 产品经理培训生 | 15%-30% | 很适合冲，但竞争会非常强，偏顶尖产品人才专项 |\n| 腾讯云 AI 解决方案 / 生态 / 校企合作 | 25%-45% | 你的校企合作、教授资源、校园技术活动经历有帮助 |\n| 混元 AI Data / 模型评测 / 数据产品 | 20%-40% | 方向适合，但要补评测报告、数据分析、Benchmark 作品 |\n| 青云计划核心技术岗 | 5%-15% | 这个更偏顶尖算法/系统/科研型学生，不是你当前最优入口 |\n| 普通非 AI 产品/运营 | 30%-50% | 能投，但你的 AI 标签会被浪费 |\n\n和字节相比，腾讯对你可能有两个优势：\n\n1. **腾讯有更强的“产品经理培训生/体系化培养”入口**，你这种复合型学生不一定非要一开始就匹配成熟 JD。\n2. **腾讯业务场景更宽**，微信、腾讯云、混元、元宝、游戏、内容生态、教育/企业服务，都能容纳“AI 产品 + 生态运营 + 场景落地”的人。\n\n但你也有一个劣势：你是**字节校园大使中南地区负责人**，这对字节是内部连接，对腾讯只是能力证明，不是组织关系。所以进腾讯更要靠作品和面试表达。\n\n你最适合冲腾讯的标签是：\n\n> **AI Agent/RAG 产品与开发者生态方向候选人，能做产品定义、技术 Demo、用户运营和场景落地。**\n\n如果你做出一个承接 [[我瞥见了AI 智能体的下一个形态：自组织的蜂群]] 的 Agent/RAG 强作品，再补一份评测报告，我认为你冲腾讯 **AI 产品实习 / AI 产品运营 / 混元数据评测 / 腾讯云 AI 生态** 是有现实机会的。\n\n一句话判断：**腾讯能进的概率有，而且你应该投；但不要主冲纯技术青云，优先冲 AI 产品、AI 产品运营、模型评测、腾讯云 AI 生态。**"
+        }
+      ],
+      "timestamp": "2026-07-29T10:18:03.872Z"
+    }
+  ],
+  "savedAt": "2026-07-29T10:18:56.375Z"
+}

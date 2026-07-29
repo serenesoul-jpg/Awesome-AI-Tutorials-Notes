@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+MAX_MB="${MAX_FILE_SIZE_MB:-95}"
+MAX_BYTES=$((MAX_MB * 1024 * 1024))
+blocked=0
+
+while IFS= read -r -d '' path; do
+  size="$(git cat-file -s ":$path" 2>/dev/null || true)"
+  if [[ -z "$size" ]]; then
+    continue
+  fi
+
+  if (( size > MAX_BYTES )); then
+    size_mb="$(awk -v bytes="$size" 'BEGIN { printf "%.1f", bytes / 1024 / 1024 }')"
+    printf 'ERROR: %s is %s MB, exceeding the %s MB commit limit.\n' "$path" "$size_mb" "$MAX_MB" >&2
+    blocked=1
+  fi
+done < <(git diff --cached --name-only -z --diff-filter=AM)
+
+if (( blocked )); then
+  cat >&2 <<'EOF'
+
+Commit blocked because at least one staged file is too large for GitHub.
+
+To unstage a file:
+  git restore --staged <file>
+
+If you really need to version large files, use Git LFS instead.
+EOF
+  exit 1
+fi
