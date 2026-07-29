@@ -42,3 +42,10 @@ desktop.ini
 
 # Known file that exceeds GitHub's 100 MB limit
 深度学习实践/LeeDL_Tutorial_v.1.2.4.pdf
+
+# User ignored files and folders
+*.pdf
+云顶周例会/
+行业研究/
+英语/
+
