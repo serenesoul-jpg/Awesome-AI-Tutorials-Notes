@@ -1,0 +1,8 @@
+﻿"check_type","respondent_id","question_id","detail","value"
+"multi_select_limit_violation","31","focus_directions","Selected 3 options; limit is 2.","大语言模型的应用与微调（如Agent开发、RAG） | AI内容创作 | AI提示词工程与效率工具的深度使用"
+"multi_select_limit_violation","49","focus_directions","Selected 3 options; limit is 2.","AI编程开发（vibe coding） | AI提示词工程与效率工具的深度使用 | 大语言模型的应用与微调（如Agent开发、RAG）"
+"multi_select_limit_violation","61","focus_directions","Selected 3 options; limit is 2.","计算机视觉（CV，如图像生成、目标检测） | AI内容创作 | 大语言模型的应用与微调（如Agent开发、RAG）"
+"multi_select_limit_violation","65","focus_directions","Selected 3 options; limit is 2.","AI内容创作 | AI编程开发（vibe coding） | AI提示词工程与效率工具的深度使用"
+"multi_select_limit_violation","79","focus_directions","Selected 5 options; limit is 2.","大语言模型的应用与微调（如Agent开发、RAG） | 计算机视觉（CV，如图像生成、目标检测） | AI内容创作 | AI编程开发（vibe coding） | AI提示词工程与效率工具的深度使用"
+"source_summary","","","Source rows: 56; source columns: 17; missing values: 0.",""
+"anonymization","","name","The name field was excluded from cleaned outputs.","你的姓名是"

@@ -1,0 +1,3 @@
+﻿"metric","value","note"
+"total_respondents","56","Rows in anonymized single-choice dataset."
+"dimensions_analyzed","6","Grade, major category, plan, AI stage, core driver, course frequency."

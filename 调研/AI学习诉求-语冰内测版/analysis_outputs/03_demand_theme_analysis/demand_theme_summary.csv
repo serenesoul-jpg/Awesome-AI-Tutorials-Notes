@@ -1,0 +1,8 @@
+﻿"theme_id","theme_name_en","respondent_count","percent_of_respondents","evidence_selection_count","option_count","top_evidence"
+"T02_academic_productivity","Academic productivity and everyday AI use","56","100","242","8","效率与内容创作： 一键生成PPT大纲、撰写社团活动策划案/推文、起草给导师的邮件 (41) | 写作与排版润色： 润色课程论文、优化作业语言表达、检查语法与拼写错误 (41) | 灵感与头脑风暴： 在小组作业、参加比赛或寻找课题时，提供创意思路和发散性建议 (40)"
+"T06_learning_community_delivery","Learning community and delivery format","56","100","142","6","线上课程 (43) | 课后分组，线上相互监督学习 (32) | 自主学习课程资料 (23)"
+"T04_project_practice_showcase","Project practice and visible outputs","51","91.1","94","5","AI内容创作 (26) | 计算机视觉（CV，如图像生成、目标检测） (23) | 缺少真实案例和项目实践机会 (19)"
+"T03_major_research_application","Major/research scenario application","49","87.5","82","4","代码与研究助手： 辅助编写基础代码、快速排查与修复Bug、处理Excel等格式实验数据和调查数据 (30) | 使用AI完成科研/专业任务 (26) | 不知道AI如何结合自己的专业和未来发展 (20)"
+"T05_advanced_building_agent_coding","Advanced building, agents, and coding","46","82.1","102","6","大语言模型的应用与微调（如Agent开发、RAG） (21) | 学会搭建AI智能体 (17) | 使用AI辅助编程，开发简单应用 (17)"
+"T01_structured_path_guidance","Structured path and beginner guidance","42","75","58","3","缺乏系统的学习路径，不知道从何学起 (37) | 不知道有哪些AI工具，不清楚如何开始 (16) | 不知道如何选择，希望得到方向性指导 (5)"
+"T07_life_planning_support","Life planning support","10","17.9","10","1","生活规划与管理： 制定旅游出行攻略、安排复习日程、定制个性化的健身或饮食计划 (10)"
