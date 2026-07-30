@@ -11,9 +11,25 @@
             "id": "e7a7b303c61786dc",
             "type": "leaf",
             "state": {
+              "type": "pdf",
+              "state": {
+                "file": "文献综述/2025_AI4Research_Survey_AI_for_Scientific_Research_arxiv2507.01903.pdf",
+                "page": 1,
+                "left": -12,
+                "top": 796,
+                "zoom": 1.2634803921568627
+              },
+              "icon": "lucide-file-text",
+              "title": "2025_AI4Research_Survey_AI_for_Scientific_Research_arxiv2507.01903"
+            }
+          },
+          {
+            "id": "3d8e14b520fce30b",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "行业研究/字节跳动AI产品调研/字节发内部信，豆包、飞书和火山引擎组织架构大调整.md",
+                "file": "文献综述/README.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,10 +44,11 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "字节发内部信，豆包、飞书和火山引擎组织架构大调整"
+              "title": "README"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -256,13 +273,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "行业研究/字节跳动AI产品调研/字节发内部信，豆包、飞书和火山引擎组织架构大调整.md",
+                "file": "文献综述/README.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "字节发内部信，豆包、飞书和火山引擎组织架构大调整 的大纲"
+              "title": "README 的大纲"
             }
           },
           {
@@ -310,29 +327,33 @@
       "agent-client:Open agent client": false
     }
   },
-  "active": "b33aa1754478bb4f",
+  "active": "3d8e14b520fce30b",
   "lastOpenFiles": [
-    "美国AI方向/NVIDIA核心人物联系方式_含个人主页链接.md",
+    "文献综述/2025_AI4Research_Survey_AI_for_Scientific_Research_arxiv2507.01903.pdf",
+    "文献综述/preprints202607.0102.v1.pdf",
+    "文献综述/2025_From_AI_for_Science_to_Agentic_Science_arxiv2508.14111.pdf",
     "行业研究/字节跳动AI产品调研/字节发内部信，豆包、飞书和火山引擎组织架构大调整.md",
+    "文献综述/README.md",
+    "行业研究/字节跳动AI产品调研/时隔四年，字节跳动CEO梁汝波再发全员信.md",
+    "行业研究/VC交流/梁文锋投资者交流会-说话人整理版.pdf",
+    "文献综述/2025_World_Models_for_Autonomous_Driving_Survey_arxiv2501.11260.pdf",
+    "文献综述/2025_Understanding_World_or_Predicting_Future_World_Models_arxiv2411.14499.pdf",
+    "文献综述/2025_World_Models_for_Embodied_AI_Comprehensive_Survey_arxiv2510.16732.pdf",
+    "文献综述/2026_World_Model_for_Robot_Learning_Comprehensive_Survey_arxiv2605.00080.pdf",
+    "文献综述/2025_Towards_Scientific_Intelligence_LLM-based_Scientific_Agents_arxiv2503.24047.pdf",
+    "文献综述/2025_From_Automation_to_Autonomy_LLMs_in_Scientific_Discovery_arxiv2505.13259.pdf",
+    "文献综述/2026_AI_for_Auto-Research_Roadmap_and_User_Guide_arxiv2605.18661.pdf",
+    "行业研究/字节跳动AI产品调研/字节AI深度：矢志登万仞 厚积起风云__新浪财经_新浪网.md",
+    "美国AI方向/NVIDIA核心人物联系方式_含个人主页链接.md",
     "美国AI方向/NVIDIA核心人物公开联系方式汇总.md",
     "调研/AI学习诉求-语冰内测版/analysis_outputs/04_cross_analysis/cross_analysis_report_cn.md",
     "美国AI方向/英伟达芯片与AI核心人物调研.md",
-    "MiraclePlus/MiraclePlus.pdf",
     "调研/AI学习诉求-语冰内测版/analysis_outputs/03_demand_theme_analysis/demand_theme_report_cn.md",
     "调研/AI学习诉求-语冰内测版/analysis_outputs/02_basic_descriptive_stats/basic_profile_report_cn.md",
     "调研/AI学习诉求-语冰内测版/analysis_outputs/02_basic_descriptive_stats/basic_profile_report.md",
     "调研/AI学习诉求-语冰内测版/analysis_outputs/06_final_report/ai_learning_needs_final_report_cn.md",
     "AI Agent相关/我瞥见了AI 智能体的下一个形态：自组织的蜂群.md",
-    "调研/AI学习诉求-语冰内测版/AI学习诉求-语冰内测版.zip",
     "调研/AI学习诉求-语冰内测版/analysis_outputs/05_course_activity_plan/course_activity_plan_cn.md",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/06_final_report",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/05_course_activity_plan",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/04_cross_analysis/cross_analysis_summary.csv",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/04_cross_analysis/cross_analysis_highlights.csv",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/04_cross_analysis/cross_analysis_full.csv",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/04_cross_analysis",
-    "调研/AI学习诉求-语冰内测版/scripts/cross_analysis.ps1",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/03_demand_theme_analysis/demand_theme_overview.csv",
     "AI Agent相关/很久没读过这么通透的Agent的文章了。.md",
     "机器学习实践/机器学习.md",
     "Datawhale课程/学习路线-清洗版.md",
@@ -344,10 +365,6 @@
     "Python基础/Python.md",
     "行业研究/招聘岗位/字节跳动/字节跳动AI相关岗位整理_2026-07-29.md",
     "Linxdo好文/【拯救 5.6 Sol（1）】开箱即用、快速高效、减少上下文腐烂的Codex子代理实践.md",
-    "Linxdo好文/【拯救 5.6 Sol（2）】让 Codex 又快又准的原生模型工具.md",
-    "行业研究/招聘岗位/字节跳动/字节跳动顶尖人才专项研究_2026-07-29.md",
-    "行业研究/招聘岗位/顶尖人才计划研究/国内大厂顶尖AI人才计划与岗位需求研究报告_2026-07-29.md",
-    "行业研究/招聘岗位/顶尖人才计划研究/00_国内大厂顶尖人才计划研究索引_2026-07-29.md",
     "机器学习实践/src/de17622c-0887-46d8-a32a-ee8da80a7c54.png",
     "机器学习实践/src/cd28bdb3dab6a33f137ceb4fde2527b14e4e6a41f8ef0bc8a6957dcd2324c840.jpg",
     "机器学习实践/src/82a1f7c37889cc9d03a7ca97b56db6c796fed916d2e2576577d97586c52c80ed.jpg",
