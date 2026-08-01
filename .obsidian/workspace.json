@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_HOME.md",
+                "file": "2025武大资料/2025新生贴士汇总：一键收藏，干货满满！.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,10 +28,83 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "00_HOME"
+              "title": "2025新生贴士汇总：一键收藏，干货满满！"
+            }
+          },
+          {
+            "id": "cd0cb31a5d61505f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2025武大资料/2025新生贴士汇总：一键收藏，干货满满！.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "2025新生贴士汇总：一键收藏，干货满满！"
+            }
+          },
+          {
+            "id": "9e59395ed5828e8c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "2025武大资料/创新学分-武汉大学本科生院.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "创新学分-武汉大学本科生院"
+            }
+          },
+          {
+            "id": "6f8a715d1286d688",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Datawhale人工智能培养方案-课程摘要"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -258,7 +331,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_HOME.md",
+                "file": "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
@@ -312,44 +385,44 @@
       "agent-client:Open agent client": false
     }
   },
-  "active": "e7a7b303c61786dc",
+  "active": "6f8a715d1286d688",
   "lastOpenFiles": [
+    "Inbox.md",
+    "Excalidraw/Drawing 2026-08-01 21.30.18.excalidraw.md",
     "00_HOME.md",
-    "云顶周例会/互联网产品开发全流程详解.md",
-    "行业研究/具身智能/机器人进家庭有多难？四大维度讲透具身场景分类【5分钟具身智能系列】.md",
-    "行业研究/具身智能/机器人一定要长得像人吗？一个视频看懂机器人本体形态演变【五分钟具身智能系列】.md",
-    "行业研究/具身智能/具身智能到底是什么？一张图讲清整个领域！【5分钟具身智能系列】.md",
+    "Excalidraw",
+    "README.md",
+    "2025武大资料/创新学分-武汉大学本科生院.md",
+    "2025武大资料/2025新生贴士汇总：一键收藏，干货满满！.md",
+    "2025武大资料",
+    "2025武大资料/武汉大学学士学位授予工作实施细则（修订）-武汉大学信息公开网.md",
+    "2025武大资料/新生贴士Vol.3 WHUer的必备公众号.md",
+    "Clippings/微信公众平台.md",
+    "2025武大资料/新生贴士Vol.15 生活权益服务手册.md",
+    "2025武大资料/新生贴士Vol.13 快递收寄一本通.md",
+    "2025武大资料/新生贴士Vol.14 校园活动知多少.md",
+    "2025武大资料/新生贴士Vol.12 武大宿舍生活图鉴.md",
+    "2025武大资料/新生贴士Vol.11 WHUer的就医百科全书.md",
+    "2025武大资料/新生贴士vol.10 珞珈出行风云录.md",
+    "2025武大资料/新生贴士Vol.9 珞珈山美食图鉴.md",
+    "2025武大资料/新生贴士Vol.8 卡证缴费操作指南.md",
+    "2025武大资料/新生贴士Vol.7 选课秘籍.md",
+    "2025武大资料/新生贴士Vol.5 一份专属于WHUers的军训通关指南，请查收！.md",
+    "2025武大资料/新生贴士Vol.6 学习攻略.md",
+    "2025武大资料/新生贴士Vol.2 职能部门知悉手册.md",
+    "2025武大资料/新生贴士Vol.1 相聚在珞珈.md",
+    "Clippings/关于修订印发武汉大学推荐优秀应届本科毕业生免试攻读硕士学位研究生工作管理办法的通知.doc",
+    "2025武大资料/新生贴士Vol.4 WHUers必备的APP推荐.md",
+    "云顶周例会/周例会链接.md",
+    "Yubing2026_AI课程体系建设/week_1/学习笔记 By myself.md",
+    "Clippings/1分钟完成赛事报名，解锁实践项目任务详情.md",
+    "Yubing2026_AI课程体系建设/week_1",
+    "Yubing2026_AI课程体系建设",
     "行业研究/具身智能",
-    "行业研究/未命名.md",
     "MiraclePlus/MiraclePlus.pdf",
-    "文献综述/README.md",
     "文献综述/2025_AI4Research_Survey_AI_for_Scientific_Research_arxiv2507.01903.pdf",
-    "行业研究/有关创业/飞书链接.md",
-    "Clippings/‌⁠⁠​﻿​​‬﻿​​⁠​﻿​‌​​​​⁠​‍​​​​​​​​‬​‍​⁠​​​⁠‍⁠​​​​⁠⁠​​魏小康谈AI时代的组织建设：招聘为王，字节美团的一手经验 - 飞书云文档.md",
     "行业研究/有关创业",
-    "Datawhale课程/Datawhale人工智能培养方案-课程摘要.md",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/04_cross_analysis/cross_analysis_report_cn.md",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/05_course_activity_plan/course_activity_plan_cn.md",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/06_final_report/ai_learning_needs_final_report_cn.md",
     "文献综述/2025_From_AI_for_Science_to_Agentic_Science_arxiv2508.14111.pdf",
-    "文献综述/preprints202607.0102.v1.pdf",
-    "行业研究/字节跳动AI产品调研/字节发内部信，豆包、飞书和火山引擎组织架构大调整.md",
-    "行业研究/字节跳动AI产品调研/时隔四年，字节跳动CEO梁汝波再发全员信.md",
-    "行业研究/VC交流/梁文锋投资者交流会-说话人整理版.pdf",
-    "文献综述/2025_World_Models_for_Autonomous_Driving_Survey_arxiv2501.11260.pdf",
-    "文献综述/2025_Understanding_World_or_Predicting_Future_World_Models_arxiv2411.14499.pdf",
-    "文献综述/2025_World_Models_for_Embodied_AI_Comprehensive_Survey_arxiv2510.16732.pdf",
-    "行业研究/字节跳动AI产品调研/字节AI深度：矢志登万仞 厚积起风云__新浪财经_新浪网.md",
-    "美国AI方向/NVIDIA核心人物联系方式_含个人主页链接.md",
-    "美国AI方向/NVIDIA核心人物公开联系方式汇总.md",
-    "美国AI方向/英伟达芯片与AI核心人物调研.md",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/03_demand_theme_analysis/demand_theme_report_cn.md",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/02_basic_descriptive_stats/basic_profile_report_cn.md",
-    "调研/AI学习诉求-语冰内测版/analysis_outputs/02_basic_descriptive_stats/basic_profile_report.md",
-    "AI Agent相关/我瞥见了AI 智能体的下一个形态：自组织的蜂群.md",
-    "AI Agent相关/很久没读过这么通透的Agent的文章了。.md",
-    "机器学习实践/机器学习.md",
-    "Datawhale课程/学习路线-清洗版.md",
     "机器学习实践/src/de17622c-0887-46d8-a32a-ee8da80a7c54.png",
     "机器学习实践/src/cd28bdb3dab6a33f137ceb4fde2527b14e4e6a41f8ef0bc8a6957dcd2324c840.jpg",
     "机器学习实践/src/82a1f7c37889cc9d03a7ca97b56db6c796fed916d2e2576577d97586c52c80ed.jpg",
