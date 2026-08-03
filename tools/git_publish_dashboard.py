@@ -433,7 +433,12 @@ def git_commit(paths: list[str], message: str, push: bool) -> dict[str, Any]:
         raise ValueError("Please enter a commit message.")
     add_result = git_add(paths)
     if not add_result.ok:
-        return {"ok": False, "error": add_result.stderr or add_result.stdout}
+        # "Make private local" stages a deletion via git rm --cached and
+        # then adds the path to .git/info/exclude, so git add refuses it
+        # as ignored. If every selected path is already staged, skip
+        # re-adding and commit the staged changes (e.g. the deletion).
+        if not set(paths).issubset(get_staged_paths()):
+            return {"ok": False, "error": add_result.stderr or add_result.stdout}
 
     staged = get_staged_paths()
     selected = set(paths)
